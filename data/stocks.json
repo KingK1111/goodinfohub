@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T12:59:25+09:00",
+  "updated_at": "2026-12-01T01:26:01+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -11,247 +11,252 @@
   },
   "candidates": [
     {
-      "symbol": "XP",
-      "name": "XP Inc.",
-      "price": 16.99,
-      "change_percent": 18.07,
-      "volume": 23920261,
-      "avg_volume_3m": 13671539,
-      "relative_volume": 1.75,
-      "market_cap": 8423278592,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers",
-        "most_actives"
-      ],
-      "reason": "장중 +18.1% 상승, 거래량 3개월 평균 대비 1.7배, 거래대금 상위 종목",
-      "score": 31.61
-    },
-    {
-      "symbol": "VERA",
-      "name": "Vera Therapeutics, Inc.",
-      "price": 34.26,
-      "change_percent": 16.14,
-      "volume": 2804003,
-      "avg_volume_3m": 1922271,
-      "relative_volume": 1.46,
-      "market_cap": 2476955648,
+      "symbol": "SMMT",
+      "name": "Summit Therapeutics Inc.",
+      "price": 19.97,
+      "change_percent": 87.86,
+      "volume": 33354406,
+      "avg_volume_3m": 6611400,
+      "relative_volume": 5.04,
+      "market_cap": 15971284992,
       "exchange": "NasdaqGM",
       "sources": [
-        "day_gainers"
+        "day_gainers",
+        "most_actives"
       ],
-      "reason": "장중 +16.1% 상승, 거래량 3개월 평균 대비 1.5배",
-      "score": 23.54
+      "reason": "장중 +87.9% 상승, 거래량 3개월 평균 대비 5.0배, 거래대금 상위 종목",
+      "score": 443.28
     },
     {
-      "symbol": "AYA",
-      "name": "Aya Gold & Silver Inc.",
-      "price": 22.84,
-      "change_percent": 15.01,
-      "volume": 1292411,
-      "avg_volume_3m": 1024820,
-      "relative_volume": 1.26,
-      "market_cap": 3293422080,
+      "symbol": "LIND",
+      "name": "Lindblad Expeditions Holdings I",
+      "price": 40.48,
+      "change_percent": 24.59,
+      "volume": 9283088,
+      "avg_volume_3m": 907373,
+      "relative_volume": 10.23,
+      "market_cap": 2656388608,
+      "exchange": "NasdaqCM",
+      "sources": [
+        "day_gainers",
+        "most_actives"
+      ],
+      "reason": "장중 +24.6% 상승, 거래량 3개월 평균 대비 10.2배, 거래대금 상위 종목",
+      "score": 251.6
+    },
+    {
+      "symbol": "LFST",
+      "name": "LifeStance Health Group, Inc.",
+      "price": 13.71,
+      "change_percent": -6.16,
+      "volume": 11256654,
+      "avg_volume_3m": 5361050,
+      "relative_volume": 2.1,
+      "market_cap": 5212414976,
       "exchange": "NasdaqGS",
       "sources": [
-        "day_gainers"
+        "most_actives"
       ],
-      "reason": "장중 +15.0% 상승, 거래량 3개월 평균 대비 1.3배",
-      "score": 18.92
+      "reason": "장중 -6.2% 하락, 거래량 3개월 평균 대비 2.1배, 거래대금 상위 종목",
+      "score": 12.93
     },
     {
-      "symbol": "SNDK",
-      "name": "Sandisk Corporation",
-      "price": 85.36,
-      "change_percent": 15.96,
-      "volume": 97928204,
-      "avg_volume_3m": 87653884,
-      "relative_volume": 1.12,
-      "market_cap": 97166557184,
+      "symbol": "IREN",
+      "name": "IREN LIMITED",
+      "price": 14.95,
+      "change_percent": 9.85,
+      "volume": 48723809,
+      "avg_volume_3m": 57978758,
+      "relative_volume": 0.84,
+      "market_cap": 6344142848,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +16.0% 상승, 거래량 3개월 평균 대비 1.1배, 거래대금 상위 종목",
-      "score": 17.83
+      "reason": "장중 +9.8% 상승, 거래량 3개월 평균 대비 0.8배, 거래대금 상위 종목",
+      "score": 8.27
     },
     {
-      "symbol": "KNTK",
-      "name": "Kinetik Holdings Inc.",
-      "price": 59.76,
-      "change_percent": 9.25,
-      "volume": 2294572,
-      "avg_volume_3m": 1232223,
-      "relative_volume": 1.86,
-      "market_cap": 10232260608,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +9.3% 상승, 거래량 3개월 평균 대비 1.9배",
-      "score": 17.23
-    },
-    {
-      "symbol": "ITUB",
-      "name": "Itau Unibanco Banco Holding SA",
-      "price": 7.66,
-      "change_percent": 11.34,
-      "volume": 41089362,
-      "avg_volume_3m": 32290157,
-      "relative_volume": 1.27,
-      "market_cap": 84428718080,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers",
-        "most_actives"
-      ],
-      "reason": "장중 +11.3% 상승, 거래량 3개월 평균 대비 1.3배, 거래대금 상위 종목",
-      "score": 14.43
-    },
-    {
-      "symbol": "LFTO",
-      "name": "Liftoff Mobile, Inc.",
-      "price": 26.14,
-      "change_percent": 9.88,
-      "volume": 1506933,
-      "avg_volume_3m": 1064749,
-      "relative_volume": 1.42,
-      "market_cap": 4429273088,
+      "symbol": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "price": 408.66,
+      "change_percent": 11.42,
+      "volume": 4064614,
+      "avg_volume_3m": 6776060,
+      "relative_volume": 0.6,
+      "market_cap": 335509848064,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +9.9% 상승, 거래량 3개월 평균 대비 1.4배",
-      "score": 13.98
+      "reason": "장중 +11.4% 상승, 거래량 3개월 평균 대비 0.6배",
+      "score": 6.85
     },
     {
-      "symbol": "SBS",
-      "name": "Companhia de saneamento Basico ",
-      "price": 5.41,
-      "change_percent": 11.32,
-      "volume": 13248662,
-      "avg_volume_3m": 11444687,
-      "relative_volume": 1.16,
-      "market_cap": 19078187008,
-      "exchange": "NYSE",
+      "symbol": "NBIS",
+      "name": "Nebius Group N.V.",
+      "price": 97.93,
+      "change_percent": 9.47,
+      "volume": 16268625,
+      "avg_volume_3m": 23250538,
+      "relative_volume": 0.7,
+      "market_cap": 28683931648,
+      "exchange": "NasdaqGS",
       "sources": [
-        "day_gainers"
+        "day_gainers",
+        "most_actives"
       ],
-      "reason": "장중 +11.3% 상승, 거래량 3개월 평균 대비 1.2배",
-      "score": 13.1
-    },
-    {
-      "symbol": "AG",
-      "name": "First Majestic Silver Corp.",
-      "price": 12.33,
-      "change_percent": 9.8,
-      "volume": 14996149,
-      "avg_volume_3m": 11255030,
-      "relative_volume": 1.33,
-      "market_cap": 6079331328,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +9.8% 상승, 거래량 3개월 평균 대비 1.3배",
-      "score": 13.05
-    },
-    {
-      "symbol": "EXK",
-      "name": "Endeavour Silver Corporation",
-      "price": 6.87,
-      "change_percent": 11.89,
-      "volume": 8290668,
-      "avg_volume_3m": 7736701,
-      "relative_volume": 1.07,
-      "market_cap": 2035081216,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +11.9% 상승, 거래량 3개월 평균 대비 1.1배",
-      "score": 12.74
-    },
-    {
-      "symbol": "SA",
-      "name": "Seabridge Gold, Inc.",
-      "price": 21.52,
-      "change_percent": 13.32,
-      "volume": 794536,
-      "avg_volume_3m": 840982,
-      "relative_volume": 0.94,
-      "market_cap": 2325878528,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +13.3% 상승, 거래량 3개월 평균 대비 0.9배",
-      "score": 12.59
+      "reason": "장중 +9.5% 상승, 거래량 3개월 평균 대비 0.7배, 거래대금 상위 종목",
+      "score": 6.63
     },
     {
       "symbol": "COHR",
       "name": "Coherent Corp.",
-      "price": 223.79,
-      "change_percent": 14.07,
-      "volume": 7155447,
+      "price": 244.125,
+      "change_percent": 9.09,
+      "volume": 4796913,
       "avg_volume_3m": 8101315,
-      "relative_volume": 0.88,
-      "market_cap": 44077379584,
+      "relative_volume": 0.59,
+      "market_cap": 48082534400,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +14.1% 상승, 거래량 3개월 평균 대비 0.9배",
-      "score": 12.43
+      "reason": "장중 +9.1% 상승, 거래량 3개월 평균 대비 0.6배",
+      "score": 5.38
     },
     {
-      "symbol": "B",
-      "name": "Barrick Mining Corporation",
-      "price": 36.54,
-      "change_percent": 5.85,
-      "volume": 17350038,
-      "avg_volume_3m": 8788034,
-      "relative_volume": 1.97,
-      "market_cap": 59510251520,
+      "symbol": "ASTS",
+      "name": "AST SpaceMobile, Inc.",
+      "price": 29.3337,
+      "change_percent": 9.25,
+      "volume": 8934657,
+      "avg_volume_3m": 15746342,
+      "relative_volume": 0.57,
+      "market_cap": 11754834944,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers",
+        "most_actives"
+      ],
+      "reason": "장중 +9.2% 상승, 거래량 3개월 평균 대비 0.6배, 거래대금 상위 종목",
+      "score": 5.25
+    },
+    {
+      "symbol": "NET",
+      "name": "Cloudflare, Inc.",
+      "price": 325.78,
+      "change_percent": 9.77,
+      "volume": 1755414,
+      "avg_volume_3m": 3477973,
+      "relative_volume": 0.5,
+      "market_cap": 116757028864,
       "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +9.8% 상승, 거래량 3개월 평균 대비 0.5배",
+      "score": 4.93
+    },
+    {
+      "symbol": "ZS",
+      "name": "Zscaler, Inc.",
+      "price": 259.27,
+      "change_percent": 8.26,
+      "volume": 1930834,
+      "avg_volume_3m": 3350861,
+      "relative_volume": 0.58,
+      "market_cap": 42553573376,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +8.3% 상승, 거래량 3개월 평균 대비 0.6배",
+      "score": 4.76
+    },
+    {
+      "symbol": "CRWV",
+      "name": "CoreWeave, Inc.",
+      "price": 47.74,
+      "change_percent": 8.13,
+      "volume": 30190398,
+      "avg_volume_3m": 52075779,
+      "relative_volume": 0.58,
+      "market_cap": 26549442560,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers",
+        "most_actives"
+      ],
+      "reason": "장중 +8.1% 상승, 거래량 3개월 평균 대비 0.6배, 거래대금 상위 종목",
+      "score": 4.71
+    },
+    {
+      "symbol": "WULF",
+      "name": "TeraWulf Inc.",
+      "price": 11.975,
+      "change_percent": 11.18,
+      "volume": 16872162,
+      "avg_volume_3m": 40414990,
+      "relative_volume": 0.42,
+      "market_cap": 6005721600,
+      "exchange": "NasdaqCM",
+      "sources": [
+        "day_gainers",
+        "most_actives"
+      ],
+      "reason": "장중 +11.2% 상승, 거래량 3개월 평균 대비 0.4배, 거래대금 상위 종목",
+      "score": 4.67
+    },
+    {
+      "symbol": "SNDK",
+      "name": "Sandisk Corporation",
+      "price": 90.3201,
+      "change_percent": 5.81,
+      "volume": 70294645,
+      "avg_volume_3m": 87653884,
+      "relative_volume": 0.8,
+      "market_cap": 102812712960,
+      "exchange": "NasdaqGS",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 +5.9% 상승, 거래량 3개월 평균 대비 2.0배, 거래대금 상위 종목",
-      "score": 11.55
+      "reason": "장중 +5.8% 상승, 거래량 3개월 평균 대비 0.8배, 거래대금 상위 종목",
+      "score": 4.66
     },
     {
-      "symbol": "UGP",
-      "name": "Ultrapar Participacoes S.A. (Ne",
-      "price": 5.73,
-      "change_percent": 8.94,
-      "volume": 5700321,
-      "avg_volume_3m": 4442142,
-      "relative_volume": 1.28,
-      "market_cap": 6099944448,
-      "exchange": "NYSE",
+      "symbol": "SKHY",
+      "name": "SK hynix Inc.",
+      "price": 129.035,
+      "change_percent": 7.98,
+      "volume": 11975105,
+      "avg_volume_3m": 21399214,
+      "relative_volume": 0.56,
+      "market_cap": 909920370688,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers",
+        "most_actives"
+      ],
+      "reason": "장중 +8.0% 상승, 거래량 3개월 평균 대비 0.6배, 거래대금 상위 종목",
+      "score": 4.47
+    },
+    {
+      "symbol": "CRWD",
+      "name": "CrowdStrike Holdings, Inc.",
+      "price": 234.0325,
+      "change_percent": 7.75,
+      "volume": 5737582,
+      "avg_volume_3m": 10640604,
+      "relative_volume": 0.54,
+      "market_cap": 241193091072,
+      "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +8.9% 상승, 거래량 3개월 평균 대비 1.3배",
-      "score": 11.47
-    },
-    {
-      "symbol": "ELPC",
-      "name": "Companhia Paranaense de Energia",
-      "price": 11.71,
-      "change_percent": 13.36,
-      "volume": 567142,
-      "avg_volume_3m": 686349,
-      "relative_volume": 0.83,
-      "market_cap": 8693534720,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +13.4% 상승, 거래량 3개월 평균 대비 0.8배",
-      "score": 11.04
+      "reason": "장중 +7.8% 상승, 거래량 3개월 평균 대비 0.5배",
+      "score": 4.18
     }
   ]
 }
