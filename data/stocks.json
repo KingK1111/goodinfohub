@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T08:21:45+09:00",
+  "updated_at": "2026-12-02T17:31:23+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -15,25 +15,25 @@
       "name": "Cerebras Systems Inc.",
       "price": 116.77,
       "change_percent": 17.29,
-      "volume": 33903961,
-      "avg_volume_3m": 10215535,
-      "relative_volume": 3.32,
+      "volume": 34234070,
+      "avg_volume_3m": 10216583,
+      "relative_volume": 3.35,
       "market_cap": 28375500800,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +17.3% 상승, 거래량 3개월 평균 대비 3.3배, 거래대금 상위 종목",
-      "score": 57.37
+      "reason": "장중 +17.3% 상승, 거래량 3개월 평균 대비 3.4배, 거래대금 상위 종목",
+      "score": 57.92
     },
     {
       "symbol": "SMMT",
       "name": "Summit Therapeutics Inc.",
       "price": 23.48,
       "change_percent": 15.04,
-      "volume": 25265057,
-      "avg_volume_3m": 7572303,
+      "volume": 25299163,
+      "avg_volume_3m": 7575009,
       "relative_volume": 3.34,
       "market_cap": 18778456064,
       "exchange": "NasdaqGM",
@@ -41,7 +41,7 @@
         "day_gainers"
       ],
       "reason": "장중 +15.0% 상승, 거래량 3개월 평균 대비 3.3배",
-      "score": 50.19
+      "score": 50.24
     },
     {
       "symbol": "BE",
@@ -49,7 +49,7 @@
       "price": 227.22,
       "change_percent": 18.09,
       "volume": 41292497,
-      "avg_volume_3m": 16978000,
+      "avg_volume_3m": 16990638,
       "relative_volume": 2.43,
       "market_cap": 67179118592,
       "exchange": "NYSE",
@@ -58,23 +58,23 @@
         "most_actives"
       ],
       "reason": "장중 +18.1% 상승, 거래량 3개월 평균 대비 2.4배, 거래대금 상위 종목",
-      "score": 43.99
+      "score": 43.95
     },
     {
       "symbol": "BHF",
       "name": "Brighthouse Financial, Inc.",
       "price": 44.68,
       "change_percent": 11.34,
-      "volume": 2115031,
+      "volume": 2121295,
       "avg_volume_3m": 855308,
-      "relative_volume": 2.47,
+      "relative_volume": 2.48,
       "market_cap": 2569647616,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +11.3% 상승, 거래량 3개월 평균 대비 2.5배",
-      "score": 28.04
+      "score": 28.12
     },
     {
       "symbol": "PS",
@@ -82,7 +82,7 @@
       "price": 36.18,
       "change_percent": 12.5,
       "volume": 1278054,
-      "avg_volume_3m": 587348,
+      "avg_volume_3m": 587516,
       "relative_volume": 2.18,
       "market_cap": 14472000512,
       "exchange": "NYSE",
@@ -90,23 +90,23 @@
         "day_gainers"
       ],
       "reason": "장중 +12.5% 상승, 거래량 3개월 평균 대비 2.2배",
-      "score": 27.2
+      "score": 27.19
     },
     {
       "symbol": "AMPL",
       "name": "Amplitude, Inc.",
       "price": 19.41,
       "change_percent": 10.91,
-      "volume": 4379314,
+      "volume": 4393353,
       "avg_volume_3m": 1786651,
-      "relative_volume": 2.45,
+      "relative_volume": 2.46,
       "market_cap": 2474735104,
       "exchange": "NasdaqCM",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +10.9% 상승, 거래량 3개월 평균 대비 2.5배",
-      "score": 26.75
+      "score": 26.84
     },
     {
       "symbol": "MTZ",
@@ -129,24 +129,24 @@
       "name": "Hut 8 Corp.",
       "price": 64.92,
       "change_percent": 15.21,
-      "volume": 8328418,
+      "volume": 8354997,
       "avg_volume_3m": 5970998,
-      "relative_volume": 1.39,
+      "relative_volume": 1.4,
       "market_cap": 7792837632,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +15.2% 상승, 거래량 3개월 평균 대비 1.4배",
-      "score": 21.21
+      "score": 21.28
     },
     {
       "symbol": "FRVO",
       "name": "Fervo Energy Company",
       "price": 11.97,
       "change_percent": 17.7,
-      "volume": 9767349,
-      "avg_volume_3m": 8483664,
+      "volume": 9791125,
+      "avg_volume_3m": 8484327,
       "relative_volume": 1.15,
       "market_cap": 3531399936,
       "exchange": "NasdaqGS",
@@ -154,7 +154,7 @@
         "day_gainers"
       ],
       "reason": "장중 +17.7% 상승, 거래량 3개월 평균 대비 1.2배",
-      "score": 20.38
+      "score": 20.43
     },
     {
       "symbol": "VSTS",
@@ -177,32 +177,32 @@
       "name": "SELLAS Life Sciences Group, Inc",
       "price": 16.65,
       "change_percent": 14.35,
-      "volume": 12606141,
-      "avg_volume_3m": 9839504,
-      "relative_volume": 1.28,
+      "volume": 12646178,
+      "avg_volume_3m": 9840206,
+      "relative_volume": 1.29,
       "market_cap": 3615187456,
       "exchange": "NasdaqCM",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +14.4% 상승, 거래량 3개월 평균 대비 1.3배",
-      "score": 18.39
+      "score": 18.45
     },
     {
       "symbol": "DDOG",
       "name": "Datadog, Inc.",
       "price": 184.87,
       "change_percent": 8.2,
-      "volume": 7161598,
+      "volume": 7245071,
       "avg_volume_3m": 3849382,
-      "relative_volume": 1.86,
+      "relative_volume": 1.88,
       "market_cap": 66745937920,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +8.2% 상승, 거래량 3개월 평균 대비 1.9배",
-      "score": 15.26
+      "score": 15.43
     },
     {
       "symbol": "SNAP",
@@ -210,7 +210,7 @@
       "price": 5.94,
       "change_percent": 11.03,
       "volume": 54453454,
-      "avg_volume_3m": 39404156,
+      "avg_volume_3m": 39404369,
       "relative_volume": 1.38,
       "market_cap": 10255865856,
       "exchange": "NYSE",
@@ -226,7 +226,7 @@
       "name": "Ouster, Inc.",
       "price": 33.04,
       "change_percent": 11.85,
-      "volume": 3273666,
+      "volume": 3288666,
       "avg_volume_3m": 2585440,
       "relative_volume": 1.27,
       "market_cap": 2411826432,
@@ -235,16 +235,16 @@
         "day_gainers"
       ],
       "reason": "장중 +11.8% 상승, 거래량 3개월 평균 대비 1.3배",
-      "score": 15.0
+      "score": 15.07
     },
     {
       "symbol": "APLD",
       "name": "Applied Digital Corporation",
       "price": 15.29,
       "change_percent": 10.16,
-      "volume": 35616540,
-      "avg_volume_3m": 24511214,
-      "relative_volume": 1.45,
+      "volume": 35824933,
+      "avg_volume_3m": 24513419,
+      "relative_volume": 1.46,
       "market_cap": 4623499264,
       "exchange": "NasdaqGS",
       "sources": [
@@ -252,7 +252,7 @@
         "most_actives"
       ],
       "reason": "장중 +10.2% 상승, 거래량 3개월 평균 대비 1.5배, 거래대금 상위 종목",
-      "score": 14.76
+      "score": 14.85
     }
   ]
 }
