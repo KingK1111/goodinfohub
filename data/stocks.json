@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:06:09+09:00",
+  "updated_at": "2026-12-05T22:58:22+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -16,32 +16,16 @@
       "price": 31.89,
       "change_percent": 19.98,
       "volume": 41892895,
-      "avg_volume_3m": 10720429,
-      "relative_volume": 3.91,
-      "market_cap": 11099286528,
+      "avg_volume_3m": 11215936,
+      "relative_volume": 3.74,
+      "market_cap": 11063170048,
       "exchange": "NYSE",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +20.0% 상승, 거래량 3개월 평균 대비 3.9배, 거래대금 상위 종목",
-      "score": 78.07
-    },
-    {
-      "symbol": "DOCU",
-      "name": "DocuSign, Inc.",
-      "price": 88.28,
-      "change_percent": 15.07,
-      "volume": 10081487,
-      "avg_volume_3m": 2769891,
-      "relative_volume": 3.64,
-      "market_cap": 16499747840,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +15.1% 상승, 거래량 3개월 평균 대비 3.6배",
-      "score": 54.84
+      "reason": "장중 +20.0% 상승, 거래량 3개월 평균 대비 3.7배, 거래대금 상위 종목",
+      "score": 74.62
     },
     {
       "symbol": "ATRC",
@@ -49,15 +33,31 @@
       "price": 66.02,
       "change_percent": 23.89,
       "volume": 2305665,
-      "avg_volume_3m": 1025145,
-      "relative_volume": 2.25,
+      "avg_volume_3m": 1045876,
+      "relative_volume": 2.2,
       "market_cap": 3361889024,
       "exchange": "NasdaqGM",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +23.9% 상승, 거래량 3개월 평균 대비 2.2배",
-      "score": 53.73
+      "score": 52.66
+    },
+    {
+      "symbol": "DOCU",
+      "name": "DocuSign, Inc.",
+      "price": 88.28,
+      "change_percent": 15.07,
+      "volume": 10081487,
+      "avg_volume_3m": 2886490,
+      "relative_volume": 3.49,
+      "market_cap": 16499747840,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +15.1% 상승, 거래량 3개월 평균 대비 3.5배",
+      "score": 52.63
     },
     {
       "symbol": "IONQ",
@@ -65,15 +65,15 @@
       "price": 30.99,
       "change_percent": -10.54,
       "volume": 72794644,
-      "avg_volume_3m": 24866816,
-      "relative_volume": 2.93,
+      "avg_volume_3m": 25638147,
+      "relative_volume": 2.84,
       "market_cap": 14344709120,
       "exchange": "NYSE",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -10.5% 하락, 거래량 3개월 평균 대비 2.9배, 거래대금 상위 종목",
-      "score": 30.85
+      "reason": "장중 -10.5% 하락, 거래량 3개월 평균 대비 2.8배, 거래대금 상위 종목",
+      "score": 29.92
     },
     {
       "symbol": "RGTI",
@@ -81,15 +81,15 @@
       "price": 10.675,
       "change_percent": -11.26,
       "volume": 44483576,
-      "avg_volume_3m": 17651750,
-      "relative_volume": 2.52,
+      "avg_volume_3m": 18083693,
+      "relative_volume": 2.46,
       "market_cap": 3659208704,
       "exchange": "NasdaqCM",
       "sources": [
         "most_actives"
       ],
       "reason": "장중 -11.3% 하락, 거래량 3개월 평균 대비 2.5배, 거래대금 상위 종목",
-      "score": 28.38
+      "score": 27.71
     },
     {
       "symbol": "MSTR",
@@ -97,15 +97,15 @@
       "price": 64.4,
       "change_percent": -9.24,
       "volume": 62682159,
-      "avg_volume_3m": 22348504,
-      "relative_volume": 2.8,
+      "avg_volume_3m": 23008988,
+      "relative_volume": 2.72,
       "market_cap": 27415916544,
       "exchange": "NasdaqGS",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -9.2% 하락, 거래량 3개월 평균 대비 2.8배, 거래대금 상위 종목",
-      "score": 25.93
+      "reason": "장중 -9.2% 하락, 거래량 3개월 평균 대비 2.7배, 거래대금 상위 종목",
+      "score": 25.18
     },
     {
       "symbol": "NP",
@@ -113,15 +113,15 @@
       "price": 27.39,
       "change_percent": 4.94,
       "volume": 3126055,
-      "avg_volume_3m": 620982,
-      "relative_volume": 5.03,
-      "market_cap": 3780254720,
+      "avg_volume_3m": 666311,
+      "relative_volume": 4.69,
+      "market_cap": 3769658880,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +4.9% 상승, 거래량 3개월 평균 대비 5.0배",
-      "score": 24.88
+      "reason": "장중 +4.9% 상승, 거래량 3개월 평균 대비 4.7배",
+      "score": 23.19
     },
     {
       "symbol": "VSXY",
@@ -129,15 +129,15 @@
       "price": 75.92,
       "change_percent": 9.62,
       "volume": 4252037,
-      "avg_volume_3m": 1791158,
-      "relative_volume": 2.37,
+      "avg_volume_3m": 1830249,
+      "relative_volume": 2.32,
       "market_cap": 6063567872,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +9.6% 상승, 거래량 3개월 평균 대비 2.4배",
-      "score": 22.83
+      "reason": "장중 +9.6% 상승, 거래량 3개월 평균 대비 2.3배",
+      "score": 22.34
     },
     {
       "symbol": "QBTS",
@@ -145,15 +145,15 @@
       "price": 9.51,
       "change_percent": -10.62,
       "volume": 36310571,
-      "avg_volume_3m": 17069398,
-      "relative_volume": 2.13,
+      "avg_volume_3m": 17377493,
+      "relative_volume": 2.09,
       "market_cap": 3614399232,
       "exchange": "NasdaqGS",
       "sources": [
         "most_actives"
       ],
       "reason": "장중 -10.6% 하락, 거래량 3개월 평균 대비 2.1배, 거래대금 상위 종목",
-      "score": 22.59
+      "score": 22.19
     },
     {
       "symbol": "WULF",
@@ -161,15 +161,15 @@
       "price": 11.03,
       "change_percent": -14.5,
       "volume": 62295387,
-      "avg_volume_3m": 41860609,
-      "relative_volume": 1.49,
+      "avg_volume_3m": 42215149,
+      "relative_volume": 1.48,
       "market_cap": 5531783168,
       "exchange": "NasdaqCM",
       "sources": [
         "most_actives"
       ],
       "reason": "장중 -14.5% 하락, 거래량 3개월 평균 대비 1.5배, 거래대금 상위 종목",
-      "score": 21.57
+      "score": 21.39
     },
     {
       "symbol": "PATH",
@@ -177,15 +177,15 @@
       "price": 10.44,
       "change_percent": -8.5,
       "volume": 81503560,
-      "avg_volume_3m": 33549275,
-      "relative_volume": 2.43,
+      "avg_volume_3m": 34310660,
+      "relative_volume": 2.38,
       "market_cap": 5440862208,
       "exchange": "NYSE",
       "sources": [
         "most_actives"
       ],
       "reason": "장중 -8.5% 하락, 거래량 3개월 평균 대비 2.4배, 거래대금 상위 종목",
-      "score": 20.65
+      "score": 20.19
     },
     {
       "symbol": "ETON",
@@ -193,15 +193,15 @@
       "price": 72.16,
       "change_percent": 6.92,
       "volume": 1465369,
-      "avg_volume_3m": 577735,
-      "relative_volume": 2.54,
+      "avg_volume_3m": 591887,
+      "relative_volume": 2.48,
       "market_cap": 2081254400,
       "exchange": "NasdaqGM",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +6.9% 상승, 거래량 3개월 평균 대비 2.5배",
-      "score": 17.55
+      "score": 17.13
     },
     {
       "symbol": "FTNT",
@@ -209,15 +209,15 @@
       "price": 178.25,
       "change_percent": 8.31,
       "volume": 9513047,
-      "avg_volume_3m": 4980506,
-      "relative_volume": 1.91,
+      "avg_volume_3m": 5056587,
+      "relative_volume": 1.88,
       "market_cap": 130962014208,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +8.3% 상승, 거래량 3개월 평균 대비 1.9배",
-      "score": 15.86
+      "score": 15.63
     },
     {
       "symbol": "ORCL",
@@ -225,15 +225,15 @@
       "price": 97.52,
       "change_percent": -9.44,
       "volume": 56002153,
-      "avg_volume_3m": 35382146,
-      "relative_volume": 1.58,
+      "avg_volume_3m": 35717533,
+      "relative_volume": 1.57,
       "market_cap": 304038871040,
       "exchange": "NYSE",
       "sources": [
         "most_actives"
       ],
       "reason": "장중 -9.4% 하락, 거래량 3개월 평균 대비 1.6배, 거래대금 상위 종목",
-      "score": 14.95
+      "score": 14.81
     },
     {
       "symbol": "IREN",
@@ -241,15 +241,15 @@
       "price": 14.48,
       "change_percent": -11.17,
       "volume": 76157251,
-      "avg_volume_3m": 61557117,
-      "relative_volume": 1.24,
+      "avg_volume_3m": 61799379,
+      "relative_volume": 1.23,
       "market_cap": 6144694784,
       "exchange": "NasdaqGS",
       "sources": [
         "most_actives"
       ],
       "reason": "장중 -11.2% 하락, 거래량 3개월 평균 대비 1.2배, 거래대금 상위 종목",
-      "score": 13.81
+      "score": 13.76
     }
   ]
 }
