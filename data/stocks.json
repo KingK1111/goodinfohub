@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:06:12+09:00",
+  "updated_at": "2026-12-07T04:04:52+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -32,32 +32,32 @@
       "name": "AtriCure, Inc.",
       "price": 66.02,
       "change_percent": 23.89,
-      "volume": 2305665,
+      "volume": 2332172,
       "avg_volume_3m": 1045876,
-      "relative_volume": 2.2,
+      "relative_volume": 2.23,
       "market_cap": 3361889024,
       "exchange": "NasdaqGM",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +23.9% 상승, 거래량 3개월 평균 대비 2.2배",
-      "score": 52.66
+      "score": 53.27
     },
     {
       "symbol": "DOCU",
       "name": "DocuSign, Inc.",
       "price": 88.28,
       "change_percent": 15.07,
-      "volume": 10081487,
+      "volume": 10123769,
       "avg_volume_3m": 2886490,
-      "relative_volume": 3.49,
+      "relative_volume": 3.51,
       "market_cap": 16499747840,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +15.1% 상승, 거래량 3개월 평균 대비 3.5배",
-      "score": 52.63
+      "score": 52.85
     },
     {
       "symbol": "IONQ",
@@ -80,32 +80,32 @@
       "name": "Rigetti Computing, Inc.",
       "price": 10.675,
       "change_percent": -11.26,
-      "volume": 44483576,
+      "volume": 45391536,
       "avg_volume_3m": 18083693,
-      "relative_volume": 2.46,
+      "relative_volume": 2.51,
       "market_cap": 3659208704,
       "exchange": "NasdaqCM",
       "sources": [
         "most_actives"
       ],
       "reason": "장중 -11.3% 하락, 거래량 3개월 평균 대비 2.5배, 거래대금 상위 종목",
-      "score": 27.71
+      "score": 28.27
     },
     {
       "symbol": "MSTR",
       "name": "Strategy Inc",
       "price": 64.4,
       "change_percent": -9.24,
-      "volume": 62682159,
+      "volume": 67920570,
       "avg_volume_3m": 23008988,
-      "relative_volume": 2.72,
+      "relative_volume": 2.95,
       "market_cap": 27415916544,
       "exchange": "NasdaqGS",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -9.2% 하락, 거래량 3개월 평균 대비 2.7배, 거래대금 상위 종목",
-      "score": 25.18
+      "reason": "장중 -9.2% 하락, 거래량 3개월 평균 대비 3.0배, 거래대금 상위 종목",
+      "score": 27.29
     },
     {
       "symbol": "NP",
@@ -124,6 +124,22 @@
       "score": 23.19
     },
     {
+      "symbol": "QBTS",
+      "name": "D-Wave Quantum Inc.",
+      "price": 9.51,
+      "change_percent": -10.62,
+      "volume": 36831838,
+      "avg_volume_3m": 17377493,
+      "relative_volume": 2.12,
+      "market_cap": 3614399232,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "most_actives"
+      ],
+      "reason": "장중 -10.6% 하락, 거래량 3개월 평균 대비 2.1배, 거래대금 상위 종목",
+      "score": 22.51
+    },
+    {
       "symbol": "VSXY",
       "name": "Victorias Secret & Co.",
       "price": 75.92,
@@ -140,36 +156,20 @@
       "score": 22.34
     },
     {
-      "symbol": "QBTS",
-      "name": "D-Wave Quantum Inc.",
-      "price": 9.51,
-      "change_percent": -10.62,
-      "volume": 36310571,
-      "avg_volume_3m": 17377493,
-      "relative_volume": 2.09,
-      "market_cap": 3614399232,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -10.6% 하락, 거래량 3개월 평균 대비 2.1배, 거래대금 상위 종목",
-      "score": 22.19
-    },
-    {
       "symbol": "WULF",
       "name": "TeraWulf Inc.",
       "price": 11.03,
       "change_percent": -14.5,
-      "volume": 62295387,
+      "volume": 64349576,
       "avg_volume_3m": 42215149,
-      "relative_volume": 1.48,
+      "relative_volume": 1.52,
       "market_cap": 5531783168,
       "exchange": "NasdaqCM",
       "sources": [
         "most_actives"
       ],
       "reason": "장중 -14.5% 하락, 거래량 3개월 평균 대비 1.5배, 거래대금 상위 종목",
-      "score": 21.39
+      "score": 22.1
     },
     {
       "symbol": "PATH",
@@ -192,32 +192,32 @@
       "name": "Eton Pharmaceuticals, Inc.",
       "price": 72.16,
       "change_percent": 6.92,
-      "volume": 1465369,
+      "volume": 1470844,
       "avg_volume_3m": 591887,
-      "relative_volume": 2.48,
+      "relative_volume": 2.49,
       "market_cap": 2081254400,
       "exchange": "NasdaqGM",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +6.9% 상승, 거래량 3개월 평균 대비 2.5배",
-      "score": 17.13
+      "score": 17.2
     },
     {
       "symbol": "FTNT",
       "name": "Fortinet, Inc.",
       "price": 178.25,
       "change_percent": 8.31,
-      "volume": 9513047,
+      "volume": 9789512,
       "avg_volume_3m": 5056587,
-      "relative_volume": 1.88,
+      "relative_volume": 1.94,
       "market_cap": 130962014208,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +8.3% 상승, 거래량 3개월 평균 대비 1.9배",
-      "score": 15.63
+      "score": 16.08
     },
     {
       "symbol": "ORCL",
@@ -240,16 +240,16 @@
       "name": "IREN LIMITED",
       "price": 14.48,
       "change_percent": -11.17,
-      "volume": 76157251,
+      "volume": 77519945,
       "avg_volume_3m": 61799379,
-      "relative_volume": 1.23,
+      "relative_volume": 1.25,
       "market_cap": 6144694784,
       "exchange": "NasdaqGS",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -11.2% 하락, 거래량 3개월 평균 대비 1.2배, 거래대금 상위 종목",
-      "score": 13.76
+      "reason": "장중 -11.2% 하락, 거래량 3개월 평균 대비 1.3배, 거래대금 상위 종목",
+      "score": 14.01
     }
   ]
 }
