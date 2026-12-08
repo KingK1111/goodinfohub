@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T17:03:24+09:00",
-  "last_attempt_at": "2026-12-09T01:23:40+09:00",
+  "updated_at": "2026-12-09T07:15:01+09:00",
+  "last_attempt_at": "2026-12-09T07:15:01+09:00",
   "districts": [
     "성동구",
     "중구",
@@ -56,54 +56,6 @@
       "usage": "아파트",
       "min_sale_price": "114,560,000 (64%)",
       "status": "유찰 2회"
-    },
-    {
-      "district": "동대문구",
-      "case_no": "서울북부지방법원 2025타경12640",
-      "item_no": "1",
-      "address": "서울특별시 동대문구 이문동 327-7 세진빌딩 14층1401호 [집합건물 철근콘크리트구조 15.79㎡]",
-      "remarks": "",
-      "appraisal_amount": "309,000,000",
-      "court_and_date": "경매7계 2026.12.08",
-      "usage": "아파트",
-      "min_sale_price": "126,566,000 (40%)",
-      "status": "유찰 4회"
-    },
-    {
-      "district": "동대문구",
-      "case_no": "서울북부지방법원 2025타경13415",
-      "item_no": "1",
-      "address": "서울특별시 동대문구 장안동 371-1 장안삼성쉐르빌 16층 1607호 [집합건물 철골철근콘크리트조 119.78㎡]",
-      "remarks": "",
-      "appraisal_amount": "762,000,000",
-      "court_and_date": "경매5계 2026.12.08",
-      "usage": "아파트",
-      "min_sale_price": "762,000,000 (100%)",
-      "status": "신건"
-    },
-    {
-      "district": "동대문구",
-      "case_no": "서울북부지방법원 2025타경13608",
-      "item_no": "1",
-      "address": "서울특별시 동대문구 장안동 416-1 에스아이팰리스장안센텀 12층1203호 [집합건물 철근콘크리트구조 13.88㎡]",
-      "remarks": "",
-      "appraisal_amount": "231,000,000",
-      "court_and_date": "경매5계 2026.12.08",
-      "usage": "아파트",
-      "min_sale_price": "75,694,000 (32%)",
-      "status": "유찰 5회"
-    },
-    {
-      "district": "동대문구",
-      "case_no": "서울북부지방법원 2025타경13673",
-      "item_no": "1",
-      "address": "서울특별시 동대문구 답십리동 530-15 현대썬앤빌청계 제5층 제528호 [집합건물 철근콘크리트구조 14.21㎡]",
-      "remarks": "",
-      "appraisal_amount": "112,000,000",
-      "court_and_date": "경매7계 2026.12.08",
-      "usage": "연립주택,다세대,빌라",
-      "min_sale_price": "36,700,000 (32%)",
-      "status": "유찰 5회"
     },
     {
       "district": "동대문구",
@@ -286,11 +238,5 @@
       "status": "신건"
     }
   ],
-  "errors": [
-    "성동구: HTTPConnectionPool(host='localhost', port=52223): Read timed out. (read timeout=120)",
-    "중구: HTTPConnectionPool(host='localhost', port=52223): Read timed out. (read timeout=120)",
-    "동대문구: HTTPConnectionPool(host='localhost', port=52223): Read timed out. (read timeout=120)",
-    "광진구: HTTPConnectionPool(host='localhost', port=52223): Read timed out. (read timeout=120)",
-    "송파구: HTTPConnectionPool(host='localhost', port=52223): Read timed out. (read timeout=120)"
-  ]
+  "errors": []
 }
