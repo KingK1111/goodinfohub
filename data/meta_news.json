@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-08T17:03:25+09:00",
+  "updated_at": "2026-12-09T01:23:41+09:00",
   "quote": {
     "symbol": "META",
-    "price": 650.6,
-    "previous_close": 618.55,
-    "change": 32.05,
-    "change_percent": 5.18,
+    "price": 658.5,
+    "previous_close": 650.25,
+    "change": 8.25,
+    "change_percent": 1.27,
     "currency": "USD",
-    "day_high": 659.1799926757812,
-    "day_low": 637.3200073242188,
-    "market_cap": 1663090496793.5664
+    "day_high": 669.2999267578125,
+    "day_low": 655.2000122070312,
+    "market_cap": 1683284865100.5
   },
   "articles": [
     {
@@ -25,16 +25,10 @@
       "published": "Mon, 07 Dec 2026 14:53:00 GMT"
     },
     {
-      "title": "Meta Platforms, Inc. Class A Common Stock (META) Stock Price and Data - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wOENCd3JncENzNnJNakFPTUFCMlphdjZkZ0tMeWg4N0VjTzNjVG1HeXljYVBROGo1SjV3Nm0zNlg5bm5pRlAzMUsxa0w2NmdMcVM3SG5UUldtMzFEcDVKYzRWV0YyY0lu?oc=5",
-      "source": "Business Insider",
-      "published": "Mon, 07 Dec 2026 14:32:02 GMT"
-    },
-    {
-      "title": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQjZ3c2tkNXRjeXVBeERBV0VZMWhlNW44VEtDSnR1QU9VRmV4UFhsWDF5MEpLOEpSeS1aNDJWNHJROEVkUTVLRGhfdm1xTWU4eFhKdEFoOFFUSlFRSGhWaU1ncGxNS0NSekJMM2pKRlRVaTBfLU9HTGxjZHpST1YwM0J5cmZRX25wZ09RU1poYzg3alVjaUEzWkk0eUE?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 03 Dec 2026 21:45:03 GMT"
+      "title": "Meta Stock Jumped 4% on a Day the Nasdaq Sank. Here’s Why - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb3FqV0poUnZrMk1IaTFhbnF2eEt0R2lRZ2kyRDBVUEtVQW04dGZOQjRIb3A3MDZ4ZjFKN0M2MDRKY1BBb2JEZVZXeWJqRWJwWm5PSThOVmJiMG1PNU1CU0xxbWt2TDdRM19XMWYxRHhQTVVaWEtyZ2hGemVCX1d3ZWpKc2xTelU0bHhjV1pMalVid3RXNUh2WlVNdmtyNk0?oc=5",
+      "source": "24/7 Wall St.",
+      "published": "Tue, 08 Dec 2026 14:28:00 GMT"
     },
     {
       "title": "Why is Meta Platforms stock rallying today? - Investing.com",
@@ -43,16 +37,76 @@
       "published": "Mon, 07 Dec 2026 14:53:36 GMT"
     },
     {
+      "title": "Meta Platforms Stock: Morgan Stanley Says Market Is Underappreciating Core Ad Growth and Future Catalysts - TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZUk3WmRQYzZla3ZaeHVoM3hCRktaTTV6UGR2N2ZHakZwYUdZUERYMkYzZnI3VnJaR3ItWndWd1pJZVVYMEp4LVBSQ1hkMkhaRmJRaW1NUlNLQ2lmVmdPT1F6aVRjLWVGOW1rMndEek00Wno3S1FDejNyTGJxLS1DRWJObVpJWmYwRTFsUTc4cjljTEVoWk01c3ZTaFN0QnVUOW9DZjRjcnVzcElHc2JXNVBFOE5WVWQ4TXEwU2xGcVd2MVkxU0IwVG05QmlLWkE?oc=5",
+      "source": "TipRanks",
+      "published": "Mon, 07 Dec 2026 20:00:38 GMT"
+    },
+    {
+      "title": "Meta Platforms: MTIA Just Got A $20 Billion Price Tag - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRk8zcWViTVBYSlZkZE9EUGZUTUUtT1lfOTA4YXUxOEd3bUdmci15UDlIN2IwWEpodDdCX1IyZkMxUG5QOTVmZmxSNWdhZmJHUm51dUxmNDIyd25rQ0c1TnJlOW1sQlBiV0J4TnJzRWpVOU1EaDFGVE0zYVhQNkhhaXdNYnV2eEZIVzRJYmNDVGRpdWVqcElCejBucHc?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Tue, 08 Dec 2026 11:28:15 GMT"
+    },
+    {
+      "title": "Meta Platforms, Inc. Class A Common Stock (META) Stock Price and Data - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wOENCd3JncENzNnJNakFPTUFCMlphdjZkZ0tMeWg4N0VjTzNjVG1HeXljYVBROGo1SjV3Nm0zNlg5bm5pRlAzMUsxa0w2NmdMcVM3SG5UUldtMzFEcDVKYzRWV0YyY0lu?oc=5",
+      "source": "Business Insider",
+      "published": "Mon, 07 Dec 2026 14:32:02 GMT"
+    },
+    {
       "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors - MarketWatch",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSlBDNkRSZmxsOVV2UnYzV050enpsZWZWRU5mQ1p3RGhwZlJGM2t5YjZIWmtMY3BFN3dvT042Nl9oVm5tekFleEgwTkNNNGpxZnduaVFmMkp6VzNDWkRyM09VMEZlazR4UVRjWHdhLWtLM3A5WFpZaVhWZmNGRTllNU1nX2YwemtQdGxybXRzaDlGdkl3MjJndUROUFh1YVl0cTJ4YXE2NnpGUUlPcEZxU0l0WHJrY1FVcXc?oc=5",
       "source": "MarketWatch",
       "published": "Mon, 07 Dec 2026 21:18:00 GMT"
     },
     {
-      "title": "Meta Stock Jumps: What's Going On? - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS1lmZVpLQTJRV1l6b2J3RHVISHRXVTRoRHRPYk1jT2J0WXZ6dHJQZ1Azb1lnUWJxdUtieHpRbkNVM3AxaF9xZktDdm1LUlVodkY5WHhyQzNYZGpoclNIdEp4bEJ6MU9EbXNDNGZEeTNuUWp6RTVyMXZxTnJrZk8ydmFBdlljZlpSSklYcDhibWhlVGVhV2c?oc=5",
-      "source": "TradingView",
-      "published": "Mon, 07 Dec 2026 15:31:37 GMT"
+      "title": "What Is Going On With Meta Platforms Stock Tuesday? - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaEQxUlNwdHN6MExTajJiODFUZFMwWUppZzJrdExzd1V4V1I3Zm5ULVV0cEZUMEVaeFBWTXZQb2ZNLVluY0ZBaGZQNmR5RzhHZi1CN3otRmdmbzhQMkVwMUQ0SXN6YWpHX1FRTzI3dVN6TzJCd0pFQXZ0RGJTX0FLa1E1TXZENGxvWW9zUVJXdktSandPSzJZOXd1dDV3dnljNmZic293?oc=5",
+      "source": "Benzinga",
+      "published": "Tue, 08 Dec 2026 15:31:19 GMT"
+    },
+    {
+      "title": "Meta Platforms Just Unveiled Its Pocket-Sized AI Device. What It Means for META Stock. - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMUZfazdkSDFJTTBQYnFINzY0UHJFNVRxSU9UR1loNGNXM0pwc2pTYWxEb21oUk85WHJjcDZjN0RmLWJhMjgyVHZwTFVjTzRsdnNtZlhLQnhBdW5FX3hiRWpCSGhveW1jLThWTEY3WmFPRm9tVTVWdWFGZEFZLUpoRjhtdXFkazdfOG9ybWlQYy0tcnVxVVhPVzZmSkJLMEZzV0RXeFpnU0YzNmJmX3Z0NlhlZXVmY2lCdlBnSlp3ZmwyaUtBRDRZ?oc=5",
+      "source": "Barchart.com",
+      "published": "Tue, 08 Dec 2026 16:09:38 GMT"
+    },
+    {
+      "title": "Buy, Sell, Or Hold Meta Stock At $650? - Trefis",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbzZ5UXdkeGY4amgxZDNZakcxY0pOOW1PX2N3ZFZMekdJdUxGY0NkdUVMdlJUZWM2aUszTTBMZzJWZEdkS3B1eldhd21yanNCeUx6eVB5WklMaTBzS2ZJTmxsb2lKTTkxNTZxVnFhQ1lRR0tQX2RxdWIwNmNZSERlS3lRVDU4aGN4bUtlTmtoOEpteExQaGVEUlcwMA?oc=5",
+      "source": "Trefis",
+      "published": "Tue, 08 Dec 2026 12:54:09 GMT"
+    },
+    {
+      "title": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQjZ3c2tkNXRjeXVBeERBV0VZMWhlNW44VEtDSnR1QU9VRmV4UFhsWDF5MEpLOEpSeS1aNDJWNHJROEVkUTVLRGhfdm1xTWU4eFhKdEFoOFFUSlFRSGhWaU1ncGxNS0NSekJMM2pKRlRVaTBfLU9HTGxjZHpST1YwM0J5cmZRX25wZ09RU1poYzg3alVjaUEzWkk0eUE?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 03 Dec 2026 21:45:03 GMT"
+    },
+    {
+      "title": "Cathie Wood Just Sold $8 Million of Meta - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGFUUDlncUpQTjJxcWJjQUlhd2xBRGNNTTZXRWxkaHFHZy0zZl84d093UlBDcDRWV05VQVZta1VZaTFfeWRfV09pQ3VRMGZrOXRwU3N2ZEdhQ050T3pGekE2WlhTVzBjUDZoUkVBenhJeTlzZW5FcHZxSE5ydmVhR3AyREE0aHF0amhJOC1IZHlDNndMcHhseEVLbVhjNElrM0VhX1JpZjlzS0d1eFdGVWNRb3VQdFU?oc=5",
+      "source": "TIKR.com",
+      "published": "Tue, 08 Dec 2026 12:44:31 GMT"
+    },
+    {
+      "title": "Why is Meta Platforms stock climbing today? - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWlJlcFlHWHlRVVpJa3NoeE9ET3JLR1hBRVoxektEamNIYlFQZzFpRTl1YVcwLUNHRnFzTUg5S3g0RlMtVFhCakpDb0J6RERpT2FqTHFXQmhxVENaanZkTkJYVkswRjI2dW12NE42ckt0RDBVcVo0dFFObzM4ajQwb0tOOXh4enh2TkNFS1dOVlI1bDFvdjhadURPUHY3SmlsdUM4bUFSNA?oc=5",
+      "source": "Investing.com",
+      "published": "Tue, 08 Dec 2026 14:54:51 GMT"
+    },
+    {
+      "title": "Meta Platforms (META) Stock Jumped, What Is Behind The Latest Attention? - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR1hoTm9yZlZGN0REQkdNZ19XeEVKWFc1b1RxTjJidlhNMmdwS0FRY2V0cFVnLTVleHd5dWF0ZmFfVHhfcHVKZms4NFRqSF9IRjlMRDM4R29iNWQxZUdhQUUtSF9HU3VGNG5aUkJyc1hrdTRpRU1JbDZBRDdTdlZNQldRVjdidjI0R19XakwyOURaaGoxTnBsWU10MDlueDRZbUxZWG9mZnNvcENXOEhEUmFUWHZTM0pXbk04WEl5cTF2VldYUTR0c2FR0gHPAUFVX3lxTE9NdzlheV85dG1UUUZxRFBuLWltbU9vUi1ZX2dJc05lUmJxdGxZN2xuWDlXUkFNSnJZVlJvN2FaZFhqdFgxdDhKalpsRjcwMEFLNkF3ZUZVdE9xNTVseFg1M0lzenlmNGh4NUU2MVBmYkFsWlVvQmt6UENiejVfTTR3VUgxWUFSOWkzZlpmSDVPYjRfdW0xWXZBaGlSSldTTzItRV9zY0RkcVZWTzMwSElWUjlxR25QMW5rUWFNT2MzajllSjVsbWpLS3J4blhzRQ?oc=5",
+      "source": "Simply Wall St",
+      "published": "Tue, 08 Dec 2026 15:12:35 GMT"
+    },
+    {
+      "title": "Meta stock gains for second consecutive session: what is driving the surge? - Invezz",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaVZqOU5wX1JwV1NHeXBfTGVuOTEyaVcyZ2lBM1F5SV9MTU5abVdQUmhOUGFCVHhoYzBYUkU2ZnB2OWFyQkY4RGNWZzgyQkFNVEJCaEZlclRmc28wdjcwU0E0YzlLeE9uUXozUnVLYmRNNmFxTkpfY1FzQzI5ajVqc0xaS2JLZEl0b042c0p4SWZZMjh1UnZIOGFqQ0pNN3c1ZC1QeXJlUnp5Vldqc3ljUVpB?oc=5",
+      "source": "Invezz",
+      "published": "Tue, 08 Dec 2026 16:15:11 GMT"
     },
     {
       "title": "Meta Stock Could Post Only Its 3rd Full-Year Loss as a Public Company. History Says What Came Next. - Nasdaq",
@@ -61,16 +115,10 @@
       "published": "Fri, 04 Dec 2026 02:13:00 GMT"
     },
     {
-      "title": "Meta Stock Rises 4.0% on EU Launch of Muse Agent (Dec 7) - Gotrade",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91MVNvMVl2WmQtV0dXRHNYcTdBcmhuc19ORmdYZlVrYUdwcWhHLVk5V2pXX3pxaUtqOGZNOUV1cXN1X1E4bWpPUE54S0dBVE9mOWhabGtnOFExSHFIYTY1TGJXd0w3N1FrdHRXMlUyWWhJMmdTRVdOblNabDU?oc=5",
-      "source": "Gotrade",
-      "published": "Tue, 08 Dec 2026 03:15:00 GMT"
-    },
-    {
-      "title": "How To Protect Meta Stock Gains In Your Savings - Trefis",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRktoRDV4aTFRQm1zTXdkQjJ0ZmF2VHJDOWdRcGllWWtVU1Faa0pCdlNYTlQ0d3FFVXZ3RkVXWmp1SmJCcmR0Y19HY3NqLTg3U2U2WG1QWjlFN2FSeW9vSUpnMVRDZkZfTngtSldOQ0RKNzdaZF9KQ2FZaHR2cTE2R2lzR2Vac3NZTW1UeFc3STIwcFB4WjVCZFA4Mjg3aEdmV1pJN2daejdDTGJl?oc=5",
-      "source": "Trefis",
-      "published": "Fri, 04 Dec 2026 15:16:18 GMT"
+      "title": "Meta Stock Jumps: What's Going On? - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS1lmZVpLQTJRV1l6b2J3RHVISHRXVTRoRHRPYk1jT2J0WXZ6dHJQZ1Azb1lnUWJxdUtieHpRbkNVM3AxaF9xZktDdm1LUlVodkY5WHhyQzNYZGpoclNIdEp4bEJ6MU9EbXNDNGZEeTNuUWp6RTVyMXZxTnJrZk8ydmFBdlljZlpSSklYcDhibWhlVGVhV2c?oc=5",
+      "source": "TradingView",
+      "published": "Mon, 07 Dec 2026 15:31:37 GMT"
     },
     {
       "title": "Is Meta Platforms (META) Reasonable After Its Multibillion AI Push? - Yahoo Finance",
@@ -79,58 +127,10 @@
       "published": "Fri, 04 Dec 2026 19:15:36 GMT"
     },
     {
-      "title": "Meta Platforms stock initiated at Buy by Stifel with $765 price target - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS2JjVjByNU5qR0JmZ3lzTlRzeDdVeHJtU0RYZ1BiemhJQ0x0ZnM3Mjk0c29pSVU5MEtBdk1zakF3ZWV4dEtZOTR5VE9iTmk0bklmYVpEajJ4SUVCWVJvbGh2R2UwbmVHcEN5NEozRV9oMnZ1ckgzWXZLMUFQdVpIcjEyM3ZGU3VWcVBNaEFfVVIzXzdRb2hLdE5jWUE0cXVad1paUXlGdm5XSnFhbEFJOHpJaVFOYkladVlIVkhsS1QwN1FPSWV4WQ?oc=5",
-      "source": "Investing.com",
-      "published": "Mon, 07 Dec 2026 21:45:37 GMT"
-    },
-    {
-      "title": "Meta Platforms Has Been Dead Money This Year. Here's Why You Should Buy the Dip. - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcGRIWXN3bWpISXo3T3Y1YTF3aXVzTmxXVnhpRmd6U1F1djhXTFlpcFdnc2ZGeWJJNTExNUZSN1RHRzB3SmM2ekJzTGZhWDB5R3p3amtNS2NuWHE5VWRQWGZPMHFVWlVlb0hxMUoyOFMxOXI3R2c4RFFXY3pwSVZ3TEZ0VVN4MFh1bDh2OTlNSzBOSkI3REcwc191aVVCR3lPWlE?oc=5",
-      "source": "Nasdaq",
-      "published": "Sat, 05 Dec 2026 18:50:00 GMT"
-    },
-    {
-      "title": "Meta Stock Moves Lower: What's Going On? - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGQxdHBJdVE3XzFoRDB2d1d2aHVMUkxYWjZjSnNrWkd2b2Z5OHJJZFlKVktsNUR4UWVOOWhaY3oxdF9ZaFpVSzVwc0RpeE5MR1EzUURJbUE1eVRVTGdHNjZtTF91UkhzTFoyd0pQRUQ2X3lYOEtoekFpWGdLOER6eF9QRE5JQi1FLU5xQ3BkTG5vZEJKWHhUZ0RQYTBuUEU?oc=5",
-      "source": "Benzinga",
-      "published": "Thu, 03 Dec 2026 19:53:54 GMT"
-    },
-    {
       "title": "Meta Platforms Has Been Dead Money This Year. Here's Why You Should Buy the Dip. - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVkZ6SmJ3cXhvQlN1aUFGVVpSNVUzM0J1UllkMEJETnRHSDlKX245UFFxQjNMc3dUYmhGMXhuMTJMQW1RN2Fqd1VDYS1NTDlZd3hOdjBtaTNoMF93aGFscjhMNHlBUFZHMzlHbTZhSkxFOUxWNmpmYU9WRG5TU0hVOFVQR0t5UV9keU1GVnFuM2NlLWxaRFppRl9zN20?oc=5",
       "source": "Yahoo Finance",
       "published": "Sat, 05 Dec 2026 18:50:02 GMT"
-    },
-    {
-      "title": "Meta Platforms (META): Sands Capital Sees AI Driving Durable Advertising Growth - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRy1LSmNJWURzQU1TYWtXNEo5a2FwUGNXUDI2NWF1cHp3Nk9KTzUtYlFyWHg4NEdrNkJrckx0cE9IUFktbDJmWVpybHg4cTBpYnNQbTV2dnduMFppSUZJY0xRVExxYlI0UzZjTnU3dHFqeU5tbHZKQXpYYXQtMDRzcUdFUlF0UmdYZ1lobXZzdm9RYndPVmZYdDRn?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Mon, 07 Dec 2026 14:27:09 GMT"
-    },
-    {
-      "title": "Meta Platforms (META) Expands Muse Shopping In The UK, Is The Stock Still A Bargain? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdjEyTVRlcWZuVV9PRHBXVFFkUGRqem8zWVh6R2tqb0lfb19HR1BpaTgtZ185eGFKWXpsakNra2dwMWNtU25sYlNaTjJOSjYxRS1YbERkZ0I4UHlEa0JJUHBLOVlOd0hoWTJpOGF1U25pTGVldl9pbzhfclFacXE1T056SXVqbUdsTnV0c2k2RHJDU0t6dTlLLXlTU1NFZw?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Wed, 25 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Will AI Compute Deals Change Meta Stock Narrative - Webull",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnM1JHaTBZNEJGTmZZcFNacjFXdkFiRlNGa2dPYmQwMnRYLThOdFJ1aWZrLVBIbzFOWkFGN2dMYWlvdzNqR1VkNzFZM2VlMFBJZ0VfektSMXA?oc=5",
-      "source": "Webull",
-      "published": "Fri, 04 Dec 2026 23:06:18 GMT"
-    },
-    {
-      "title": "Do You Really Understand Meta Stock’s Risk? - Trefis",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHd6ck5QMXNUS2R2ZldzaHBLOU1Ubng2R01wQmV2Tm5hdjkyRkdXcnZOQzFtZ1RJNDk5Vlo5NEJmMlVqMmp1YkYtSkpIdVpmdUt6YzZrOEdIU2h6RW1KTHAwVm4tbDVQel9lMmFSaU1hSWFFRGZtWklDbXFzeWt3ejM0cDg3c3JpRFFmRV9nT1BROHhzSTlQOWZqbjhwdTNQNkhRXw?oc=5",
-      "source": "Trefis",
-      "published": "Wed, 02 Dec 2026 14:53:30 GMT"
-    },
-    {
-      "title": "Shopify Stock Rises as Meta Expands AI Shopping Agent in Europe - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU0QwV3ljbmExV3dDUWhPT1Fhb0tLeUpCRDgtQXRwS1JSN0dOa1RKZE10VlZMLWlVZi1nUGFMbG1ETVcyZFozNm43YW1FanZaVmN0SzdDMzM1VnlVR05DalJJVFgza2lnd0pmaE5YYmNCSlhBNEhvc2UtVjgzcExVaFhNbDlpY1RWM1ljRHBhRUxCMGMwSklhMUFwRlVYdVpxSUtZWXVUZHJ2MTVacnRxeUlUOFp5OTBib3FTbkF1ei1oUQ?oc=5",
-      "source": "Benzinga",
-      "published": "Mon, 07 Dec 2026 17:47:08 GMT"
     }
   ]
 }
