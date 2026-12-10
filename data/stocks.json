@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:37:13+09:00",
+  "updated_at": "2026-12-10T10:19:40+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -13,248 +13,248 @@
     {
       "symbol": "MBX",
       "name": "MBX Biosciences, Inc.",
-      "price": 77.0901,
-      "change_percent": 57.36,
-      "volume": 5665915,
+      "price": 80.38,
+      "change_percent": 64.07,
+      "volume": 7750952,
       "avg_volume_3m": 567719,
-      "relative_volume": 9.98,
-      "market_cap": 3828006400,
+      "relative_volume": 13.65,
+      "market_cap": 3991370240,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +57.4% 상승, 거래량 3개월 평균 대비 10.0배",
-      "score": 572.45
+      "reason": "장중 +64.1% 상승, 거래량 3개월 평균 대비 13.7배",
+      "score": 874.79
     },
     {
       "symbol": "MOD",
       "name": "Modexus Solutions, Inc.",
-      "price": 252.05,
-      "change_percent": 23.21,
-      "volume": 21853503,
+      "price": 251.0,
+      "change_percent": 22.7,
+      "volume": 30906773,
       "avg_volume_3m": 2130574,
-      "relative_volume": 10.26,
-      "market_cap": 13408283648,
+      "relative_volume": 14.51,
+      "market_cap": 13352426496,
       "exchange": "NYSE",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +23.2% 상승, 거래량 3개월 평균 대비 10.3배, 거래대금 상위 종목",
-      "score": 238.05
+      "reason": "장중 +22.7% 상승, 거래량 3개월 평균 대비 14.5배, 거래대금 상위 종목",
+      "score": 329.24
     },
     {
       "symbol": "AVAV",
       "name": "AeroVironment, Inc.",
-      "price": 137.88,
-      "change_percent": 31.77,
-      "volume": 5981435,
+      "price": 140.05,
+      "change_percent": 33.84,
+      "volume": 8628681,
       "avg_volume_3m": 1596220,
-      "relative_volume": 3.75,
-      "market_cap": 7007158784,
+      "relative_volume": 5.41,
+      "market_cap": 7117440000,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +31.8% 상승, 거래량 3개월 평균 대비 3.7배",
-      "score": 119.04
+      "reason": "장중 +33.8% 상승, 거래량 3개월 평균 대비 5.4배",
+      "score": 182.93
     },
     {
       "symbol": "CHWY",
       "name": "Chewy, Inc.",
-      "price": 26.495,
-      "change_percent": 28.81,
-      "volume": 30420331,
+      "price": 26.38,
+      "change_percent": 28.25,
+      "volume": 48792912,
       "avg_volume_3m": 8211607,
-      "relative_volume": 3.7,
-      "market_cap": 10649063424,
+      "relative_volume": 5.94,
+      "market_cap": 10602841088,
       "exchange": "NYSE",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +28.8% 상승, 거래량 3개월 평균 대비 3.7배, 거래대금 상위 종목",
-      "score": 106.73
+      "reason": "장중 +28.2% 상승, 거래량 3개월 평균 대비 5.9배, 거래대금 상위 종목",
+      "score": 167.83
     },
     {
       "symbol": "DNTH",
       "name": "Dianthus Therapeutics, Inc.",
-      "price": 95.375,
-      "change_percent": 17.62,
-      "volume": 2781750,
+      "price": 98.09,
+      "change_percent": 20.96,
+      "volume": 4451244,
       "avg_volume_3m": 993923,
-      "relative_volume": 2.8,
-      "market_cap": 5370824704,
+      "relative_volume": 4.48,
+      "market_cap": 5523713536,
       "exchange": "NasdaqCM",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +17.6% 상승, 거래량 3개월 평균 대비 2.8배",
-      "score": 49.3
+      "reason": "장중 +21.0% 상승, 거래량 3개월 평균 대비 4.5배",
+      "score": 93.89
     },
     {
       "symbol": "NAVN",
       "name": "Navan, Inc.",
-      "price": 34.1,
-      "change_percent": 18.61,
-      "volume": 8012281,
+      "price": 33.84,
+      "change_percent": 17.7,
+      "volume": 12459817,
       "avg_volume_3m": 3282739,
-      "relative_volume": 2.44,
-      "market_cap": 8879997952,
+      "relative_volume": 3.8,
+      "market_cap": 8812291072,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +18.6% 상승, 거래량 3개월 평균 대비 2.4배",
-      "score": 45.42
-    },
-    {
-      "symbol": "SAIL",
-      "name": "SailPoint, Inc.",
-      "price": 24.635,
-      "change_percent": -5.94,
-      "volume": 15521763,
-      "avg_volume_3m": 5509393,
-      "relative_volume": 2.82,
-      "market_cap": 14064407552,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -5.9% 하락, 거래량 3개월 평균 대비 2.8배, 거래대금 상위 종목",
-      "score": 16.73
+      "reason": "장중 +17.7% 상승, 거래량 3개월 평균 대비 3.8배",
+      "score": 67.2
     },
     {
       "symbol": "MARA",
       "name": "MARA Holdings, Inc.",
-      "price": 5.375,
-      "change_percent": 13.52,
-      "volume": 38692298,
+      "price": 5.52,
+      "change_percent": 16.58,
+      "volume": 60054728,
       "avg_volume_3m": 40060757,
-      "relative_volume": 0.97,
-      "market_cap": 2082309376,
+      "relative_volume": 1.5,
+      "market_cap": 2138483328,
       "exchange": "NasdaqCM",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +13.5% 상승, 거래량 3개월 평균 대비 1.0배, 거래대금 상위 종목",
-      "score": 13.05
+      "reason": "장중 +16.6% 상승, 거래량 3개월 평균 대비 1.5배, 거래대금 상위 종목",
+      "score": 24.85
     },
     {
-      "symbol": "MSTR",
-      "name": "Strategy Inc",
-      "price": 70.23,
-      "change_percent": 9.05,
-      "volume": 27320795,
-      "avg_volume_3m": 23738109,
-      "relative_volume": 1.15,
-      "market_cap": 30204825600,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers",
-        "most_actives"
-      ],
-      "reason": "장중 +9.1% 상승, 거래량 3개월 평균 대비 1.2배, 거래대금 상위 종목",
-      "score": 10.42
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology, Inc.",
-      "price": 731.74,
-      "change_percent": 10.03,
-      "volume": 30165677,
-      "avg_volume_3m": 30436000,
-      "relative_volume": 0.99,
-      "market_cap": 830476779520,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers",
-        "most_actives"
-      ],
-      "reason": "장중 +10.0% 상승, 거래량 3개월 평균 대비 1.0배, 거래대금 상위 종목",
-      "score": 9.94
-    },
-    {
-      "symbol": "COIN",
-      "name": "Coinbase Global, Inc.",
-      "price": 108.055,
-      "change_percent": 9.51,
-      "volume": 9788051,
-      "avg_volume_3m": 9486512,
-      "relative_volume": 1.03,
-      "market_cap": 28609011712,
-      "exchange": "NasdaqGS",
+      "symbol": "PL",
+      "name": "Planet Labs PBC",
+      "price": 11.82,
+      "change_percent": 9.44,
+      "volume": 22042964,
+      "avg_volume_3m": 8626276,
+      "relative_volume": 2.56,
+      "market_cap": 4300683264,
+      "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +9.5% 상승, 거래량 3개월 평균 대비 1.0배",
-      "score": 9.81
+      "reason": "장중 +9.4% 상승, 거래량 3개월 평균 대비 2.6배",
+      "score": 24.13
+    },
+    {
+      "symbol": "CIFR",
+      "name": "Cipher Digital Inc.",
+      "price": 7.55,
+      "change_percent": 14.74,
+      "volume": 60435524,
+      "avg_volume_3m": 47276534,
+      "relative_volume": 1.28,
+      "market_cap": 3445556736,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers",
+        "most_actives"
+      ],
+      "reason": "장중 +14.7% 상승, 거래량 3개월 평균 대비 1.3배, 거래대금 상위 종목",
+      "score": 18.84
+    },
+    {
+      "symbol": "RIVN",
+      "name": "Rivian Automotive, Inc.",
+      "price": 10.81,
+      "change_percent": -8.7,
+      "volume": 59956501,
+      "avg_volume_3m": 27781290,
+      "relative_volume": 2.16,
+      "market_cap": 15781374976,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "most_actives"
+      ],
+      "reason": "장중 -8.7% 하락, 거래량 3개월 평균 대비 2.2배, 거래대금 상위 종목",
+      "score": 18.77
+    },
+    {
+      "symbol": "VKTX",
+      "name": "Viking Therapeutics, Inc.",
+      "price": 34.95,
+      "change_percent": 13.07,
+      "volume": 7964275,
+      "avg_volume_3m": 5654825,
+      "relative_volume": 1.41,
+      "market_cap": 4456900608,
+      "exchange": "NasdaqCM",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +13.1% 상승, 거래량 3개월 평균 대비 1.4배",
+      "score": 18.41
     },
     {
       "symbol": "SNPS",
       "name": "Synopsys, Inc.",
-      "price": 447.945,
-      "change_percent": 6.7,
-      "volume": 2364991,
+      "price": 457.33,
+      "change_percent": 8.94,
+      "volume": 4347703,
       "avg_volume_3m": 2111120,
-      "relative_volume": 1.12,
-      "market_cap": 85842673664,
+      "relative_volume": 2.06,
+      "market_cap": 87641178112,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +6.7% 상승, 거래량 3개월 평균 대비 1.1배",
-      "score": 7.51
+      "reason": "장중 +8.9% 상승, 거래량 3개월 평균 대비 2.1배",
+      "score": 18.41
     },
     {
-      "symbol": "NU",
-      "name": "Nu Holdings Ltd.",
-      "price": 12.955,
-      "change_percent": 7.87,
-      "volume": 67541595,
-      "avg_volume_3m": 78337280,
-      "relative_volume": 0.86,
-      "market_cap": 62683209728,
-      "exchange": "NYSE",
+      "symbol": "MU",
+      "name": "Micron Technology, Inc.",
+      "price": 739.08,
+      "change_percent": 11.13,
+      "volume": 49170619,
+      "avg_volume_3m": 30436000,
+      "relative_volume": 1.62,
+      "market_cap": 838807257088,
+      "exchange": "NasdaqGS",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +7.9% 상승, 거래량 3개월 평균 대비 0.9배, 거래대금 상위 종목",
-      "score": 6.79
+      "reason": "장중 +11.1% 상승, 거래량 3개월 평균 대비 1.6배, 거래대금 상위 종목",
+      "score": 17.98
     },
     {
-      "symbol": "KRMN",
-      "name": "Karman Holdings Inc.",
-      "price": 34.0982,
-      "change_percent": 11.61,
-      "volume": 1933135,
-      "avg_volume_3m": 3508847,
-      "relative_volume": 0.55,
-      "market_cap": 4519161344,
+      "symbol": "MSTR",
+      "name": "Strategy Inc",
+      "price": 70.1,
+      "change_percent": 8.85,
+      "volume": 45460032,
+      "avg_volume_3m": 23738109,
+      "relative_volume": 1.92,
+      "market_cap": 30148913152,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers",
+        "most_actives"
+      ],
+      "reason": "장중 +8.9% 상승, 거래량 3개월 평균 대비 1.9배, 거래대금 상위 종목",
+      "score": 16.95
+    },
+    {
+      "symbol": "CNR",
+      "name": "Core Natural Resources, Inc.",
+      "price": 77.78,
+      "change_percent": 10.01,
+      "volume": 952877,
+      "avg_volume_3m": 587123,
+      "relative_volume": 1.62,
+      "market_cap": 3787602432,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +11.6% 상승, 거래량 3개월 평균 대비 0.6배",
-      "score": 6.4
-    },
-    {
-      "symbol": "GLXY",
-      "name": "Galaxy Digital Inc.",
-      "price": 10.723,
-      "change_percent": 8.31,
-      "volume": 6024151,
-      "avg_volume_3m": 7898873,
-      "relative_volume": 0.76,
-      "market_cap": 4136257280,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +8.3% 상승, 거래량 3개월 평균 대비 0.8배",
-      "score": 6.34
+      "reason": "장중 +10.0% 상승, 거래량 3개월 평균 대비 1.6배",
+      "score": 16.25
     }
   ]
 }
