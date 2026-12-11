@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T05:28:30+09:00",
+  "updated_at": "2026-12-11T13:11:39+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -13,244 +13,243 @@
     {
       "symbol": "VKTX",
       "name": "Viking Therapeutics, Inc.",
-      "price": 39.94,
-      "change_percent": 14.27,
-      "volume": 14021028,
-      "avg_volume_3m": 5755801,
-      "relative_volume": 2.44,
-      "market_cap": 5093236224,
+      "price": 40.39,
+      "change_percent": 15.57,
+      "volume": 17416359,
+      "avg_volume_3m": 5756334,
+      "relative_volume": 3.03,
+      "market_cap": 5150621184,
       "exchange": "NasdaqCM",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +14.3% 상승, 거래량 3개월 평균 대비 2.4배",
-      "score": 34.75
+      "reason": "장중 +15.6% 상승, 거래량 3개월 평균 대비 3.0배",
+      "score": 47.09
     },
     {
       "symbol": "UEC",
       "name": "Uranium Energy Corp.",
-      "price": 5.055,
-      "change_percent": -15.75,
-      "volume": 21820923,
-      "avg_volume_3m": 10429255,
-      "relative_volume": 2.09,
-      "market_cap": 2505180416,
+      "price": 5.05,
+      "change_percent": -15.83,
+      "volume": 27466652,
+      "avg_volume_3m": 10430073,
+      "relative_volume": 2.63,
+      "market_cap": 2502702592,
       "exchange": "NYSE American",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -15.8% 하락, 거래량 3개월 평균 대비 2.1배, 거래대금 상위 종목",
-      "score": 32.95
+      "reason": "장중 -15.8% 하락, 거래량 3개월 평균 대비 2.6배, 거래대금 상위 종목",
+      "score": 41.7
     },
     {
       "symbol": "PL",
       "name": "Planet Labs PBC",
-      "price": 12.35,
-      "change_percent": 4.48,
-      "volume": 21631160,
-      "avg_volume_3m": 8800253,
-      "relative_volume": 2.46,
-      "market_cap": 4493522944,
+      "price": 12.36,
+      "change_percent": 4.57,
+      "volume": 35114566,
+      "avg_volume_3m": 8802069,
+      "relative_volume": 3.99,
+      "market_cap": 4497161216,
       "exchange": "NYSE",
       "sources": [
-        "day_gainers",
-        "most_actives"
+        "day_gainers"
       ],
-      "reason": "장중 +4.5% 상승, 거래량 3개월 평균 대비 2.5배, 거래대금 상위 종목",
-      "score": 11.02
+      "reason": "장중 +4.6% 상승, 거래량 3개월 평균 대비 4.0배",
+      "score": 18.23
     },
     {
       "symbol": "XPEV",
       "name": "XPeng Inc.",
-      "price": 8.47,
-      "change_percent": 6.27,
-      "volume": 13007007,
-      "avg_volume_3m": 7698180,
-      "relative_volume": 1.69,
-      "market_cap": 8114062848,
+      "price": 8.54,
+      "change_percent": 7.15,
+      "volume": 15459197,
+      "avg_volume_3m": 7698353,
+      "relative_volume": 2.01,
+      "market_cap": 8181121024,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +6.3% 상승, 거래량 3개월 평균 대비 1.7배",
-      "score": 10.6
+      "reason": "장중 +7.2% 상승, 거래량 3개월 평균 대비 2.0배",
+      "score": 14.36
     },
     {
       "symbol": "APLD",
       "name": "Applied Digital Corporation",
-      "price": 11.795,
-      "change_percent": -9.62,
-      "volume": 25302931,
-      "avg_volume_3m": 25921282,
-      "relative_volume": 0.98,
-      "market_cap": 3566656256,
+      "price": 11.64,
+      "change_percent": -10.8,
+      "volume": 32167851,
+      "avg_volume_3m": 25925266,
+      "relative_volume": 1.24,
+      "market_cap": 3519786240,
       "exchange": "NasdaqGS",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -9.6% 하락, 거래량 3개월 평균 대비 1.0배, 거래대금 상위 종목",
-      "score": 9.39
+      "reason": "장중 -10.8% 하락, 거래량 3개월 평균 대비 1.2배, 거래대금 상위 종목",
+      "score": 13.41
+    },
+    {
+      "symbol": "MBX",
+      "name": "MBX Biosciences, Inc.",
+      "price": 82.95,
+      "change_percent": 3.2,
+      "volume": 2504486,
+      "avg_volume_3m": 683882,
+      "relative_volume": 3.66,
+      "market_cap": 4118987008,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +3.2% 상승, 거래량 3개월 평균 대비 3.7배",
+      "score": 11.71
     },
     {
       "symbol": "MSTR",
       "name": "Strategy Inc",
-      "price": 64.55,
-      "change_percent": -7.92,
-      "volume": 26159543,
-      "avg_volume_3m": 24242274,
-      "relative_volume": 1.08,
-      "market_cap": 27761946624,
+      "price": 64.33,
+      "change_percent": -8.23,
+      "volume": 34415255,
+      "avg_volume_3m": 24247387,
+      "relative_volume": 1.42,
+      "market_cap": 27667326976,
       "exchange": "NasdaqGS",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -7.9% 하락, 거래량 3개월 평균 대비 1.1배, 거래대금 상위 종목",
-      "score": 8.54
+      "reason": "장중 -8.2% 하락, 거래량 3개월 평균 대비 1.4배, 거래대금 상위 종목",
+      "score": 11.68
     },
     {
       "symbol": "SKYD",
       "name": "Skydance Corporation",
-      "price": 6.95,
-      "change_percent": 7.75,
-      "volume": 24244140,
-      "avg_volume_3m": 24795571,
-      "relative_volume": 0.98,
-      "market_cap": 35057344512,
+      "price": 6.93,
+      "change_percent": 7.44,
+      "volume": 32839254,
+      "avg_volume_3m": 24797096,
+      "relative_volume": 1.32,
+      "market_cap": 34956460032,
       "exchange": "NYSE",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +7.8% 상승, 거래량 3개월 평균 대비 1.0배, 거래대금 상위 종목",
-      "score": 7.58
-    },
-    {
-      "symbol": "HL",
-      "name": "Hecla Mining Company",
-      "price": 12.44,
-      "change_percent": -6.33,
-      "volume": 38131376,
-      "avg_volume_3m": 35216826,
-      "relative_volume": 1.08,
-      "market_cap": 8356910080,
-      "exchange": "NYSE",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -6.3% 하락, 거래량 3개월 평균 대비 1.1배, 거래대금 상위 종목",
-      "score": 6.85
-    },
-    {
-      "symbol": "WULF",
-      "name": "TeraWulf Inc.",
-      "price": 10.245,
-      "change_percent": -8.45,
-      "volume": 33884410,
-      "avg_volume_3m": 42956593,
-      "relative_volume": 0.79,
-      "market_cap": 5138088960,
-      "exchange": "NasdaqCM",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -8.4% 하락, 거래량 3개월 평균 대비 0.8배, 거래대금 상위 종목",
-      "score": 6.66
+      "reason": "장중 +7.4% 상승, 거래량 3개월 평균 대비 1.3배, 거래대금 상위 종목",
+      "score": 9.86
     },
     {
       "symbol": "SNDK",
       "name": "Sandisk Corporation",
-      "price": 86.8,
-      "change_percent": -7.09,
-      "volume": 80405103,
-      "avg_volume_3m": 91549968,
-      "relative_volume": 0.88,
-      "market_cap": 98805735424,
+      "price": 85.43,
+      "change_percent": -8.55,
+      "volume": 96313051,
+      "avg_volume_3m": 91573574,
+      "relative_volume": 1.05,
+      "market_cap": 97246240768,
       "exchange": "NasdaqGS",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -7.1% 하락, 거래량 3개월 평균 대비 0.9배, 거래대금 상위 종목",
-      "score": 6.22
+      "reason": "장중 -8.6% 하락, 거래량 3개월 평균 대비 1.1배, 거래대금 상위 종목",
+      "score": 9.0
     },
     {
-      "symbol": "OWL",
-      "name": "Blue Owl Capital Inc.",
-      "price": 8.675,
-      "change_percent": -4.67,
-      "volume": 22164335,
-      "avg_volume_3m": 19277515,
-      "relative_volume": 1.15,
-      "market_cap": 13672034304,
+      "symbol": "HL",
+      "name": "Hecla Mining Company",
+      "price": 12.33,
+      "change_percent": -7.15,
+      "volume": 43885594,
+      "avg_volume_3m": 35217219,
+      "relative_volume": 1.25,
+      "market_cap": 8283014656,
       "exchange": "NYSE",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -4.7% 하락, 거래량 3개월 평균 대비 1.1배, 거래대금 상위 종목",
-      "score": 5.37
+      "reason": "장중 -7.2% 하락, 거래량 3개월 평균 대비 1.2배, 거래대금 상위 종목",
+      "score": 8.91
     },
     {
-      "symbol": "SPHR",
-      "name": "Sphere Entertainment Co.",
-      "price": 145.69,
-      "change_percent": 3.04,
-      "volume": 1451335,
-      "avg_volume_3m": 824042,
-      "relative_volume": 1.76,
-      "market_cap": 5286144000,
+      "symbol": "WULF",
+      "name": "TeraWulf Inc.",
+      "price": 10.2,
+      "change_percent": -8.85,
+      "volume": 42181699,
+      "avg_volume_3m": 42958377,
+      "relative_volume": 0.98,
+      "market_cap": 5115520000,
+      "exchange": "NasdaqCM",
+      "sources": [
+        "most_actives"
+      ],
+      "reason": "장중 -8.8% 하락, 거래량 3개월 평균 대비 1.0배, 거래대금 상위 종목",
+      "score": 8.69
+    },
+    {
+      "symbol": "BMNR",
+      "name": "BitMine Immersion Technologies,",
+      "price": 11.65,
+      "change_percent": -6.8,
+      "volume": 43578396,
+      "avg_volume_3m": 36189058,
+      "relative_volume": 1.2,
+      "market_cap": 7298153984,
       "exchange": "NYSE",
       "sources": [
-        "day_gainers"
+        "most_actives"
       ],
-      "reason": "장중 +3.0% 상승, 거래량 3개월 평균 대비 1.8배",
-      "score": 5.36
+      "reason": "장중 -6.8% 하락, 거래량 3개월 평균 대비 1.2배, 거래대금 상위 종목",
+      "score": 8.19
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 126.45,
-      "change_percent": -4.8,
-      "volume": 205069751,
-      "avg_volume_3m": 204745779,
-      "relative_volume": 1.0,
-      "market_cap": 3053388038144,
+      "price": 125.57,
+      "change_percent": -5.46,
+      "volume": 263043196,
+      "avg_volume_3m": 204816547,
+      "relative_volume": 1.28,
+      "market_cap": 3032138645504,
       "exchange": "NasdaqGS",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -4.8% 하락, 거래량 3개월 평균 대비 1.0배, 거래대금 상위 종목",
-      "score": 4.8
+      "reason": "장중 -5.5% 하락, 거래량 3개월 평균 대비 1.3배, 거래대금 상위 종목",
+      "score": 7.01
     },
     {
       "symbol": "CPRT",
       "name": "Copart, Inc.",
-      "price": 32.02,
-      "change_percent": 4.71,
-      "volume": 11639219,
+      "price": 31.95,
+      "change_percent": 4.48,
+      "volume": 17869071,
       "avg_volume_3m": 11537752,
-      "relative_volume": 1.01,
-      "market_cap": 29662623744,
+      "relative_volume": 1.55,
+      "market_cap": 29597777920,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +4.7% 상승, 거래량 3개월 평균 대비 1.0배",
-      "score": 4.75
+      "reason": "장중 +4.5% 상승, 거래량 3개월 평균 대비 1.5배",
+      "score": 6.94
     },
     {
-      "symbol": "SOFI",
-      "name": "SoFi Technologies, Inc.",
-      "price": 12.7525,
-      "change_percent": -4.33,
-      "volume": 54039310,
-      "avg_volume_3m": 51840115,
-      "relative_volume": 1.04,
-      "market_cap": 16550709248,
+      "symbol": "VSNT",
+      "name": "Versant Media Group, Inc.",
+      "price": 37.72,
+      "change_percent": 5.42,
+      "volume": 2409618,
+      "avg_volume_3m": 1950185,
+      "relative_volume": 1.24,
+      "market_cap": 5156048384,
       "exchange": "NasdaqGS",
       "sources": [
-        "most_actives"
+        "day_gainers"
       ],
-      "reason": "장중 -4.3% 하락, 거래량 3개월 평균 대비 1.0배, 거래대금 상위 종목",
-      "score": 4.52
+      "reason": "장중 +5.4% 상승, 거래량 3개월 평균 대비 1.2배",
+      "score": 6.7
     }
   ]
 }
