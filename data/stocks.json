@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:59:36+09:00",
+  "updated_at": "2026-12-12T21:11:11+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -15,17 +15,17 @@
       "name": "Shopify Inc.",
       "price": 161.28,
       "change_percent": 10.31,
-      "volume": 87872139,
-      "avg_volume_3m": 8794646,
-      "relative_volume": 9.99,
+      "volume": 87476610,
+      "avg_volume_3m": 10029912,
+      "relative_volume": 8.72,
       "market_cap": 207490269184,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +10.3% 상승, 거래량 3개월 평균 대비 10.0배, 거래대금 상위 종목",
-      "score": 103.06
+      "reason": "장중 +10.3% 상승, 거래량 3개월 평균 대비 8.7배, 거래대금 상위 종목",
+      "score": 89.96
     },
     {
       "symbol": "GME",
@@ -33,47 +33,31 @@
       "price": 20.8,
       "change_percent": -17.56,
       "volume": 35725901,
-      "avg_volume_3m": 8603007,
-      "relative_volume": 4.15,
+      "avg_volume_3m": 9027368,
+      "relative_volume": 3.96,
       "market_cap": 10501610496,
       "exchange": "NYSE",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -17.6% 하락, 거래량 3개월 평균 대비 4.2배, 거래대금 상위 종목",
-      "score": 72.92
+      "reason": "장중 -17.6% 하락, 거래량 3개월 평균 대비 4.0배, 거래대금 상위 종목",
+      "score": 69.49
     },
     {
       "symbol": "LIFE",
       "name": "Ethos Technologies Inc.",
       "price": 38.32,
       "change_percent": 7.91,
-      "volume": 7859123,
-      "avg_volume_3m": 1619676,
-      "relative_volume": 4.85,
+      "volume": 7858445,
+      "avg_volume_3m": 1717160,
+      "relative_volume": 4.58,
       "market_cap": 2491382528,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +7.9% 상승, 거래량 3개월 평균 대비 4.9배",
-      "score": 38.4
-    },
-    {
-      "symbol": "FER",
-      "name": "Ferrovial N.V.",
-      "price": 60.77,
-      "change_percent": 2.95,
-      "volume": 31781414,
-      "avg_volume_3m": 2649117,
-      "relative_volume": 12.0,
-      "market_cap": 43597438976,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 +2.9% 상승, 거래량 3개월 평균 대비 12.0배, 거래대금 상위 종목",
-      "score": 35.36
+      "reason": "장중 +7.9% 상승, 거래량 3개월 평균 대비 4.6배",
+      "score": 36.21
     },
     {
       "symbol": "ULCC",
@@ -81,47 +65,63 @@
       "price": 9.17,
       "change_percent": 13.91,
       "volume": 8139432,
-      "avg_volume_3m": 3487704,
-      "relative_volume": 2.33,
+      "avg_volume_3m": 3560396,
+      "relative_volume": 2.29,
       "market_cap": 2112929024,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +13.9% 상승, 거래량 3개월 평균 대비 2.3배",
-      "score": 32.47
+      "score": 31.81
     },
     {
       "symbol": "HBAN",
       "name": "Huntington Bancshares Incorpora",
       "price": 12.64,
       "change_percent": -6.65,
-      "volume": 117448118,
-      "avg_volume_3m": 24609061,
-      "relative_volume": 4.77,
+      "volume": 117399618,
+      "avg_volume_3m": 26059551,
+      "relative_volume": 4.51,
       "market_cap": 25474496512,
       "exchange": "NasdaqGS",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -6.6% 하락, 거래량 3개월 평균 대비 4.8배, 거래대금 상위 종목",
-      "score": 31.72
+      "reason": "장중 -6.6% 하락, 거래량 3개월 평균 대비 4.5배, 거래대금 상위 종목",
+      "score": 29.94
+    },
+    {
+      "symbol": "FER",
+      "name": "Ferrovial N.V.",
+      "price": 60.77,
+      "change_percent": 2.95,
+      "volume": 31436748,
+      "avg_volume_3m": 3104307,
+      "relative_volume": 10.13,
+      "market_cap": 43597438976,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "most_actives"
+      ],
+      "reason": "장중 +2.9% 상승, 거래량 3개월 평균 대비 10.1배, 거래대금 상위 종목",
+      "score": 29.85
     },
     {
       "symbol": "MMYT",
       "name": "MakeMyTrip Limited",
       "price": 60.2,
       "change_percent": 13.18,
-      "volume": 1798851,
-      "avg_volume_3m": 932196,
-      "relative_volume": 1.93,
+      "volume": 1798600,
+      "avg_volume_3m": 945734,
+      "relative_volume": 1.9,
       "market_cap": 5662331392,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +13.2% 상승, 거래량 3개월 평균 대비 1.9배",
-      "score": 25.43
+      "score": 25.06
     },
     {
       "symbol": "LTM",
@@ -129,31 +129,31 @@
       "price": 53.57,
       "change_percent": 9.8,
       "volume": 1890257,
-      "avg_volume_3m": 828079,
-      "relative_volume": 2.28,
+      "avg_volume_3m": 844676,
+      "relative_volume": 2.24,
       "market_cap": 15279970304,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +9.8% 상승, 거래량 3개월 평균 대비 2.3배",
-      "score": 22.36
+      "reason": "장중 +9.8% 상승, 거래량 3개월 평균 대비 2.2배",
+      "score": 21.92
     },
     {
       "symbol": "AGLT",
       "name": "Agility Robotics, Inc.",
       "price": 10.415,
       "change_percent": 14.07,
-      "volume": 5005312,
-      "avg_volume_3m": 3391990,
-      "relative_volume": 1.48,
+      "volume": 4982441,
+      "avg_volume_3m": 3416896,
+      "relative_volume": 1.46,
       "market_cap": 2521366272,
       "exchange": "NasdaqGM",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +14.1% 상승, 거래량 3개월 평균 대비 1.5배",
-      "score": 20.77
+      "score": 20.52
     },
     {
       "symbol": "UAL",
@@ -161,96 +161,96 @@
       "price": 113.19,
       "change_percent": 10.81,
       "volume": 8924772,
-      "avg_volume_3m": 4761942,
-      "relative_volume": 1.87,
+      "avg_volume_3m": 4827048,
+      "relative_volume": 1.85,
       "market_cap": 36774793216,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +10.8% 상승, 거래량 3개월 평균 대비 1.9배",
-      "score": 20.26
+      "reason": "장중 +10.8% 상승, 거래량 3개월 평균 대비 1.8배",
+      "score": 19.98
     },
     {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor Corporati",
       "price": 149.03,
       "change_percent": 8.98,
-      "volume": 6093679,
-      "avg_volume_3m": 2762907,
-      "relative_volume": 2.21,
+      "volume": 6082822,
+      "avg_volume_3m": 2814820,
+      "relative_volume": 2.16,
       "market_cap": 21195894784,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +9.0% 상승, 거래량 3개월 평균 대비 2.2배",
-      "score": 19.81
+      "score": 19.41
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
       "price": 350.8,
       "change_percent": 8.72,
-      "volume": 59666364,
-      "avg_volume_3m": 26794646,
-      "relative_volume": 2.23,
+      "volume": 58049413,
+      "avg_volume_3m": 27306673,
+      "relative_volume": 2.13,
       "market_cap": 1674589372416,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +8.7% 상승, 거래량 3개월 평균 대비 2.2배, 거래대금 상위 종목",
-      "score": 19.42
+      "reason": "장중 +8.7% 상승, 거래량 3개월 평균 대비 2.1배, 거래대금 상위 종목",
+      "score": 18.54
     },
     {
       "symbol": "DNTH",
       "name": "Dianthus Therapeutics, Inc.",
       "price": 100.71,
       "change_percent": 6.63,
-      "volume": 2969389,
-      "avg_volume_3m": 1069247,
-      "relative_volume": 2.78,
+      "volume": 2969327,
+      "avg_volume_3m": 1098935,
+      "relative_volume": 2.7,
       "market_cap": 5671252992,
       "exchange": "NasdaqCM",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +6.6% 상승, 거래량 3개월 평균 대비 2.8배",
-      "score": 18.41
+      "reason": "장중 +6.6% 상승, 거래량 3개월 평균 대비 2.7배",
+      "score": 17.91
     },
     {
       "symbol": "IREN",
       "name": "IREN LIMITED",
       "price": 12.06,
       "change_percent": -12.23,
-      "volume": 87900762,
-      "avg_volume_3m": 63193025,
-      "relative_volume": 1.39,
+      "volume": 86371851,
+      "avg_volume_3m": 63565126,
+      "relative_volume": 1.36,
       "market_cap": 5117750272,
       "exchange": "NasdaqGS",
       "sources": [
         "most_actives"
       ],
       "reason": "장중 -12.2% 하락, 거래량 3개월 평균 대비 1.4배, 거래대금 상위 종목",
-      "score": 17.01
+      "score": 16.61
     },
     {
-      "symbol": "PL",
-      "name": "Planet Labs PBC",
-      "price": 11.85,
-      "change_percent": -4.13,
-      "volume": 36077102,
-      "avg_volume_3m": 9187993,
-      "relative_volume": 3.93,
-      "market_cap": 4311599104,
-      "exchange": "NYSE",
+      "symbol": "AFRM",
+      "name": "Affirm Holdings, Inc.",
+      "price": 66.17,
+      "change_percent": 7.35,
+      "volume": 9492854,
+      "avg_volume_3m": 4395545,
+      "relative_volume": 2.16,
+      "market_cap": 22432552960,
+      "exchange": "NasdaqGS",
       "sources": [
-        "most_actives"
+        "day_gainers"
       ],
-      "reason": "장중 -4.1% 하락, 거래량 3개월 평균 대비 3.9배, 거래대금 상위 종목",
-      "score": 16.2
+      "reason": "장중 +7.3% 상승, 거래량 3개월 평균 대비 2.2배",
+      "score": 15.87
     }
   ]
 }
