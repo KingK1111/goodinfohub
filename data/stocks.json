@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T17:19:18+09:00",
+  "updated_at": "2026-12-16T01:25:52+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -11,245 +11,245 @@
   },
   "candidates": [
     {
-      "symbol": "PRM",
-      "name": "Perimeter Group Inc.",
-      "price": 31.5,
-      "change_percent": 11.5,
-      "volume": 10628254,
-      "avg_volume_3m": 1248215,
-      "relative_volume": 8.51,
-      "market_cap": 5160390656,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +11.5% 상승, 거래량 3개월 평균 대비 8.5배",
-      "score": 97.96
-    },
-    {
-      "symbol": "ORKA",
-      "name": "Oruka Therapeutics, Inc.",
-      "price": 109.37,
-      "change_percent": 16.26,
-      "volume": 5952163,
-      "avg_volume_3m": 1072061,
-      "relative_volume": 5.55,
-      "market_cap": 7417731584,
+      "symbol": "RLAY",
+      "name": "Relay Therapeutics, Inc.",
+      "price": 22.805,
+      "change_percent": 16.45,
+      "volume": 4756594,
+      "avg_volume_3m": 2985773,
+      "relative_volume": 1.59,
+      "market_cap": 5038980608,
       "exchange": "NasdaqGM",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +16.3% 상승, 거래량 3개월 평균 대비 5.6배",
-      "score": 90.3
+      "reason": "장중 +16.4% 상승, 거래량 3개월 평균 대비 1.6배",
+      "score": 26.21
     },
     {
-      "symbol": "BRVE",
-      "name": "Braveheart Bio, Inc.",
-      "price": 34.26,
-      "change_percent": 24.45,
-      "volume": 1642502,
-      "avg_volume_3m": 575006,
-      "relative_volume": 2.86,
-      "market_cap": 2811776256,
-      "exchange": "NasdaqGM",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +24.4% 상승, 거래량 3개월 평균 대비 2.9배",
-      "score": 69.83
-    },
-    {
-      "symbol": "USAR",
-      "name": "USA Rare Earth, Inc.",
-      "price": 5.41,
-      "change_percent": -15.2,
-      "volume": 53488753,
-      "avg_volume_3m": 15823968,
-      "relative_volume": 3.38,
-      "market_cap": 2030480768,
-      "exchange": "NasdaqGM",
+      "symbol": "SLS",
+      "name": "SELLAS Life Sciences Group, Inc",
+      "price": 11.785,
+      "change_percent": -16.74,
+      "volume": 10643994,
+      "avg_volume_3m": 10235922,
+      "relative_volume": 1.04,
+      "market_cap": 2558857984,
+      "exchange": "NasdaqCM",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -15.2% 하락, 거래량 3개월 평균 대비 3.4배, 거래대금 상위 종목",
-      "score": 51.39
+      "reason": "장중 -16.7% 하락, 거래량 3개월 평균 대비 1.0배, 거래대금 상위 종목",
+      "score": 17.41
     },
     {
-      "symbol": "BMY",
-      "name": "Bristol-Myers Squibb Company",
-      "price": 54.87,
-      "change_percent": -8.4,
-      "volume": 47441340,
-      "avg_volume_3m": 12296820,
-      "relative_volume": 3.86,
-      "market_cap": 112158990336,
-      "exchange": "NYSE",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -8.4% 하락, 거래량 3개월 평균 대비 3.9배, 거래대금 상위 종목",
-      "score": 32.4
-    },
-    {
-      "symbol": "PFG",
-      "name": "Principal Financial Group Inc",
-      "price": 94.12,
-      "change_percent": 5.0,
-      "volume": 5689271,
-      "avg_volume_3m": 1350590,
-      "relative_volume": 4.21,
-      "market_cap": 19988873216,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +5.0% 상승, 거래량 3개월 평균 대비 4.2배",
-      "score": 21.05
-    },
-    {
-      "symbol": "LNC",
-      "name": "Lincoln National Corporation",
-      "price": 36.74,
-      "change_percent": 7.36,
-      "volume": 4924043,
-      "avg_volume_3m": 2034834,
-      "relative_volume": 2.42,
-      "market_cap": 6996144128,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +7.4% 상승, 거래량 3개월 평균 대비 2.4배",
-      "score": 17.82
-    },
-    {
-      "symbol": "XE",
-      "name": "X-Energy, Inc.",
-      "price": 8.57,
-      "change_percent": 10.3,
-      "volume": 10732600,
-      "avg_volume_3m": 6579288,
-      "relative_volume": 1.63,
-      "market_cap": 3482557440,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +10.3% 상승, 거래량 3개월 평균 대비 1.6배",
-      "score": 16.8
-    },
-    {
-      "symbol": "SKYD",
-      "name": "Skydance Corporation",
-      "price": 7.74,
-      "change_percent": 9.63,
-      "volume": 38296592,
-      "avg_volume_3m": 25316968,
-      "relative_volume": 1.51,
-      "market_cap": 39042281472,
+      "symbol": "ORCL",
+      "name": "Oracle Corporation",
+      "price": 108.49,
+      "change_percent": 10.03,
+      "volume": 50066434,
+      "avg_volume_3m": 35040187,
+      "relative_volume": 1.43,
+      "market_cap": 338240143360,
       "exchange": "NYSE",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +9.6% 상승, 거래량 3개월 평균 대비 1.5배, 거래대금 상위 종목",
-      "score": 14.57
+      "reason": "장중 +10.0% 상승, 거래량 3개월 평균 대비 1.4배, 거래대금 상위 종목",
+      "score": 14.33
     },
     {
-      "symbol": "ACAD",
-      "name": "ACADIA Pharmaceuticals Inc.",
-      "price": 19.0,
-      "change_percent": 6.03,
-      "volume": 4656600,
-      "avg_volume_3m": 2271588,
-      "relative_volume": 2.05,
-      "market_cap": 3283750656,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +6.0% 상승, 거래량 3개월 평균 대비 2.0배",
-      "score": 12.35
-    },
-    {
-      "symbol": "CMG",
-      "name": "Chipotle Mexican Grill, Inc.",
-      "price": 37.69,
-      "change_percent": -5.8,
-      "volume": 39016075,
-      "avg_volume_3m": 18440236,
-      "relative_volume": 2.12,
-      "market_cap": 47676903424,
-      "exchange": "NYSE",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -5.8% 하락, 거래량 3개월 평균 대비 2.1배, 거래대금 상위 종목",
-      "score": 12.27
-    },
-    {
-      "symbol": "DDOG",
-      "name": "Datadog, Inc.",
-      "price": 176.0,
-      "change_percent": 6.44,
-      "volume": 6071792,
-      "avg_volume_3m": 4377093,
-      "relative_volume": 1.39,
-      "market_cap": 63543492608,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +6.4% 상승, 거래량 3개월 평균 대비 1.4배",
-      "score": 8.93
-    },
-    {
-      "symbol": "WULF",
-      "name": "TeraWulf Inc.",
-      "price": 8.71,
-      "change_percent": -5.74,
-      "volume": 66356075,
-      "avg_volume_3m": 43672206,
-      "relative_volume": 1.52,
-      "market_cap": 4368252928,
-      "exchange": "NasdaqCM",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -5.7% 하락, 거래량 3개월 평균 대비 1.5배, 거래대금 상위 종목",
-      "score": 8.72
-    },
-    {
-      "symbol": "COAG",
-      "name": "Hemab Therapeutics Holdings, In",
-      "price": 46.53,
-      "change_percent": 9.66,
-      "volume": 457624,
-      "avg_volume_3m": 514593,
+      "symbol": "MANE",
+      "name": "Veradermics, Incorporated",
+      "price": 146.79,
+      "change_percent": 14.03,
+      "volume": 645377,
+      "avg_volume_3m": 722623,
       "relative_volume": 0.89,
-      "market_cap": 2174375168,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +9.7% 상승, 거래량 3개월 평균 대비 0.9배",
-      "score": 8.59
-    },
-    {
-      "symbol": "CTRI",
-      "name": "Centuri Holdings, Inc.",
-      "price": 22.47,
-      "change_percent": 7.26,
-      "volume": 2970812,
-      "avg_volume_3m": 2526495,
-      "relative_volume": 1.18,
-      "market_cap": 2268741632,
+      "market_cap": 6193872896,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +7.3% 상승, 거래량 3개월 평균 대비 1.2배",
-      "score": 8.53
+      "reason": "장중 +14.0% 상승, 거래량 3개월 평균 대비 0.9배",
+      "score": 12.53
+    },
+    {
+      "symbol": "NET",
+      "name": "Cloudflare, Inc.",
+      "price": 339.08,
+      "change_percent": 8.84,
+      "volume": 5162412,
+      "avg_volume_3m": 4194112,
+      "relative_volume": 1.23,
+      "market_cap": 121523642368,
+      "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +8.8% 상승, 거래량 3개월 평균 대비 1.2배",
+      "score": 10.88
+    },
+    {
+      "symbol": "ABVX",
+      "name": "Abivax SA",
+      "price": 79.18,
+      "change_percent": 11.1,
+      "volume": 1163505,
+      "avg_volume_3m": 1442825,
+      "relative_volume": 0.81,
+      "market_cap": 6932938752,
+      "exchange": "NasdaqGM",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +11.1% 상승, 거래량 3개월 평균 대비 0.8배",
+      "score": 8.95
+    },
+    {
+      "symbol": "HSAI",
+      "name": "Hesai Group",
+      "price": 14.93,
+      "change_percent": 9.46,
+      "volume": 1453498,
+      "avg_volume_3m": 1537122,
+      "relative_volume": 0.95,
+      "market_cap": 2329782272,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +9.5% 상승, 거래량 3개월 평균 대비 0.9배",
+      "score": 8.94
+    },
+    {
+      "symbol": "QNT",
+      "name": "Quantinuum Inc.",
+      "price": 57.205,
+      "change_percent": 12.63,
+      "volume": 1881681,
+      "avg_volume_3m": 2857155,
+      "relative_volume": 0.66,
+      "market_cap": 15324889088,
+      "exchange": "NasdaqGM",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +12.6% 상승, 거래량 3개월 평균 대비 0.7배",
+      "score": 8.32
+    },
+    {
+      "symbol": "KOD",
+      "name": "Kodiak Sciences Inc",
+      "price": 126.755,
+      "change_percent": 6.48,
+      "volume": 1602773,
+      "avg_volume_3m": 1824544,
+      "relative_volume": 0.88,
+      "market_cap": 8289212928,
+      "exchange": "NasdaqGM",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +6.5% 상승, 거래량 3개월 평균 대비 0.9배",
+      "score": 5.69
+    },
+    {
+      "symbol": "PFE",
+      "name": "Pfizer, Inc.",
+      "price": 26.67,
+      "change_percent": -4.61,
+      "volume": 35909167,
+      "avg_volume_3m": 32801903,
+      "relative_volume": 1.09,
+      "market_cap": 152015093760,
+      "exchange": "NYSE",
+      "sources": [
+        "most_actives"
+      ],
+      "reason": "장중 -4.6% 하락, 거래량 3개월 평균 대비 1.1배, 거래대금 상위 종목",
+      "score": 5.05
+    },
+    {
+      "symbol": "RYTM",
+      "name": "Rhythm Pharmaceuticals, Inc.",
+      "price": 127.2,
+      "change_percent": -0.43,
+      "volume": 14489300,
+      "avg_volume_3m": 1256487,
+      "relative_volume": 11.53,
+      "market_cap": 8818890752,
+      "exchange": "NasdaqGM",
+      "sources": [
+        "most_actives"
+      ],
+      "reason": "장중 -0.4% 하락, 거래량 3개월 평균 대비 11.5배, 거래대금 상위 종목",
+      "score": 4.96
+    },
+    {
+      "symbol": "BB",
+      "name": "BlackBerry Limited",
+      "price": 11.42,
+      "change_percent": 7.13,
+      "volume": 7365517,
+      "avg_volume_3m": 15136336,
+      "relative_volume": 0.49,
+      "market_cap": 6703908352,
+      "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +7.1% 상승, 거래량 3개월 평균 대비 0.5배",
+      "score": 3.47
+    },
+    {
+      "symbol": "CBRS",
+      "name": "Cerebras Systems Inc.",
+      "price": 111.065,
+      "change_percent": 8.86,
+      "volume": 3901674,
+      "avg_volume_3m": 10961682,
+      "relative_volume": 0.36,
+      "market_cap": 26989168640,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +8.9% 상승, 거래량 3개월 평균 대비 0.4배",
+      "score": 3.15
+    },
+    {
+      "symbol": "VSAT",
+      "name": "ViaSat, Inc.",
+      "price": 67.44,
+      "change_percent": 7.84,
+      "volume": 959012,
+      "avg_volume_3m": 2470890,
+      "relative_volume": 0.39,
+      "market_cap": 9386945536,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +7.8% 상승, 거래량 3개월 평균 대비 0.4배",
+      "score": 3.04
+    },
+    {
+      "symbol": "INFQ",
+      "name": "Infleqtion, Inc.",
+      "price": 9.08,
+      "change_percent": 7.08,
+      "volume": 3369803,
+      "avg_volume_3m": 7997888,
+      "relative_volume": 0.42,
+      "market_cap": 2054322176,
+      "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +7.1% 상승, 거래량 3개월 평균 대비 0.4배",
+      "score": 2.98
     }
   ]
 }
