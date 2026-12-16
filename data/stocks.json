@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:52:35+09:00",
+  "updated_at": "2026-12-16T13:58:48+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -48,7 +48,7 @@
       "price": 343.54,
       "change_percent": 10.27,
       "volume": 12162777,
-      "avg_volume_3m": 4194112,
+      "avg_volume_3m": 4195747,
       "relative_volume": 2.9,
       "market_cap": 123122081792,
       "exchange": "NYSE",
@@ -56,7 +56,7 @@
         "day_gainers"
       ],
       "reason": "장중 +10.3% 상승, 거래량 3개월 평균 대비 2.9배",
-      "score": 29.79
+      "score": 29.78
     },
     {
       "symbol": "ORCL",
@@ -64,7 +64,7 @@
       "price": 108.32,
       "change_percent": 9.86,
       "volume": 97704234,
-      "avg_volume_3m": 35040187,
+      "avg_volume_3m": 35061149,
       "relative_volume": 2.79,
       "market_cap": 337710120960,
       "exchange": "NYSE",
@@ -73,7 +73,7 @@
         "most_actives"
       ],
       "reason": "장중 +9.9% 상승, 거래량 3개월 평균 대비 2.8배, 거래대금 상위 종목",
-      "score": 27.49
+      "score": 27.47
     },
     {
       "symbol": "MANE",
