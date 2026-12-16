@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:45:17+09:00",
+  "updated_at": "2026-12-17T05:11:11+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -11,246 +11,247 @@
   },
   "candidates": [
     {
+      "symbol": "ALKS",
+      "name": "Alkermes plc",
+      "price": 68.35,
+      "change_percent": 28.02,
+      "volume": 8431696,
+      "avg_volume_3m": 2012067,
+      "relative_volume": 4.19,
+      "market_cap": 11485775872,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +28.0% 상승, 거래량 3개월 평균 대비 4.2배",
+      "score": 117.42
+    },
+    {
       "symbol": "XENE",
       "name": "Xenon Pharmaceuticals Inc.",
-      "price": 53.79,
-      "change_percent": 27.07,
-      "volume": 3914642,
+      "price": 53.04,
+      "change_percent": 25.27,
+      "volume": 7055305,
       "avg_volume_3m": 1889362,
-      "relative_volume": 2.07,
-      "market_cap": 5286735872,
+      "relative_volume": 3.73,
+      "market_cap": 5213022720,
       "exchange": "NasdaqGM",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +27.1% 상승, 거래량 3개월 평균 대비 2.1배",
-      "score": 56.09
+      "reason": "장중 +25.3% 상승, 거래량 3개월 평균 대비 3.7배",
+      "score": 94.37
     },
     {
       "symbol": "EXK",
       "name": "Endeavour Silver Corporation",
-      "price": 7.625,
-      "change_percent": 13.81,
-      "volume": 17134312,
+      "price": 7.795,
+      "change_percent": 16.34,
+      "volume": 35361479,
       "avg_volume_3m": 7371011,
-      "relative_volume": 2.32,
-      "market_cap": 2258732800,
+      "relative_volume": 4.8,
+      "market_cap": 2309091584,
       "exchange": "NYSE",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +13.8% 상승, 거래량 3개월 평균 대비 2.3배, 거래대금 상위 종목",
-      "score": 32.09
-    },
-    {
-      "symbol": "ALKS",
-      "name": "Alkermes plc",
-      "price": 63.83,
-      "change_percent": 19.55,
-      "volume": 3125492,
-      "avg_volume_3m": 2012067,
-      "relative_volume": 1.55,
-      "market_cap": 10726218752,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +19.6% 상승, 거래량 3개월 평균 대비 1.6배",
-      "score": 30.38
+      "reason": "장중 +16.3% 상승, 거래량 3개월 평균 대비 4.8배, 거래대금 상위 종목",
+      "score": 78.4
     },
     {
       "symbol": "ORKA",
       "name": "Oruka Therapeutics, Inc.",
-      "price": 121.0,
-      "change_percent": 14.92,
-      "volume": 2161960,
+      "price": 123.2,
+      "change_percent": 17.01,
+      "volume": 3949179,
       "avg_volume_3m": 1157830,
-      "relative_volume": 1.87,
-      "market_cap": 8383005696,
+      "relative_volume": 3.41,
+      "market_cap": 8535424000,
       "exchange": "NasdaqGM",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +14.9% 상승, 거래량 3개월 평균 대비 1.9배",
-      "score": 27.86
-    },
-    {
-      "symbol": "AG",
-      "name": "First Majestic Silver Corp.",
-      "price": 10.165,
-      "change_percent": -13.64,
-      "volume": 18100411,
-      "avg_volume_3m": 11796200,
-      "relative_volume": 1.53,
-      "market_cap": 5011873792,
-      "exchange": "NYSE",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -13.6% 하락, 거래량 3개월 평균 대비 1.5배, 거래대금 상위 종목",
-      "score": 20.92
+      "reason": "장중 +17.0% 상승, 거래량 3개월 평균 대비 3.4배",
+      "score": 58.02
     },
     {
       "symbol": "JBL",
       "name": "Jabil Inc.",
-      "price": 271.315,
-      "change_percent": 14.21,
-      "volume": 1887493,
+      "price": 283.97,
+      "change_percent": 19.54,
+      "volume": 3309786,
       "avg_volume_3m": 1334656,
-      "relative_volume": 1.41,
-      "market_cap": 27848247296,
+      "relative_volume": 2.48,
+      "market_cap": 29147179008,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +14.2% 상승, 거래량 3개월 평균 대비 1.4배",
-      "score": 20.09
+      "reason": "장중 +19.5% 상승, 거래량 3개월 평균 대비 2.5배",
+      "score": 48.45
     },
     {
       "symbol": "FRVO",
       "name": "Fervo Energy Company",
-      "price": 15.405,
-      "change_percent": 14.11,
-      "volume": 5778909,
+      "price": 16.725,
+      "change_percent": 23.89,
+      "volume": 16051761,
       "avg_volume_3m": 8611069,
-      "relative_volume": 0.67,
-      "market_cap": 4544796160,
+      "relative_volume": 1.86,
+      "market_cap": 4934223872,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +14.1% 상승, 거래량 3개월 평균 대비 0.7배",
-      "score": 9.47
+      "reason": "장중 +23.9% 상승, 거래량 3개월 평균 대비 1.9배",
+      "score": 44.53
     },
     {
-      "symbol": "RKLB",
-      "name": "Rocket Lab Corporation",
-      "price": 51.9328,
-      "change_percent": -8.92,
-      "volume": 13872727,
-      "avg_volume_3m": 18923687,
-      "relative_volume": 0.73,
-      "market_cap": 34949328896,
-      "exchange": "NasdaqGS",
+      "symbol": "AG",
+      "name": "First Majestic Silver Corp.",
+      "price": 10.4901,
+      "change_percent": -10.87,
+      "volume": 37292514,
+      "avg_volume_3m": 11796200,
+      "relative_volume": 3.16,
+      "market_cap": 5172164608,
+      "exchange": "NYSE",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -8.9% 하락, 거래량 3개월 평균 대비 0.7배, 거래대금 상위 종목",
-      "score": 6.54
-    },
-    {
-      "symbol": "TRMB",
-      "name": "Trimble Inc.",
-      "price": 55.85,
-      "change_percent": 8.24,
-      "volume": 1586996,
-      "avg_volume_3m": 2435862,
-      "relative_volume": 0.65,
-      "market_cap": 12803221504,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +8.2% 상승, 거래량 3개월 평균 대비 0.7배",
-      "score": 5.37
-    },
-    {
-      "symbol": "MSTR",
-      "name": "Strategy Inc",
-      "price": 52.155,
-      "change_percent": -8.11,
-      "volume": 15566567,
-      "avg_volume_3m": 24704138,
-      "relative_volume": 0.63,
-      "market_cap": 22720423936,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -8.1% 하락, 거래량 3개월 평균 대비 0.6배, 거래대금 상위 종목",
-      "score": 5.11
-    },
-    {
-      "symbol": "CBRS",
-      "name": "Cerebras Systems Inc.",
-      "price": 120.72,
-      "change_percent": 10.78,
-      "volume": 5120486,
-      "avg_volume_3m": 11057148,
-      "relative_volume": 0.46,
-      "market_cap": 29335365632,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +10.8% 상승, 거래량 3개월 평균 대비 0.5배",
-      "score": 4.99
+      "reason": "장중 -10.9% 하락, 거래량 3개월 평균 대비 3.2배, 거래대금 상위 종목",
+      "score": 34.38
     },
     {
       "symbol": "GRAL",
       "name": "GRAIL, Inc.",
-      "price": 92.5,
-      "change_percent": 6.32,
-      "volume": 668163,
+      "price": 99.422,
+      "change_percent": 14.28,
+      "volume": 1370961,
       "avg_volume_3m": 997717,
-      "relative_volume": 0.67,
-      "market_cap": 4159000832,
+      "relative_volume": 1.37,
+      "market_cap": 4470228992,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +6.3% 상승, 거래량 3개월 평균 대비 0.7배",
-      "score": 4.23
+      "reason": "장중 +14.3% 상승, 거래량 3개월 평균 대비 1.4배",
+      "score": 19.62
     },
     {
-      "symbol": "SNDK",
-      "name": "Sandisk Corporation",
-      "price": 88.85,
-      "change_percent": 8.03,
-      "volume": 44972380,
-      "avg_volume_3m": 93484382,
-      "relative_volume": 0.48,
-      "market_cap": 101139275776,
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor Corporati",
+      "price": 172.48,
+      "change_percent": 9.73,
+      "volume": 4566766,
+      "avg_volume_3m": 2967787,
+      "relative_volume": 1.54,
+      "market_cap": 24531087360,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +9.7% 상승, 거래량 3개월 평균 대비 1.5배",
+      "score": 14.97
+    },
+    {
+      "symbol": "CBRS",
+      "name": "Cerebras Systems Inc.",
+      "price": 125.86,
+      "change_percent": 15.5,
+      "volume": 10330751,
+      "avg_volume_3m": 11057148,
+      "relative_volume": 0.93,
+      "market_cap": 30584403968,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +15.5% 상승, 거래량 3개월 평균 대비 0.9배",
+      "score": 14.48
+    },
+    {
+      "symbol": "TRMB",
+      "name": "Trimble Inc.",
+      "price": 56.43,
+      "change_percent": 9.36,
+      "volume": 3761370,
+      "avg_volume_3m": 2435862,
+      "relative_volume": 1.54,
+      "market_cap": 12936182784,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +9.4% 상승, 거래량 3개월 평균 대비 1.5배",
+      "score": 14.45
+    },
+    {
+      "symbol": "CRWV",
+      "name": "CoreWeave, Inc.",
+      "price": 46.53,
+      "change_percent": 12.83,
+      "volume": 50970461,
+      "avg_volume_3m": 57689690,
+      "relative_volume": 0.88,
+      "market_cap": 26202236928,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +8.0% 상승, 거래량 3개월 평균 대비 0.5배, 거래대금 상위 종목",
-      "score": 3.86
+      "reason": "장중 +12.8% 상승, 거래량 3개월 평균 대비 0.9배, 거래대금 상위 종목",
+      "score": 11.33
     },
     {
-      "symbol": "STM",
-      "name": "STMicroelectronics N.V.",
-      "price": 43.06,
-      "change_percent": 7.76,
-      "volume": 4776174,
-      "avg_volume_3m": 10239445,
-      "relative_volume": 0.47,
-      "market_cap": 38414925824,
+      "symbol": "SNDK",
+      "name": "Sandisk Corporation",
+      "price": 92.165,
+      "change_percent": 12.05,
+      "volume": 85021901,
+      "avg_volume_3m": 93484382,
+      "relative_volume": 0.91,
+      "market_cap": 104912789504,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers",
+        "most_actives"
+      ],
+      "reason": "장중 +12.1% 상승, 거래량 3개월 평균 대비 0.9배, 거래대금 상위 종목",
+      "score": 10.96
+    },
+    {
+      "symbol": "CLS",
+      "name": "Celestica, Inc.",
+      "price": 228.1151,
+      "change_percent": 12.14,
+      "volume": 2478175,
+      "avg_volume_3m": 2999950,
+      "relative_volume": 0.83,
+      "market_cap": 28768008192,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +7.8% 상승, 거래량 3개월 평균 대비 0.5배",
-      "score": 3.62
+      "reason": "장중 +12.1% 상승, 거래량 3개월 평균 대비 0.8배",
+      "score": 10.03
     },
     {
-      "symbol": "FFIV",
-      "name": "F5, Inc.",
-      "price": 437.505,
-      "change_percent": 6.53,
-      "volume": 388849,
-      "avg_volume_3m": 946777,
-      "relative_volume": 0.41,
-      "market_cap": 24909824000,
+      "symbol": "TXG",
+      "name": "10x Genomics, Inc.",
+      "price": 71.07,
+      "change_percent": 16.49,
+      "volume": 1915872,
+      "avg_volume_3m": 3249582,
+      "relative_volume": 0.59,
+      "market_cap": 9348134912,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +6.5% 상승, 거래량 3개월 평균 대비 0.4배",
-      "score": 2.68
+      "reason": "장중 +16.5% 상승, 거래량 3개월 평균 대비 0.6배",
+      "score": 9.72
     }
   ]
 }
