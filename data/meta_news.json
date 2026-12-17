@@ -1,23 +1,17 @@
 {
-  "updated_at": "2026-12-17T12:02:24+09:00",
+  "updated_at": "2026-12-17T20:23:06+09:00",
   "quote": {
     "symbol": "META",
     "price": 677.91,
-    "previous_close": 656.21,
-    "change": 21.7,
-    "change_percent": 3.31,
+    "previous_close": 679.16,
+    "change": -1.25,
+    "change_percent": -0.18,
     "currency": "USD",
     "day_high": 681.3099975585938,
     "day_low": 661.5499877929688,
     "market_cap": 1732901439172.1729
   },
   "articles": [
-    {
-      "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdW5KdjFFaHFpTmpGdkc3YndQV2NQTGFrWjZFX3k2OWtpeDZUVTNzSm9FZmJvMWtyRXZfaXdhUUZHcXBUdDItaGpoSzR6ck1CWl95Q1pOVWt0WmV2OXNZRGYxeW8wV0xCNWRwekFrRlJyTTJSOTNrRDJhOWh3VjNXNGRMNjJhOGltcmtpTXByMVN2cWJjUURreklUc2FuU25xcUp0VklxOGl0QWFubFJjMVBVbllBWlFIQlRlYlkxWE5KdkpNcnYtOVJXWUxUcUZKbVNpa0lzYw?oc=5",
-      "source": "The Motley Fool",
-      "published": "Sun, 13 Dec 2026 16:13:41 GMT"
-    },
     {
       "title": "Meta Platforms Stock (META) Climbs Amid New Teen Safety Rules Rollout - TipRanks",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2lXbVlsU3ZfTlBjeFhEOE92QXJGZFc1WTNTVlZrRW45RTFsY2VZUm5oNVQ3akdrbDlLZjN4LUxMT0dOWlBJTUdGZGYzUmZyZUJ3SGRXZm81bnlYcGFVQks1MkVVMjFIQlhvR2d4NzA3cnJuQmdUanN6eGs1ZjVUYzZvVEpKOGJjNnJxb0NZeDEwNFNzaUl3R2I5RF9ydw?oc=5",
@@ -31,28 +25,22 @@
       "published": "Tue, 15 Dec 2026 15:48:41 GMT"
     },
     {
+      "title": "Meta Platforms Stock (META) Drops as Company Says Outages Are ‘Not a Cyber Attack’ - TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzQySVF4OVVRN1dDbW9DOThfRnJEYmJ0eWNmRDkzQUFBQXlFTmhqNTd5YVlSNndPU0xoN2NqRlZ1X2VMSU82MnhTbnVHbWVWSWVVSEF2WEJsYzZFVjE3SHV5X1cyRGF4S2MxSmlvQkFUU2tzWHZFaDF0SG1JZWx6RWJwakdZNGhnejFkTzlmQUtvcDdpS014NjFqaUpWTzBYMm5wdzN3OFplVDV0?oc=5",
+      "source": "TipRanks",
+      "published": "Mon, 14 Dec 2026 18:53:45 GMT"
+    },
+    {
       "title": "Outages Hit Meta Platforms: How to Play META Stock After Facebook, Instagram, WhatsApp Went Down - Barchart.com",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNODVaUjc5R3pDdGprZUpDMWVBQVpOOXI2QXJQcDZERHBvV212VkM0TExral9GVWtaeG5GbGhMc2dMQ183MFpHNEltYUZVNmczTENoR0xMTS1NNHMtb25QN3k0QjRZMy0tMy1MeTZLN0FDUEQtbUdTMkRpdXdCUkw3cjN0WFcwNnJRaVFMSDk2djJNbnVXN3pFNG5QQm1tbmJzRWNrNlBWSjVaZ1RHbDc1bTJvVzFZZVl3NlFxdHJ6UHVXNGh5eUVxSmZSLS14a0R3RUJR?oc=5",
       "source": "Barchart.com",
       "published": "Mon, 14 Dec 2026 19:52:47 GMT"
     },
     {
-      "title": "Meta Platforms (NASDAQ:META) Stock Falls 4.1% on Analyst Downgrade - MarketBeat",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdWdESmtGOVplR1JfTnNMLUxSZWxCdmZyQnFNREFxanlNX2hiUFFCNVBYRmJFNFBwQzBuQVh2ZGZIRlp1ZGZabTNiVVU3cDliNUlUeXpqd2NfZkZ0TTZTbWFRUDhKLXJRTzlCbi1MODJYdGZSZnRXQVNvbzU1MFJFQmR1Y1ZiN0dtWTJXVGdlSGd0c1QxX2JZOUFjaVl4QzRsSXp3MHY4MEpTM3B2WGN1N2xUVUdTemJSMmo5dlRMYw?oc=5",
-      "source": "MarketBeat",
-      "published": "Mon, 14 Dec 2026 22:03:10 GMT"
-    },
-    {
-      "title": "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying. - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbF96WWdKYmdnWlFTM1R2YlBJTEFSWVc5VVhZOV83NjRRUkNWSFIyb2dDWDR5akpIY25MSzdMZ2xKZ3JVU2NOWEV6V3AySDd4MW5HVEtsQkM2bW90UnBzc1lOa0hES2xoaGFHYjRiZEk1bHhYRUpDakJGd2hvZ2tycjl3RVRnaldFUEV5QVFUVjhoai1VaFk3V0FwX01NRGROVkRQRUJBcjNVeF9SbENWWDl2WEJ1eDl4MlE?oc=5",
+      "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdW5KdjFFaHFpTmpGdkc3YndQV2NQTGFrWjZFX3k2OWtpeDZUVTNzSm9FZmJvMWtyRXZfaXdhUUZHcXBUdDItaGpoSzR6ck1CWl95Q1pOVWt0WmV2OXNZRGYxeW8wV0xCNWRwekFrRlJyTTJSOTNrRDJhOWh3VjNXNGRMNjJhOGltcmtpTXByMVN2cWJjUURreklUc2FuU25xcUp0VklxOGl0QWFubFJjMVBVbllBWlFIQlRlYlkxWE5KdkpNcnYtOVJXWUxUcUZKbVNpa0lzYw?oc=5",
       "source": "The Motley Fool",
-      "published": "Sun, 13 Dec 2026 22:37:02 GMT"
-    },
-    {
-      "title": "Meta Platforms Stock (META) Drops as Company Says Outages Are ‘Not a Cyber Attack’ - TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzQySVF4OVVRN1dDbW9DOThfRnJEYmJ0eWNmRDkzQUFBQXlFTmhqNTd5YVlSNndPU0xoN2NqRlZ1X2VMSU82MnhTbnVHbWVWSWVVSEF2WEJsYzZFVjE3SHV5X1cyRGF4S2MxSmlvQkFUU2tzWHZFaDF0SG1JZWx6RWJwakdZNGhnejFkTzlmQUtvcDdpS014NjFqaUpWTzBYMm5wdzN3OFplVDV0?oc=5",
-      "source": "TipRanks",
-      "published": "Mon, 14 Dec 2026 18:53:45 GMT"
+      "published": "Sun, 13 Dec 2026 16:13:41 GMT"
     },
     {
       "title": "Why is Meta Platforms stock rallying today? - Investing.com",
@@ -61,16 +49,16 @@
       "published": "Fri, 11 Dec 2026 14:49:15 GMT"
     },
     {
-      "title": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits? - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbkdQTUZNUDhJcEE5b1FKWm5QQXYzWkk0bWJjZHdQa0oydVJtVXRCcU56X1JkNTVMeFBabEZkYUVxQm9HU1l6VzJkaDNtdFIwY3hZUUx5emdLcER2WXBpTDVtdnVlaTkwZEdKV0JUMFdzTVZ6NTNyeGJIMmtMX3o0dXIyZ1JBUm1qT29zV0I1a0JHSmJTMnptdUM5VlZtV0JwQWZYaGxDQkFoUHFSaFE?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "Sat, 12 Dec 2026 13:33:00 GMT"
+      "title": "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbF96WWdKYmdnWlFTM1R2YlBJTEFSWVc5VVhZOV83NjRRUkNWSFIyb2dDWDR5akpIY25MSzdMZ2xKZ3JVU2NOWEV6V3AySDd4MW5HVEtsQkM2bW90UnBzc1lOa0hES2xoaGFHYjRiZEk1bHhYRUpDakJGd2hvZ2tycjl3RVRnaldFUEV5QVFUVjhoai1VaFk3V0FwX01NRGROVkRQRUJBcjNVeF9SbENWWDl2WEJ1eDl4MlE?oc=5",
+      "source": "The Motley Fool",
+      "published": "Sun, 13 Dec 2026 22:37:02 GMT"
     },
     {
-      "title": "Elon Musk sends a stark signal to Meta stock investors - TheStreet",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS1A0cjF2cDlLaXkxWE41eHU3M0JJaDBTNUkyam1jVUNEX19XWm5RdEs4cUZuT05LeUQ0dEl2TnpMWll2WkI1SnE0SmYzSkUwcTZXODRsa2l5Vi1HcTJRRVhLN1VmWkFFYlRTbW1TS3k5YS1VOGdUemV1NDhWREJ6RlRoWndtNWR0eEd1Q3NwQQ?oc=5",
-      "source": "TheStreet",
-      "published": "Thu, 10 Dec 2026 22:31:36 GMT"
+      "title": "Meta Platforms Rises 6% in a Month: Should You Buy or Hold the Stock? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzJ3OUpMX0pNSnQ5Z1dMOURISUJ2VVhvMjhtUm45bk5nSTNZcU9LWGRzckNpeEpKcHdUUTVzdVdubk9BM2VQa3pYRU05TjlYR1FsN212YnRzN2pNeFB3c21NT0Z5WlNVZUNVdHdaOWtJN3ZGNWFlSllXMzVWRlBlbUM2ZXFVR05FZVdhNnVVSmt1RVU?oc=5",
+      "source": "Nasdaq",
+      "published": "Wed, 16 Dec 2026 16:47:00 GMT"
     },
     {
       "title": "Meta Platforms Futures - CME Group",
@@ -79,16 +67,10 @@
       "published": "Sat, 12 Dec 2026 19:49:32 GMT"
     },
     {
-      "title": "Meta Platforms (META) Launches Teen Safety Tools Tied To $18 Billion Settlement - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPczRjQmM2d3Fudi1TOThXdHcyNGQzdk9WQmxMTVpsa0xsekpxZ21uT0xLMDhOZjdUVDdUd2I1VjRSSW5SV3VuQ3Vlam44ZnVFdlI2ZGM4Q05SSjl1OXIycGhkR1lPNWJMM3owU0R4bTdEd2VHbG1aSThQb09BcDhHa1FoNUdLcXlpQXhXdm1ycWNfOWdEXy1VdlVEdW41ejg?oc=5",
+      "title": "Muse Rollout May Change The Case For Meta Stock - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSS1rSnBkMmtmNmprMEpMYzZHRlU3T1VLc19YM2dsd3JmWGFCckNDemJ2V0JjZDBsbElPemI4SXVRaHRaRWFQTUhTdXVaaWJtVWRQUk5wZ1M1V3dnRGdka2MxNER3YVc4ZjQyYThSNjloYWFkSWNlY0dhWFJNaFVDZTBtd2dmSE50TXptOVZPdi1yQlNiOFg4Sw?oc=5",
       "source": "Yahoo Finance",
-      "published": "Wed, 16 Dec 2026 15:12:33 GMT"
-    },
-    {
-      "title": "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying. - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMF84Xzh4cmFnNklvdmpNeGpOMHRGUzQtZlZCSl9EVTZKQmRzQVBWRmNpUHl2N1BVMTBKVDQxYkVZX1lRSlo3WG9CN2UwLUdyUm5WaFV5ZXctZ2Jmc09mU1pkRWZxck15Y240RDhWY3c2akxyLVE1Vkp0MS0xSmF5ZGY3ZEhSWVN0Skh4QXRVNzh6V3Z2cV81enNuaw?oc=5",
-      "source": "Nasdaq",
-      "published": "Sun, 13 Dec 2026 22:57:00 GMT"
+      "published": "Sun, 13 Dec 2026 15:10:34 GMT"
     },
     {
       "title": "What Explains Friday’s Move In Meta Stock? - Trefis",
@@ -97,28 +79,22 @@
       "published": "Mon, 14 Dec 2026 11:16:43 GMT"
     },
     {
-      "title": "Meta Platforms Rises 6% in a Month: Should You Buy or Hold the Stock? - Zacks Investment Research",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTUFsdFN6b2FoTkRxa09qREJDdlV6bmVPV0w1MU9HdkswZ2JJeUtYNlJwWmxVZU9iV25YT19lTGpFNWdGNE1vSFVNN3lWNkZIeEhFOVBWd014YlZWbzlLT0lzZDJkUWI1TC1SV1ZFVnhkMjV1eURZRUNLTUdhcTAzNkxNZHBwdmJrcjdoXzJZdlA3bjZpSFRQRVFMdlVLcnV0UFlkUXZXNkc5RWs?oc=5",
-      "source": "Zacks Investment Research",
-      "published": "Wed, 16 Dec 2026 17:01:16 GMT"
-    },
-    {
-      "title": "Meta Platforms (META) Rallied on Strong Execution and Growing AI Capabilities - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGJReHdNdTBFd2ZuN0lPd2ZqYnVlVEd6TVctY2VEeFQxZmo3NXQ0dnh5c1VZa29BMUtpRlFrRlRNX2RBTTJrSEZVRDlfYmpRYlBwZlk4ZndvZzZrQmprUmR4b2dySWhlOEs2Snlhd0IzQnFPSHB0c1IyTWFlNE91YTNBVGkxdVdrak5ydmZKVl9XcEg4eDgzY1ZMMVFibGdl?oc=5",
+      "title": "Meta Platforms (META) Launches Teen Safety Tools Tied To $18 Billion Settlement - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPczRjQmM2d3Fudi1TOThXdHcyNGQzdk9WQmxMTVpsa0xsekpxZ21uT0xLMDhOZjdUVDdUd2I1VjRSSW5SV3VuQ3Vlam44ZnVFdlI2ZGM4Q05SSjl1OXIycGhkR1lPNWJMM3owU0R4bTdEd2VHbG1aSThQb09BcDhHa1FoNUdLcXlpQXhXdm1ycWNfOWdEXy1VdlVEdW41ejg?oc=5",
       "source": "Yahoo Finance",
-      "published": "Wed, 16 Dec 2026 14:14:18 GMT"
+      "published": "Wed, 16 Dec 2026 15:12:33 GMT"
     },
     {
-      "title": "Is Meta Stock Paying You Enough For The Swings? - Trefis",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ1RVNWl0bWJGa0d6cWpfajlXdWI3dkhoMDg1a0p4SGxZdTFkX3ZPM2JseU9WYVA0Ukx2M01wenp5T3ZvWllPTHh2MjRoVHJiWUxFY19kT29fa3JScXBXTF9uZGtndzFGdDYwbzkzaW9TcVVLSmoyM3ZMZm4xOXJ4M2dlUVI2eFk0a0x2d2YtbVB2cGh5NWllRFk3b2xYdjhKUS15OW9MZ19vbkU?oc=5",
-      "source": "Trefis",
-      "published": "Tue, 15 Dec 2026 08:25:44 GMT"
+      "title": "Meta Stock Slides After Weekend Outages, Wells Fargo Target Cut - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbzFPMHpkV0ItSDBqeVotTjRvLU1sdS1CNWJJQ1VXdTc0OUR2ZzAtZUVjS3ZMSFROUTA2Z1c5QlNDaXJncnAtOVBqbzZUSG9pZV9rM1ZrVzRGTkNvMFdkUVNLeE5uWGJEUTRHLXBQT1M4dUJieEZCbm9lSnFBaFpNUWs1T05ETWI1eWJfYlBVZGhmVTc4TExTY2hhaUpMU0hOMV9lbnJ1Q3pISlpUUFVKSGNwY1lFYUdjY01JbmxIeHc?oc=5",
+      "source": "Benzinga",
+      "published": "Mon, 14 Dec 2026 18:00:08 GMT"
     },
     {
-      "title": "Muse Rollout May Change The Case For Meta Stock - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSS1rSnBkMmtmNmprMEpMYzZHRlU3T1VLc19YM2dsd3JmWGFCckNDemJ2V0JjZDBsbElPemI4SXVRaHRaRWFQTUhTdXVaaWJtVWRQUk5wZ1M1V3dnRGdka2MxNER3YVc4ZjQyYThSNjloYWFkSWNlY0dhWFJNaFVDZTBtd2dmSE50TXptOVZPdi1yQlNiOFg4Sw?oc=5",
+      "title": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQkYxNlV0aFM1Z3V3NFdDUXpQUUViNG1mdHptQ1hJT0sxRks4VTYzZllnNUt6b1I1V3QyWWcxVWlNQVpRNWFSbTU4VENXMGxnTFdDRGVhRlQtRTVBWDczQjRaNUNKZ2VjY2E1R05DcG5heWJyMDA3M254VTUzeEdYemtJZWpRTmJraU5LdGV5MzhiaFdhTVVPdFBQQVE?oc=5",
       "source": "Yahoo Finance",
-      "published": "Sun, 13 Dec 2026 15:10:34 GMT"
+      "published": "Wed, 09 Dec 2026 21:45:05 GMT"
     },
     {
       "title": "Prediction: This Magnificent Seven Stock Will Jump 80% by 2028 Thanks to Agentic AI - The Motley Fool",
@@ -127,10 +103,34 @@
       "published": "Wed, 16 Dec 2026 14:30:02 GMT"
     },
     {
+      "title": "Meta Platforms (META) Rallied on Strong Execution and Growing AI Capabilities - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGJReHdNdTBFd2ZuN0lPd2ZqYnVlVEd6TVctY2VEeFQxZmo3NXQ0dnh5c1VZa29BMUtpRlFrRlRNX2RBTTJrSEZVRDlfYmpRYlBwZlk4ZndvZzZrQmprUmR4b2dySWhlOEs2Snlhd0IzQnFPSHB0c1IyTWFlNE91YTNBVGkxdVdrak5ydmZKVl9XcEg4eDgzY1ZMMVFibGdl?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Wed, 16 Dec 2026 14:14:18 GMT"
+    },
+    {
       "title": "The Zacks Analyst Blog Highlights Oracle and Meta Platforms - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWJSdko0Z0s3TklPdE5OX2hTOFNKM3FJNVI5ODJOaWZTYTNHMnFieEhZQ194M3YxLTUxQVpSM3VkTXFCMnhjRnRmTWhVbXNaWFh3Uno0SzJLNHBCM3FWaF9KemIxYTBiNU9BMm52TDNRRi1NQl9vYkhxRDJpQUUxU0pQcU83bWVrTTNSQlp0TXQ?oc=5",
       "source": "Nasdaq",
       "published": "Mon, 14 Dec 2026 13:53:00 GMT"
+    },
+    {
+      "title": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQjZ3c2tkNXRjeXVBeERBV0VZMWhlNW44VEtDSnR1QU9VRmV4UFhsWDF5MEpLOEpSeS1aNDJWNHJROEVkUTVLRGhfdm1xTWU4eFhKdEFoOFFUSlFRSGhWaU1ncGxNS0NSekJMM2pKRlRVaTBfLU9HTGxjZHpST1YwM0J5cmZRX25wZ09RU1poYzg3alVjaUEzWkk0eUE?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Meta Stock Could Post Only Its 3rd Full-Year Loss as a Public Company. History Says What Came Next. - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHJxMzE4NkxRMEd4TjlMV1dnRDhhN2FSdURCS0RPb0Q5aHZLOFlmOWo1M1NhMWFrRFlHbHoydnBvTDNLc2hjZXJNbEVkUDBFU3pLTnpPamk1dGlic1hCYVpnRlFzSFg3ek0xRkxCcWlyTWY4YmxoYjNfODJESHo1YlQzTGdJZTBNYVNiaWpUcUhST2pYX0VzYmtnMGtIY0dRTEhjblZUNWFhX0VKMGJ3RDRtUjZ6N3VYMFFN?oc=5",
+      "source": "Nasdaq",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "JPMorgan Loves Meta Stock for 2027. Muse Could Make It Even More Attractive. - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUi1LSDAwTWVRRTFSRjFYOHJpUXVha1lHc0k5bGs0b1NpVnFFQ1JTaFQ2d1N4NDIxbmw0VzEwcGJBQkc5aVhhT01DZGVWSXdmUUZFQ29MTWliUlYtWVRfUkdLLVpERGJiaUE2bG5WYTRiU2Q2RV9SMV93Ql9LcG1wajZBOTI0MGlJelF2X0kxSjk4bTB1UG1RVFVB?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Tue, 15 Dec 2026 19:40:32 GMT"
     }
   ]
 }
