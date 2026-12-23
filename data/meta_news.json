@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23T12:07:18+09:00",
+  "updated_at": "2026-12-23T20:58:06+09:00",
   "quote": {
     "symbol": "META",
     "price": 732.04,
-    "previous_close": 725.25,
-    "change": 6.79,
-    "change_percent": 0.94,
+    "previous_close": 732.82,
+    "change": -0.78,
+    "change_percent": -0.11,
     "currency": "USD",
     "day_high": 735.8599853515625,
     "day_low": 725.080078125,
@@ -13,28 +13,28 @@
   },
   "articles": [
     {
-      "title": "Why the Market Dipped But Meta Platforms (META) Gained Today - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSzNKb1UxQmVJc0g2ZnZBSTdZbVlNcG01ZjhqWmVDczNDYTRadkdaTTA1UUtoRVBQNXJVbU1Nd0RZelZjZ09QR3o1Q3A0SXEwMnd2S3NDSWdfd1VUTGVsOUYxcGtNSkgzVG1UQl80bzVYZGJkbEhiMXhqaGoybzBlWEtVMzBVT0gwT091MQ?oc=5",
-      "source": "Nasdaq",
-      "published": "Tue, 22 Dec 2026 21:45:00 GMT"
-    },
-    {
       "title": "What Makes Meta Platforms (META) One of the World’s 10 Most Valuable Companies? - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSS1PX0RTeFlTVlkydDZBbm9wd0REMEZXdVc3ZVpOcVNiSm5hUWJCNzI1RVdTMlladVh0aWE2QzVoUW9CT1NQRndsNHdIR1lrUVg1RkZLZlFQUVVkN3QwR0Nmbm1MNXQ5TE9MY0VhUGpwaEluM0lxRWFyNmk2ekljMDlHOVVIc3JwTU52S2h4ZWZNV3E3cWNKdDZn?oc=5",
       "source": "Yahoo Finance",
       "published": "Tue, 22 Dec 2026 23:45:03 GMT"
     },
     {
+      "title": "Why the Market Dipped But Meta Platforms (META) Gained Today - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSzNKb1UxQmVJc0g2ZnZBSTdZbVlNcG01ZjhqWmVDczNDYTRadkdaTTA1UUtoRVBQNXJVbU1Nd0RZelZjZ09QR3o1Q3A0SXEwMnd2S3NDSWdfd1VUTGVsOUYxcGtNSkgzVG1UQl80bzVYZGJkbEhiMXhqaGoybzBlWEtVMzBVT0gwT091MQ?oc=5",
+      "source": "Nasdaq",
+      "published": "Tue, 22 Dec 2026 21:45:00 GMT"
+    },
+    {
+      "title": "Citi’s Stock Picks for 2027: Meta, Amazon—and Some Surprises - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYjhXV2RpSUhJNm8zT0lfZ1hTSmFneXVYSWtDZGxsUVdiYzVKelhMajlrTFZibDRGd1ZyVDJhWXJ6cWFkME5FY3JCTWNMRzFTd3Z1azg0M211ZURxSU43dG1LZ0pFTXBLcFc2TWRreDUxbXdZZmhtQkl4N2dCYXNNNy1R?oc=5",
+      "source": "Barron's",
+      "published": "Tue, 22 Dec 2026 22:53:00 GMT"
+    },
+    {
       "title": "Meta Stock Rides Winning Streak. Why Analyst Says Rising Muse Costs Could Be Good Thing. - Investor's Business Daily",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ1QzbXA2bURsb1BmV0tKbkYtWUhuV0ZSRWZWZkR1NTJWS0JKblJWZndtY0U5dVlSLXZ0eDFUSVZfZ01sNFA0cVR6a0otWldwaXZBU0hJdFFDU0Q3S3FsdUxhQ2ZlblpjalhDb2lFZ0RKbEZSS1pRSE5GMk1EQXQ1M0pR?oc=5",
       "source": "Investor's Business Daily",
       "published": "Tue, 22 Dec 2026 16:28:00 GMT"
-    },
-    {
-      "title": "Meta’s Muse AI Will Cost Way More Than Wall Street Thinks—and That’s Not Bad - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OTUFHMjdKcjBndzFwTUFTRnNRQVVrZUpWZmJlQmhMTXM3Qml6RzVnVE5JVXlsX2dMdUtuTDVwakZNS0tMcF9BdmdYZEFnVk8zYXlPLUhDTWthM2dZUVFxNlFwNG01djRLZFZnOXpVMmpUUzBaek43SDVvS2Ixdw?oc=5",
-      "source": "Barron's",
-      "published": "Tue, 22 Dec 2026 15:09:00 GMT"
     },
     {
       "title": "Meta Stock Rises Despite Price Target Cut on Muse AI Costs - Benzinga",
@@ -55,34 +55,16 @@
       "published": "Mon, 21 Dec 2026 15:04:13 GMT"
     },
     {
-      "title": "Meta Stock Leads 3 AI Infrastructure Picks Riding The Data Center Spending Boom - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTVJGaGpiaW9VekxGMWNvN3k3YU5GR2dqWmtPdDJXT2VEQW9feXJGQlZnbU56SG1YeWk1b1UteTdxSUJNTEpFZmR3TVcyM2VfTGx4VUs3UHhyZldVcVZOeWljLTVoaTA1Z3JfWjh4RTFYQjlMSHB1QjA5T3ptNUh6QS1VNWxySDB6dVdIeU5VWVFNWFFlUVotM3IzcmJtbkNldkZTdi1FS05UVmRvV2NaNW9McDNBbWwycUlpMzBOcTQza2xubHFNa1hR0gHPAUFVX3lxTE82eGs4S05ET2tPQlhlMUhkVGpWNmRneng0emZiaVFyU19Xd3VIMC1jQ0VRUmM0YkdIaWNib3kyM3RjTGhRQzl4LWJILUJybHhXdGZRdndQamJ1OWFkV0JyeUpfSUtQMGd4cUJmVFlnSHlBWUtZZlFNdVJiNUIzVU9neFk5Sk1NY0x3eC1Sc2Rzb055OUxuU2RDaTlUcXNfc0d3a2owU1ppek9MbDI5ZWk1OU9PYm9zdzJBNVo2SGxHX1VNZk9ERGlVMWVmWlVsQQ?oc=5",
-      "source": "Simply Wall St",
-      "published": "Tue, 22 Dec 2026 22:12:18 GMT"
-    },
-    {
-      "title": "Meta Is Up 18% in a Month and Has 55 Buy Ratings With Just One Sell. Here's What Wall Street Expects - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWDFUbFdvcGpMbU9YY3d1VExxdVEzdDgzQWxWc1NMSTBtbVZGTlJKam9RU3hMZ2dRYXpXWnhFNnFkbm1UWXNPWmRyZnpXblRSZDY4STNUcDQzMk9fRnJDZGR6YzIxc3pPRmF4OGp3eXVoNHJkX1BtWllMd2kxR3hwOUxsb194NWh5ZDVoSU04MDBzNnlvUjgyQWs2RFd6dWRDY2xER0Y3cEgzZW12OGRNYzBHTW4tOWFtYVhoRC1lUzRCYVkwUG1yci1BUkNQS3Zsa1hSM3dsT2Q?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "Tue, 22 Dec 2026 12:46:00 GMT"
-    },
-    {
       "title": "Meta Platforms - CME Group",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEJjWlU5N0ZpdVlDWXVHcGpaXzNEU0lSdllzbWY2MjBtX0JtY1FMSDN1VVFmLWdFdERIdzNUT0tseUg4MGU3eVVwMG1JVll0MzNTN2gtQ3NCZ0ZCS1kyR0ZHV2tRN1ZMNFZUWkdudUxSZnNQc3d3ZGVkTjBTb3VfdDQxMVg?oc=5",
       "source": "CME Group",
       "published": "Fri, 18 Dec 2026 21:00:24 GMT"
     },
     {
-      "title": "Meta, Amazon Stock Buoy Poor Confidence Read - RealMoney Pro",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeTFSN2t0NnF2MUF3TGk1SFdPUmJqTEdVWS15QVkwSGR0bzNYRGNFUTdwUEp0SWswV1ZjVS00M2l6SDB0UktsVHVPMmpGdUtHbmcxUm5xUFAwVHVEQ19vQ2Npa1RzWWlKcndOaGlzUExkTzB2Und0UU8xSU9yQmtUOGQ3RnNtS2pFaDR5bTJUNFM?oc=5",
-      "source": "RealMoney Pro",
-      "published": "Tue, 22 Dec 2026 21:16:00 GMT"
-    },
-    {
-      "title": "KeyBanc Trims Meta Stock Target to $880 and Keeps Overweight Rating - GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnh4dnJxbTZVT2lWOXlwZ0dSMXlLWGN1eFRhQkFkUzJGQ3lmdlJMS3E5V2xEcmhoSEdkeDNHbzhVQlpjWFBFTDRKa0pPdVhzN05IbnNaNE80WlMxSHVZTW9NajZ2UFZxS3ZDNW1qOE8xUEtLZDdUVVBHUXZrZUpwNzBtR0VsSVFwb1l5d1VTQ0x2WkZLSE5OTGV0MjBCalBYZDlZM2E0aXE?oc=5",
-      "source": "GuruFocus",
-      "published": "Wed, 23 Dec 2026 00:50:43 GMT"
+      "title": "Meta Stock Leads 3 AI Infrastructure Picks Riding The Data Center Spending Boom - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTVJGaGpiaW9VekxGMWNvN3k3YU5GR2dqWmtPdDJXT2VEQW9feXJGQlZnbU56SG1YeWk1b1UteTdxSUJNTEpFZmR3TVcyM2VfTGx4VUs3UHhyZldVcVZOeWljLTVoaTA1Z3JfWjh4RTFYQjlMSHB1QjA5T3ptNUh6QS1VNWxySDB6dVdIeU5VWVFNWFFlUVotM3IzcmJtbkNldkZTdi1FS05UVmRvV2NaNW9McDNBbWwycUlpMzBOcTQza2xubHFNa1hR0gHPAUFVX3lxTE82eGs4S05ET2tPQlhlMUhkVGpWNmRneng0emZiaVFyU19Xd3VIMC1jQ0VRUmM0YkdIaWNib3kyM3RjTGhRQzl4LWJILUJybHhXdGZRdndQamJ1OWFkV0JyeUpfSUtQMGd4cUJmVFlnSHlBWUtZZlFNdVJiNUIzVU9neFk5Sk1NY0x3eC1Sc2Rzb055OUxuU2RDaTlUcXNfc0d3a2owU1ppek9MbDI5ZWk1OU9PYm9zdzJBNVo2SGxHX1VNZk9ERGlVMWVmWlVsQQ?oc=5",
+      "source": "Simply Wall St",
+      "published": "Tue, 22 Dec 2026 22:12:18 GMT"
     },
     {
       "title": "500 Million Reasons to Buy Meta Platforms Stock Today - Yahoo Finance",
@@ -91,16 +73,28 @@
       "published": "Sat, 19 Dec 2026 18:30:04 GMT"
     },
     {
-      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4. - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUkwQXhSMFQxUVdsTHJHUk5hMUt0YTZycEFXcFl6QVFJcjEzellTMG9abUw1eDFxc0VFR2o3SFFPZzZCVnBaU0lyNi1tM3RtN0F0T2pqazJldUppbWlQZ0JhVVRTWUJNQ2xyd19HOENLYzRaQ0ZVSXk0Y0JzZzNkLUJWcVRabGVBczRmc0VLQ1Z1NDJkRHNVcEx1U052ZVNXWC1ZdHNsWENUTmdteVctV3RGOG9ZUQ?oc=5",
-      "source": "The Motley Fool",
-      "published": "Tue, 22 Dec 2026 14:22:01 GMT"
+      "title": "Meta’s Muse AI Will Cost Way More Than Wall Street Thinks—and That’s Not Bad - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OTUFHMjdKcjBndzFwTUFTRnNRQVVrZUpWZmJlQmhMTXM3Qml6RzVnVE5JVXlsX2dMdUtuTDVwakZNS0tMcF9BdmdYZEFnVk8zYXlPLUhDTWthM2dZUVFxNlFwNG01djRLZFZnOXpVMmpUUzBaek43SDVvS2Ixdw?oc=5",
+      "source": "Barron's",
+      "published": "Tue, 22 Dec 2026 15:09:00 GMT"
     },
     {
       "title": "What's Going On With Meta Platforms Stock Monday? - Benzinga",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOUhILUZDeDlTazV6Wm42MjhyWGlmVGZkUWFObF9OcTA1b0haWlU2cE1uc0Nqd0VfcWJDQzFpTXBmOWxyd20wdzBtVHdOdVNhbEJqQlBSY296VG1pWVlzdjJKVy1oaHhLSktyYThvRkFVcHptdnBGeDhBbDctZXFHWks4akxoclppeWtkejZNWi16RThVamZKcUJMYTQyQ3AtSDN4bA?oc=5",
       "source": "Benzinga",
       "published": "Mon, 21 Dec 2026 17:58:36 GMT"
+    },
+    {
+      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUkwQXhSMFQxUVdsTHJHUk5hMUt0YTZycEFXcFl6QVFJcjEzellTMG9abUw1eDFxc0VFR2o3SFFPZzZCVnBaU0lyNi1tM3RtN0F0T2pqazJldUppbWlQZ0JhVVRTWUJNQ2xyd19HOENLYzRaQ0ZVSXk0Y0JzZzNkLUJWcVRabGVBczRmc0VLQ1Z1NDJkRHNVcEx1U052ZVNXWC1ZdHNsWENUTmdteVctV3RGOG9ZUQ?oc=5",
+      "source": "The Motley Fool",
+      "published": "Tue, 22 Dec 2026 14:22:01 GMT"
+    },
+    {
+      "title": "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying. - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMF84Xzh4cmFnNklvdmpNeGpOMHRGUzQtZlZCSl9EVTZKQmRzQVBWRmNpUHl2N1BVMTBKVDQxYkVZX1lRSlo3WG9CN2UwLUdyUm5WaFV5ZXctZ2Jmc09mU1pkRWZxck15Y240RDhWY3c2akxyLVE1Vkp0MS0xSmF5ZGY3ZEhSWVN0Skh4QXRVNzh6V3Z2cV81enNuaw?oc=5",
+      "source": "Nasdaq",
+      "published": "Sun, 13 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "Meta (META) Stock Looks Cheap Based On Future Cash Flow - Yahoo Finance",
@@ -115,16 +109,22 @@
       "published": "Tue, 22 Dec 2026 13:00:07 GMT"
     },
     {
+      "title": "RBC Names Meta a 2027 Best Idea as Meta Stock Rises 3% - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNnk5bEh6RkswdC1rSXFXT1A3dVRtNGg3VGtmbHpKbDM0eDN5VUFPc1hzclI3RVk2LUEzeGVsVHNoOU9Lc0dSTHhzVHNrMDQ1OXF6MXpNQjI5aGNuUWpGa0hmSUh5SVFJUWZIYWRXWXlTMUFVcW9LRUxQY01ORDhGUFpQOVYtQ0FfSW9SdXhSWm04S0E?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Mon, 21 Dec 2026 19:26:26 GMT"
+    },
+    {
+      "title": "Meta (META) Is Spending Big on AI. I Think the Payoff Is Worth the Wait - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1hvaTB5S3FKSk50VXRHeFU5Z01MbjJMalVoU01DaXZWb2FUYnUwdVB0cFp0NzZJcHlhQ3ZZZGtxNDJORzNzSUVfQ0lhaWpwbC05bUEyaEM1Y2pPdzVoNGFxWk9xbG9nTTRIU2ZxelloaVBtMnhZLTZBYmZPVm41bzdqakJJUWpjcXhFMUdMVFJzTHc?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Tue, 22 Dec 2026 20:47:00 GMT"
+    },
+    {
       "title": "Meta’s 2027 Enterprise AI Push: Big Market, But Long Road to Revenue - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRGRMTzdLZklPQVU5S2FObW1uU3ZKWm05aXFYZ0VVc3BMXzFvVmQxWnVtYnRWcHdzSURfRkc0Q29HRnZpRk11Mnh4bGRsVUxZZUZIVVIzMWk1ZXNvd25wSko4T3EwWG0zUXVaRHdNR2VuQmQtNjVtR1d3U3RBbDJkcU5td21MMThZcS1GenV1WmJ3NGNXSWtv?oc=5",
       "source": "Yahoo Finance",
       "published": "Tue, 22 Dec 2026 15:45:12 GMT"
-    },
-    {
-      "title": "Meta Stock and 2 AI Infrastructure Leaders Backed by Data Center Spending - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcG1rbzRQU3NqWm5TXzl2bU1lMHhpX2swNE5uWnJjZzJNYVotSlJwRG81NG9NNkNTam81eXJoaWd1SElLMmZVbE1XWURGSzRQLXU2dWdYeG5TUDQxLU5YbG9zLUR2dXZVUHBIbTkwcGNtcTkzWlltbDFIeFBiZmtQV3k1dDVWTDhqR25BME1tS3lIVW5ZdWlfcGJR?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Tue, 22 Dec 2026 09:09:42 GMT"
     },
     {
       "title": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why - Yahoo Finance",
