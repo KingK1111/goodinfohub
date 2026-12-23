@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:52:49+09:00",
+  "updated_at": "2026-12-23T12:07:20+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -13,244 +13,245 @@
     {
       "symbol": "MP",
       "name": "MP Materials Corp.",
-      "price": 40.27,
-      "change_percent": 12.39,
-      "volume": 20102102,
-      "avg_volume_3m": 6298033,
-      "relative_volume": 3.19,
-      "market_cap": 7178851328,
+      "price": 40.83,
+      "change_percent": 13.95,
+      "volume": 34098950,
+      "avg_volume_3m": 6298320,
+      "relative_volume": 5.41,
+      "market_cap": 7278681600,
       "exchange": "NYSE",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +12.4% 상승, 거래량 3개월 평균 대비 3.2배, 거래대금 상위 종목",
-      "score": 39.55
+      "reason": "장중 +14.0% 상승, 거래량 3개월 평균 대비 5.4배, 거래대금 상위 종목",
+      "score": 75.55
     },
     {
       "symbol": "USAR",
       "name": "USA Rare Earth, Inc.",
-      "price": 5.515,
-      "change_percent": 6.06,
-      "volume": 40747744,
-      "avg_volume_3m": 17775942,
-      "relative_volume": 2.29,
-      "market_cap": 2069889408,
+      "price": 5.58,
+      "change_percent": 7.31,
+      "volume": 60586365,
+      "avg_volume_3m": 17777114,
+      "relative_volume": 3.41,
+      "market_cap": 2094285184,
       "exchange": "NasdaqGM",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +6.1% 상승, 거래량 3개월 평균 대비 2.3배, 거래대금 상위 종목",
-      "score": 13.89
-    },
-    {
-      "symbol": "IQMX",
-      "name": "IQM Quantum Computers Oyj",
-      "price": 14.34,
-      "change_percent": 5.99,
-      "volume": 723729,
-      "avg_volume_3m": 616184,
-      "relative_volume": 1.17,
-      "market_cap": 2876136704,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +6.0% 상승, 거래량 3개월 평균 대비 1.2배",
-      "score": 7.03
-    },
-    {
-      "symbol": "IREN",
-      "name": "IREN LIMITED",
-      "price": 12.125,
-      "change_percent": -10.18,
-      "volume": 45509411,
-      "avg_volume_3m": 68084588,
-      "relative_volume": 0.67,
-      "market_cap": 5145333248,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -10.2% 하락, 거래량 3개월 평균 대비 0.7배, 거래대금 상위 종목",
-      "score": 6.81
-    },
-    {
-      "symbol": "QBTS",
-      "name": "D-Wave Quantum Inc.",
-      "price": 9.4877,
-      "change_percent": -9.55,
-      "volume": 11121038,
-      "avg_volume_3m": 18073477,
-      "relative_volume": 0.62,
-      "market_cap": 3605924096,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -9.6% 하락, 거래량 3개월 평균 대비 0.6배, 거래대금 상위 종목",
-      "score": 5.88
-    },
-    {
-      "symbol": "IONQ",
-      "name": "IonQ, Inc.",
-      "price": 32.88,
-      "change_percent": -9.25,
-      "volume": 14835402,
-      "avg_volume_3m": 27283036,
-      "relative_volume": 0.54,
-      "market_cap": 15219557376,
-      "exchange": "NYSE",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -9.2% 하락, 거래량 3개월 평균 대비 0.5배, 거래대금 상위 종목",
-      "score": 5.03
-    },
-    {
-      "symbol": "ASTS",
-      "name": "AST SpaceMobile, Inc.",
-      "price": 30.2,
-      "change_percent": -8.01,
-      "volume": 10770227,
-      "avg_volume_3m": 17453395,
-      "relative_volume": 0.62,
-      "market_cap": 12101986304,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -8.0% 하락, 거래량 3개월 평균 대비 0.6배, 거래대금 상위 종목",
-      "score": 4.94
-    },
-    {
-      "symbol": "AMRZ",
-      "name": "Amrize Ltd",
-      "price": 45.185,
-      "change_percent": 4.26,
-      "volume": 4663786,
-      "avg_volume_3m": 4111363,
-      "relative_volume": 1.13,
-      "market_cap": 24056104960,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +4.3% 상승, 거래량 3개월 평균 대비 1.1배",
-      "score": 4.83
-    },
-    {
-      "symbol": "APLD",
-      "name": "Applied Digital Corporation",
-      "price": 10.46,
-      "change_percent": -8.08,
-      "volume": 14795375,
-      "avg_volume_3m": 27384439,
-      "relative_volume": 0.54,
-      "market_cap": 3162969344,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -8.1% 하락, 거래량 3개월 평균 대비 0.5배, 거래대금 상위 종목",
-      "score": 4.37
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology, Inc.",
-      "price": 158.695,
-      "change_percent": -9.27,
-      "volume": 12365593,
-      "avg_volume_3m": 26526249,
-      "relative_volume": 0.47,
-      "market_cap": 142712635392,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -9.3% 하락, 거래량 3개월 평균 대비 0.5배, 거래대금 상위 종목",
-      "score": 4.32
-    },
-    {
-      "symbol": "CIFR",
-      "name": "Cipher Digital Inc.",
-      "price": 6.5836,
-      "change_percent": -10.43,
-      "volume": 18549321,
-      "avg_volume_3m": 49247022,
-      "relative_volume": 0.38,
-      "market_cap": 3004525312,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -10.4% 하락, 거래량 3개월 평균 대비 0.4배, 거래대금 상위 종목",
-      "score": 3.93
-    },
-    {
-      "symbol": "SNDK",
-      "name": "Sandisk Corporation",
-      "price": 85.3064,
-      "change_percent": -7.12,
-      "volume": 51638914,
-      "avg_volume_3m": 94397717,
-      "relative_volume": 0.55,
-      "market_cap": 97105543168,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -7.1% 하락, 거래량 3개월 평균 대비 0.5배, 거래대금 상위 종목",
-      "score": 3.9
-    },
-    {
-      "symbol": "DRVN",
-      "name": "Driven Brands Holdings Inc.",
-      "price": 12.13,
-      "change_percent": 5.11,
-      "volume": 771362,
-      "avg_volume_3m": 1148934,
-      "relative_volume": 0.67,
-      "market_cap": 2001205120,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +5.1% 상승, 거래량 3개월 평균 대비 0.7배",
-      "score": 3.43
-    },
-    {
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "price": 467.555,
-      "change_percent": -7.4,
-      "volume": 13412149,
-      "avg_volume_3m": 30074073,
-      "relative_volume": 0.45,
-      "market_cap": 773834211328,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -7.4% 하락, 거래량 3개월 평균 대비 0.4배, 거래대금 상위 종목",
-      "score": 3.3
+      "reason": "장중 +7.3% 상승, 거래량 3개월 평균 대비 3.4배, 거래대금 상위 종목",
+      "score": 24.91
     },
     {
       "symbol": "KBR",
       "name": "KBR, Inc.",
-      "price": 37.62,
-      "change_percent": 5.14,
-      "volume": 1288930,
+      "price": 37.88,
+      "change_percent": 5.87,
+      "volume": 3782956,
       "avg_volume_3m": 2017623,
-      "relative_volume": 0.64,
-      "market_cap": 4744219648,
+      "relative_volume": 1.87,
+      "market_cap": 4777008640,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +5.1% 상승, 거래량 3개월 평균 대비 0.6배",
-      "score": 3.29
+      "reason": "장중 +5.9% 상승, 거래량 3개월 평균 대비 1.9배",
+      "score": 11.0
+    },
+    {
+      "symbol": "VSNT",
+      "name": "Versant Media Group, Inc.",
+      "price": 41.52,
+      "change_percent": 5.57,
+      "volume": 3796772,
+      "avg_volume_3m": 1985944,
+      "relative_volume": 1.91,
+      "market_cap": 5675480576,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +5.6% 상승, 거래량 3개월 평균 대비 1.9배",
+      "score": 10.65
+    },
+    {
+      "symbol": "IQMX",
+      "name": "IQM Quantum Computers Oyj",
+      "price": 14.33,
+      "change_percent": 5.91,
+      "volume": 1059171,
+      "avg_volume_3m": 616184,
+      "relative_volume": 1.72,
+      "market_cap": 2874130944,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +5.9% 상승, 거래량 3개월 평균 대비 1.7배",
+      "score": 10.16
+    },
+    {
+      "symbol": "IREN",
+      "name": "IREN LIMITED",
+      "price": 12.34,
+      "change_percent": -8.59,
+      "volume": 76727091,
+      "avg_volume_3m": 68092196,
+      "relative_volume": 1.13,
+      "market_cap": 5236570112,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "most_actives"
+      ],
+      "reason": "장중 -8.6% 하락, 거래량 3개월 평균 대비 1.1배, 거래대금 상위 종목",
+      "score": 9.68
+    },
+    {
+      "symbol": "IONQ",
+      "name": "IonQ, Inc.",
+      "price": 32.7,
+      "change_percent": -9.74,
+      "volume": 26668382,
+      "avg_volume_3m": 27285341,
+      "relative_volume": 0.98,
+      "market_cap": 15136238592,
+      "exchange": "NYSE",
+      "sources": [
+        "most_actives"
+      ],
+      "reason": "장중 -9.7% 하락, 거래량 3개월 평균 대비 1.0배, 거래대금 상위 종목",
+      "score": 9.52
+    },
+    {
+      "symbol": "MSTR",
+      "name": "Strategy Inc",
+      "price": 61.51,
+      "change_percent": 6.09,
+      "volume": 37245170,
+      "avg_volume_3m": 24972677,
+      "relative_volume": 1.49,
+      "market_cap": 26795769856,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers",
+        "most_actives"
+      ],
+      "reason": "장중 +6.1% 상승, 거래량 3개월 평균 대비 1.5배, 거래대금 상위 종목",
+      "score": 9.08
+    },
+    {
+      "symbol": "AMRZ",
+      "name": "Amrize Ltd",
+      "price": 45.22,
+      "change_percent": 4.34,
+      "volume": 8424803,
+      "avg_volume_3m": 4111363,
+      "relative_volume": 2.05,
+      "market_cap": 24074739712,
+      "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +4.3% 상승, 거래량 3개월 평균 대비 2.0배",
+      "score": 8.89
+    },
+    {
+      "symbol": "TREX",
+      "name": "Trex Company, Inc.",
+      "price": 51.55,
+      "change_percent": 6.18,
+      "volume": 2448270,
+      "avg_volume_3m": 1892388,
+      "relative_volume": 1.29,
+      "market_cap": 5151747072,
+      "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +6.2% 상승, 거래량 3개월 평균 대비 1.3배",
+      "score": 7.99
+    },
+    {
+      "symbol": "BEKE",
+      "name": "KE Holdings Inc",
+      "price": 19.0,
+      "change_percent": 5.44,
+      "volume": 7163353,
+      "avg_volume_3m": 5077774,
+      "relative_volume": 1.41,
+      "market_cap": 20803096576,
+      "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +5.4% 상승, 거래량 3개월 평균 대비 1.4배",
+      "score": 7.67
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology, Inc.",
+      "price": 161.53,
+      "change_percent": -7.64,
+      "volume": 25280739,
+      "avg_volume_3m": 26528353,
+      "relative_volume": 0.95,
+      "market_cap": 145262116864,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "most_actives"
+      ],
+      "reason": "장중 -7.6% 하락, 거래량 3개월 평균 대비 1.0배, 거래대금 상위 종목",
+      "score": 7.28
+    },
+    {
+      "symbol": "CIFR",
+      "name": "Cipher Digital Inc.",
+      "price": 6.65,
+      "change_percent": -9.52,
+      "volume": 35307082,
+      "avg_volume_3m": 49247968,
+      "relative_volume": 0.72,
+      "market_cap": 3034828032,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "most_actives"
+      ],
+      "reason": "장중 -9.5% 하락, 거래량 3개월 평균 대비 0.7배, 거래대금 상위 종목",
+      "score": 6.83
+    },
+    {
+      "symbol": "APLD",
+      "name": "Applied Digital Corporation",
+      "price": 10.68,
+      "change_percent": -6.15,
+      "volume": 24532333,
+      "avg_volume_3m": 27386619,
+      "relative_volume": 0.9,
+      "market_cap": 3229494784,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "most_actives"
+      ],
+      "reason": "장중 -6.2% 하락, 거래량 3개월 평균 대비 0.9배, 거래대금 상위 종목",
+      "score": 5.51
+    },
+    {
+      "symbol": "EQT",
+      "name": "EQT Corporation",
+      "price": 48.4,
+      "change_percent": 4.42,
+      "volume": 10239322,
+      "avg_volume_3m": 8480606,
+      "relative_volume": 1.21,
+      "market_cap": 30276593664,
+      "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +4.4% 상승, 거래량 3개월 평균 대비 1.2배",
+      "score": 5.34
     }
   ]
 }
