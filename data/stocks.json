@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:03:15+09:00",
+  "updated_at": "2026-12-24T21:02:35+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -11,37 +11,37 @@
   },
   "candidates": [
     {
+      "symbol": "SA",
+      "name": "Seabridge Gold, Inc.",
+      "price": 24.65,
+      "change_percent": 14.54,
+      "volume": 2154253,
+      "avg_volume_3m": 920939,
+      "relative_volume": 2.34,
+      "market_cap": 2664168448,
+      "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +14.5% 상승, 거래량 3개월 평균 대비 2.3배",
+      "score": 34.02
+    },
+    {
       "symbol": "USAR",
       "name": "USA Rare Earth, Inc.",
       "price": 5.82,
       "change_percent": 4.3,
       "volume": 157431969,
-      "avg_volume_3m": 18537330,
-      "relative_volume": 8.49,
+      "avg_volume_3m": 20842890,
+      "relative_volume": 7.55,
       "market_cap": 2184361984,
       "exchange": "NasdaqGM",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +4.3% 상승, 거래량 3개월 평균 대비 8.5배, 거래대금 상위 종목",
-      "score": 36.53
-    },
-    {
-      "symbol": "SA",
-      "name": "Seabridge Gold, Inc.",
-      "price": 24.65,
-      "change_percent": 14.54,
-      "volume": 2154253,
-      "avg_volume_3m": 896909,
-      "relative_volume": 2.4,
-      "market_cap": 2664168448,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +14.5% 상승, 거래량 3개월 평균 대비 2.4배",
-      "score": 34.93
+      "reason": "장중 +4.3% 상승, 거래량 3개월 평균 대비 7.6배, 거래대금 상위 종목",
+      "score": 32.49
     },
     {
       "symbol": "ALM",
@@ -49,16 +49,16 @@
       "price": 9.21,
       "change_percent": 10.3,
       "volume": 19028059,
-      "avg_volume_3m": 6750785,
-      "relative_volume": 2.82,
+      "avg_volume_3m": 6946676,
+      "relative_volume": 2.74,
       "market_cap": 2631023616,
       "exchange": "NasdaqCM",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +10.3% 상승, 거래량 3개월 평균 대비 2.8배, 거래대금 상위 종목",
-      "score": 29.03
+      "reason": "장중 +10.3% 상승, 거래량 3개월 평균 대비 2.7배, 거래대금 상위 종목",
+      "score": 28.21
     },
     {
       "symbol": "BSM",
@@ -66,15 +66,15 @@
       "price": 13.22,
       "change_percent": 5.0,
       "volume": 1720607,
-      "avg_volume_3m": 542890,
-      "relative_volume": 3.17,
+      "avg_volume_3m": 563641,
+      "relative_volume": 3.05,
       "market_cap": 2814033152,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +5.0% 상승, 거래량 3개월 평균 대비 3.2배",
-      "score": 15.86
+      "reason": "장중 +5.0% 상승, 거래량 3개월 평균 대비 3.1배",
+      "score": 15.28
     },
     {
       "symbol": "MP",
@@ -82,15 +82,15 @@
       "price": 40.08,
       "change_percent": -1.84,
       "volume": 48379466,
-      "avg_volume_3m": 6776947,
-      "relative_volume": 7.14,
+      "avg_volume_3m": 7478676,
+      "relative_volume": 6.47,
       "market_cap": 7144980480,
       "exchange": "NYSE",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -1.8% 하락, 거래량 3개월 평균 대비 7.1배, 거래대금 상위 종목",
-      "score": 13.11
+      "reason": "장중 -1.8% 하락, 거래량 3개월 평균 대비 6.5배, 거래대금 상위 종목",
+      "score": 11.88
     },
     {
       "symbol": "ABVX",
@@ -98,7 +98,7 @@
       "price": 81.85,
       "change_percent": 7.75,
       "volume": 1534946,
-      "avg_volume_3m": 1408863,
+      "avg_volume_3m": 1406831,
       "relative_volume": 1.09,
       "market_cap": 7166410240,
       "exchange": "NasdaqGM",
@@ -106,7 +106,7 @@
         "day_gainers"
       ],
       "reason": "장중 +7.8% 상승, 거래량 3개월 평균 대비 1.1배",
-      "score": 8.45
+      "score": 8.46
     },
     {
       "symbol": "POWI",
@@ -114,32 +114,15 @@
       "price": 46.23,
       "change_percent": 6.95,
       "volume": 962847,
-      "avg_volume_3m": 798936,
-      "relative_volume": 1.21,
+      "avg_volume_3m": 803798,
+      "relative_volume": 1.2,
       "market_cap": 2583426560,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +7.0% 상승, 거래량 3개월 평균 대비 1.2배",
-      "score": 8.38
-    },
-    {
-      "symbol": "APLD",
-      "name": "Applied Digital Corporation",
-      "price": 11.58,
-      "change_percent": 8.43,
-      "volume": 23522421,
-      "avg_volume_3m": 27561609,
-      "relative_volume": 0.85,
-      "market_cap": 3501643008,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers",
-        "most_actives"
-      ],
-      "reason": "장중 +8.4% 상승, 거래량 3개월 평균 대비 0.9배, 거래대금 상위 종목",
-      "score": 7.19
+      "score": 8.33
     },
     {
       "symbol": "ANT",
@@ -147,16 +130,33 @@
       "price": 152.91,
       "change_percent": 10.92,
       "volume": 151430482,
-      "avg_volume_3m": 234797934,
-      "relative_volume": 0.64,
+      "avg_volume_3m": 231359291,
+      "relative_volume": 0.65,
       "market_cap": 2043893383168,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +10.9% 상승, 거래량 3개월 평균 대비 0.6배, 거래대금 상위 종목",
-      "score": 7.05
+      "reason": "장중 +10.9% 상승, 거래량 3개월 평균 대비 0.7배, 거래대금 상위 종목",
+      "score": 7.15
+    },
+    {
+      "symbol": "APLD",
+      "name": "Applied Digital Corporation",
+      "price": 11.58,
+      "change_percent": 8.43,
+      "volume": 23522421,
+      "avg_volume_3m": 27727447,
+      "relative_volume": 0.85,
+      "market_cap": 3501643008,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers",
+        "most_actives"
+      ],
+      "reason": "장중 +8.4% 상승, 거래량 3개월 평균 대비 0.8배, 거래대금 상위 종목",
+      "score": 7.15
     },
     {
       "symbol": "VERA",
@@ -164,7 +164,7 @@
       "price": 30.46,
       "change_percent": 7.63,
       "volume": 1122016,
-      "avg_volume_3m": 1539904,
+      "avg_volume_3m": 1530892,
       "relative_volume": 0.73,
       "market_cap": 2202220288,
       "exchange": "NasdaqGM",
@@ -172,7 +172,7 @@
         "day_gainers"
       ],
       "reason": "장중 +7.6% 상승, 거래량 3개월 평균 대비 0.7배",
-      "score": 5.56
+      "score": 5.59
     },
     {
       "symbol": "WING",
@@ -180,7 +180,7 @@
       "price": 161.46,
       "change_percent": 7.15,
       "volume": 877289,
-      "avg_volume_3m": 1175276,
+      "avg_volume_3m": 1171785,
       "relative_volume": 0.75,
       "market_cap": 4367998976,
       "exchange": "NasdaqGS",
@@ -188,7 +188,7 @@
         "day_gainers"
       ],
       "reason": "장중 +7.2% 상승, 거래량 3개월 평균 대비 0.7배",
-      "score": 5.34
+      "score": 5.36
     },
     {
       "symbol": "FTAI",
@@ -196,7 +196,7 @@
       "price": 199.61,
       "change_percent": 5.18,
       "volume": 1719826,
-      "avg_volume_3m": 1713865,
+      "avg_volume_3m": 1716603,
       "relative_volume": 1.0,
       "market_cap": 20412434432,
       "exchange": "NasdaqGS",
@@ -204,7 +204,7 @@
         "day_gainers"
       ],
       "reason": "장중 +5.2% 상승, 거래량 3개월 평균 대비 1.0배",
-      "score": 5.2
+      "score": 5.19
     },
     {
       "symbol": "COLD",
@@ -212,7 +212,7 @@
       "price": 15.8,
       "change_percent": 6.11,
       "volume": 4492081,
-      "avg_volume_3m": 5334531,
+      "avg_volume_3m": 5365136,
       "relative_volume": 0.84,
       "market_cap": 4532994048,
       "exchange": "NYSE",
@@ -220,7 +220,7 @@
         "day_gainers"
       ],
       "reason": "장중 +6.1% 상승, 거래량 3개월 평균 대비 0.8배",
-      "score": 5.15
+      "score": 5.12
     },
     {
       "symbol": "LBRT",
@@ -228,7 +228,7 @@
       "price": 13.19,
       "change_percent": 5.27,
       "volume": 4441319,
-      "avg_volume_3m": 4583761,
+      "avg_volume_3m": 4591495,
       "relative_volume": 0.97,
       "market_cap": 2152494848,
       "exchange": "NYSE",
@@ -244,7 +244,7 @@
       "price": 19.64,
       "change_percent": 7.73,
       "volume": 3952590,
-      "avg_volume_3m": 6073612,
+      "avg_volume_3m": 6036888,
       "relative_volume": 0.65,
       "market_cap": 7440323072,
       "exchange": "NasdaqGS",
@@ -252,7 +252,7 @@
         "day_gainers"
       ],
       "reason": "장중 +7.7% 상승, 거래량 3개월 평균 대비 0.7배",
-      "score": 5.03
+      "score": 5.06
     }
   ]
 }
