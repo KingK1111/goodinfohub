@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:17:05+09:00",
+  "updated_at": "2026-12-27T20:33:04+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -26,6 +26,22 @@
       ],
       "reason": "장중 +22.8% 상승, 거래량 3개월 평균 대비 3.0배, 거래대금 상위 종목",
       "score": 68.52
+    },
+    {
+      "symbol": "BEP",
+      "name": "Brookfield Renewable Partners I",
+      "price": 34.61,
+      "change_percent": -3.59,
+      "volume": 9731135,
+      "avg_volume_3m": 1446034,
+      "relative_volume": 6.73,
+      "market_cap": 23660402688,
+      "exchange": "NYSE",
+      "sources": [
+        "most_actives"
+      ],
+      "reason": "장중 -3.6% 하락, 거래량 3개월 평균 대비 6.7배, 거래대금 상위 종목",
+      "score": 24.18
     },
     {
       "symbol": "USAR",
@@ -239,23 +255,6 @@
       ],
       "reason": "장중 +4.0% 상승, 거래량 3개월 평균 대비 0.8배",
       "score": 3.24
-    },
-    {
-      "symbol": "BMNR",
-      "name": "BitMine Immersion Technologies,",
-      "price": 13.7,
-      "change_percent": 3.4,
-      "volume": 31813813,
-      "avg_volume_3m": 34701120,
-      "relative_volume": 0.92,
-      "market_cap": 8582378496,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers",
-        "most_actives"
-      ],
-      "reason": "장중 +3.4% 상승, 거래량 3개월 평균 대비 0.9배, 거래대금 상위 종목",
-      "score": 3.11
     }
   ]
 }
