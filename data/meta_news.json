@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T11:41:50+09:00",
+  "updated_at": "2026-12-28T22:50:00+09:00",
   "quote": {
     "symbol": "META",
     "price": 736.89,
-    "previous_close": 729.6,
-    "change": 7.29,
-    "change_percent": 1.0,
+    "previous_close": 736.25,
+    "change": 0.64,
+    "change_percent": 0.09,
     "currency": "USD",
     "day_high": 744.6400146484375,
     "day_low": 729.510009765625,
@@ -17,12 +17,6 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzFFZVBCV3k5Y2Z4M0NFQjctZnFuSGM5NVVZaVNXVGRYZjFiS09WTFphLS1oZTUxQ2dvUllmYkhsYmJIdjRlYkZVZ0F4UHdXWTA4dElVamR0aTdxYUZ1N3VlUjhQXzNsQlZwblBHbm05ejExMURUaHM0a1hWN2c3VzZaOXFkajVyZ2ZDVFBuQkoxbFY1YmxXRUlB?oc=5",
       "source": "Yahoo Finance",
       "published": "Sun, 27 Dec 2026 16:07:01 GMT"
-    },
-    {
-      "title": "Meta Platforms, Inc. Class A Common Stock (META) Stock Price and Data - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wOENCd3JncENzNnJNakFPTUFCMlphdjZkZ0tMeWg4N0VjTzNjVG1HeXljYVBROGo1SjV3Nm0zNlg5bm5pRlAzMUsxa0w2NmdMcVM3SG5UUldtMzFEcDVKYzRWV0YyY0lu?oc=5",
-      "source": "Business Insider",
-      "published": "Thu, 24 Dec 2026 21:00:01 GMT"
     },
     {
       "title": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms - The Motley Fool",
@@ -55,12 +49,6 @@
       "published": "Sun, 13 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "Why Is Meta Stock Up? A 12% Run in Seven Sessions Into Christmas - FinanceFeeds",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tallGM0NUZGlLZFpTWGJiVGhSQnVISENlaDcwdlh1OXVCQXpuSTdKTVl5R2ljUEZCblVNMWlfOEs3czFDeG93dHN0LXc2d0xjUWVXVnpwMWRhek52UkhvelVQbUVoUW5KQmRKYnRPQ1lvbFJ0dXhJ?oc=5",
-      "source": "FinanceFeeds",
-      "published": "Sun, 27 Dec 2026 07:40:35 GMT"
-    },
-    {
       "title": "Meta Smart Glasses Sales Banned In Netherlands Over Privacy Concerns - Investor's Business Daily",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRjhBdDY1djkydFZybXZheUpVYWtUckt5Z3ZtM0F3SV8zNGxLV1ZuNE8zMG5EZXlhenVnQU9IVGNCRFlRcG1XM1E0Ym5wcUNfSHJ5VnNlb1hmQ0RrS1FkcjRBNEx0WnNpSHNaNnBKdWx3bkpfLVUyclplMHUtaFEzZEJmQWdLYXVSaHdj?oc=5",
       "source": "Investor's Business Daily",
@@ -79,10 +67,16 @@
       "published": "Mon, 28 Dec 2026 02:30:00 GMT"
     },
     {
-      "title": "Meta Stock Flattens: What's Going On? - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd1lXZXdnVHkwT2NWWEU2NHRxSU50dGI3bVlHdVd4VEh3NGQzOHdNRWRmcExVUEZibEwwcEg1NmF3Rk0wSG9ka3lIQWEzVnpFVXl1WFpvaVg2TUxpYTBBakVSRlRnX1FqaWc4SEoyTERILWRHMnYyeXMwRnpvVWRFalE0c1NnUlRvelBteVRzN3BjQVVmWnJUbm41SQ?oc=5",
+      "title": "Meta, Anthropic And 3 Stocks To Watch Heading Into Monday - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQzhwY3BzTjUySDFDbVh2Zm5aUk1BMjU2UTltSGh6T2VnYlRzT2RNMlVmbmJqcnhnbEhZNHdwMDNRMHQzd1JQQWREcnFGRzcxQ1pONWZLY2JzcTUzM21GcjdGcklyY3d3RUZHZS1wV2hYR1R5QVVvZ0hRQ3lhSUloOEF1VHViUXMwSHROelZwUk9GODZ4STVHMzVvS2U0YVQxdWJCbnYxX3Q5SEplRmc0Wm42X0lEc2lnRDd3Yk5n?oc=5",
       "source": "Benzinga",
-      "published": "Wed, 23 Dec 2026 15:47:11 GMT"
+      "published": "Mon, 28 Dec 2026 07:19:31 GMT"
+    },
+    {
+      "title": "Meta Stock Rides Winning Streak. Why Analyst Says Rising Muse Costs Could Be Good Thing. - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ1QzbXA2bURsb1BmV0tKbkYtWUhuV0ZSRWZWZkR1NTJWS0JKblJWZndtY0U5dVlSLXZ0eDFUSVZfZ01sNFA0cVR6a0otWldwaXZBU0hJdFFDU0Q3S3FsdUxhQ2ZlblpjalhDb2lFZ0RKbEZSS1pRSE5GMk1EQXQ1M0pR?oc=5",
+      "source": "Investor's Business Daily",
+      "published": "Tue, 22 Dec 2026 16:28:00 GMT"
     },
     {
       "title": "Meta Platforms (META) Is Drawing Fresh Attention So What Is Behind It? - Yahoo Finance",
@@ -97,22 +91,28 @@
       "published": "Sat, 26 Dec 2026 14:54:01 GMT"
     },
     {
-      "title": "Meta Stock Is Having Its Best December Since 2013 - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON3o5ejVPeXRENnM2dE92SzdrRDFEdkRtTUlENzNQVzVRWkhWTjlmU0g2bGhYNTlhd0k3YjNYYWRabDZWX1dZcmk2cGU2RU9GU0FpeHVYUS04d212eEZTYXIyVnpoUDNqT204M2VrVDM2YlhzWUQ5dW5CY25HMmpYc1pUNW44Wlp0MC1GXzRYNWY5YkFqc25oTHJyUWE?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 24 Dec 2026 13:03:20 GMT"
+      "title": "Meta Stock Flattens: What's Going On? - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd1lXZXdnVHkwT2NWWEU2NHRxSU50dGI3bVlHdVd4VEh3NGQzOHdNRWRmcExVUEZibEwwcEg1NmF3Rk0wSG9ka3lIQWEzVnpFVXl1WFpvaVg2TUxpYTBBakVSRlRnX1FqaWc4SEoyTERILWRHMnYyeXMwRnpvVWRFalE0c1NnUlRvelBteVRzN3BjQVVmWnJUbm41SQ?oc=5",
+      "source": "Benzinga",
+      "published": "Wed, 23 Dec 2026 15:47:11 GMT"
     },
     {
-      "title": "2 Magnificent Stocks to Buy Hand Over Fist for 2027 - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVHRpVkp2aWx6Y1NoMDBxWW83SU4wekNwTjlYTXlGUlNaR1QxM2hudlBCZzA4SnlGZlZSa1Y4S1dRZnh1bHdab3czdm5feUJfc0xzOUdfTUFjNGQ4cEp1QzVGODlqQ0pOSkttVWREWHpaM0djU0JOaFYyRk8wR1lESXVleEdxalJnYXJYczNBbWJETU0zSUZWUFd3?oc=5",
-      "source": "The Motley Fool",
-      "published": "Sun, 27 Dec 2026 17:15:02 GMT"
+      "title": "Meta Is Up 13.3% in 2026 on Muse Hype. Evercore Sees $45 Billion a Year From It by 2030 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNajNidDB1LVRVNk1hRkNkVkYySVB4b0tnZVBwZzJrdGhOcTFwbzJCbWN2dXNsTGFhYWl3a0tEZENMdndQc1NOVG8ycG1vVm5GNUhKbWRjYmtlMXFfQTNiYnBIdUczWk1fREk3Rkg0eGdQMnRMSmFKaWlTM00zVUVsR0RWYnFUNjBoY2YxMw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Sun, 27 Dec 2026 16:37:03 GMT"
     },
     {
       "title": "Meta Platforms Is Up by 23% in 1 Month. Is It Still a Buy? - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWWYxUWI5ZEx5SC1tM3BCNS1hYkRmOWxSNjdvN1dxbi15WGJRZlRRWk5RT1NZckdsRHNWOW1GTlh2NGlWaEY0cnZqZHpwOGVYZ1hXVGlpU1BWdWd1UFpJMGlrT1kyWlY3aTlVSmJCQWtBZzh0d1VTdkJDcXJSMmtKSmQyNzlzRHh6b3JBaXBmOGltVTdY?oc=5",
       "source": "Yahoo Finance",
       "published": "Sat, 26 Dec 2026 15:14:01 GMT"
+    },
+    {
+      "title": "Meta Stock Is Having Its Best December Since 2013 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON3o5ejVPeXRENnM2dE92SzdrRDFEdkRtTUlENzNQVzVRWkhWTjlmU0g2bGhYNTlhd0k3YjNYYWRabDZWX1dZcmk2cGU2RU9GU0FpeHVYUS04d212eEZTYXIyVnpoUDNqT204M2VrVDM2YlhzWUQ5dW5CY25HMmpYc1pUNW44Wlp0MC1GXzRYNWY5YkFqc25oTHJyUWE?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 24 Dec 2026 13:03:20 GMT"
     },
     {
       "title": "Meta (META) Stock Looks Cheap Based On Future Cash Flow - Yahoo Finance",
