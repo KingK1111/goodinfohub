@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T13:36:17+09:00",
-  "last_attempt_at": "2026-12-29T22:31:16+09:00",
+  "updated_at": "2026-12-30T03:31:59+09:00",
+  "last_attempt_at": "2026-12-30T03:31:59+09:00",
   "districts": [
     "성동구",
     "중구",
@@ -92,6 +92,30 @@
       "usage": "연립주택,다세대,빌라",
       "min_sale_price": "65,536,000 (26%)",
       "status": "유찰 6회"
+    },
+    {
+      "district": "중구",
+      "case_no": "서울중앙지방법원 2026타경58",
+      "item_no": "1",
+      "address": "서울특별시 중구 황학동 2545 롯데캐슬 베네치아 101동 28층2807호 [집합건물 일반철골구조 84.92㎡]",
+      "remarks": "",
+      "appraisal_amount": "1,250,000,000",
+      "court_and_date": "경매4계 2027.01.13",
+      "usage": "아파트",
+      "min_sale_price": "1,000,000,000 (80%)",
+      "status": "유찰 1회"
+    },
+    {
+      "district": "중구",
+      "case_no": "서울중앙지방법원 2026타경181",
+      "item_no": "1",
+      "address": "서울특별시 중구 회현동1가 146-1 2층216호 [집합건물 철근콩크리트조 48.61㎡]",
+      "remarks": "",
+      "appraisal_amount": "405,000,000",
+      "court_and_date": "경매4계 2027.01.13",
+      "usage": "아파트",
+      "min_sale_price": "324,000,000 (80%)",
+      "status": "유찰 1회"
     },
     {
       "district": "동대문구",
@@ -382,11 +406,5 @@
       "status": "신건"
     }
   ],
-  "errors": [
-    "성동구: HTTPConnectionPool(host='localhost', port=35145): Read timed out. (read timeout=120)",
-    "중구: HTTPConnectionPool(host='localhost', port=35145): Read timed out. (read timeout=120)",
-    "동대문구: HTTPConnectionPool(host='localhost', port=35145): Read timed out. (read timeout=120)",
-    "광진구: HTTPConnectionPool(host='localhost', port=35145): Read timed out. (read timeout=120)",
-    "송파구: HTTPConnectionPool(host='localhost', port=35145): Read timed out. (read timeout=120)"
-  ]
+  "errors": []
 }
