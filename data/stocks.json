@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:23:51+09:00",
+  "updated_at": "2026-12-29T13:36:20+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -15,9 +15,9 @@
       "name": "USA Rare Earth, Inc.",
       "price": 6.895,
       "change_percent": 13.13,
-      "volume": 142948429,
+      "volume": 143978862,
       "avg_volume_3m": 21687725,
-      "relative_volume": 6.59,
+      "relative_volume": 6.64,
       "market_cap": 2587831040,
       "exchange": "NasdaqGM",
       "sources": [
@@ -25,30 +25,30 @@
         "most_actives"
       ],
       "reason": "장중 +13.1% 상승, 거래량 3개월 평균 대비 6.6배, 거래대금 상위 종목",
-      "score": 86.51
+      "score": 87.14
     },
     {
       "symbol": "NLST",
       "name": "Netlist, Inc.",
       "price": 6.25,
       "change_percent": 17.04,
-      "volume": 7394763,
+      "volume": 7418961,
       "avg_volume_3m": 1891233,
-      "relative_volume": 3.91,
+      "relative_volume": 3.92,
       "market_cap": 2425260032,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +17.0% 상승, 거래량 3개월 평균 대비 3.9배",
-      "score": 66.63
+      "score": 66.85
     },
     {
       "symbol": "YOU",
       "name": "Clear Secure, Inc.",
       "price": 58.12,
       "change_percent": 6.54,
-      "volume": 2311623,
+      "volume": 2315758,
       "avg_volume_3m": 1680654,
       "relative_volume": 1.38,
       "market_cap": 8768877568,
@@ -57,14 +57,14 @@
         "day_gainers"
       ],
       "reason": "장중 +6.5% 상승, 거래량 3개월 평균 대비 1.4배",
-      "score": 9.0
+      "score": 9.02
     },
     {
       "symbol": "BOOT",
       "name": "Boot Barn Holdings, Inc.",
       "price": 133.79,
       "change_percent": 5.62,
-      "volume": 1201551,
+      "volume": 1201615,
       "avg_volume_3m": 770343,
       "relative_volume": 1.56,
       "market_cap": 4000920320,
@@ -80,39 +80,39 @@
       "name": "Abercrombie & Fitch Company",
       "price": 193.04,
       "change_percent": 3.57,
-      "volume": 1747975,
+      "volume": 1762180,
       "avg_volume_3m": 1245600,
-      "relative_volume": 1.4,
+      "relative_volume": 1.41,
       "market_cap": 8053613056,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +3.6% 상승, 거래량 3개월 평균 대비 1.4배",
-      "score": 5.01
+      "score": 5.05
     },
     {
       "symbol": "MP",
       "name": "MP Materials Corp.",
       "price": 42.09,
       "change_percent": 1.28,
-      "volume": 30731982,
+      "volume": 30812483,
       "avg_volume_3m": 7833020,
-      "relative_volume": 3.92,
+      "relative_volume": 3.93,
       "market_cap": 7503298560,
       "exchange": "NYSE",
       "sources": [
         "most_actives"
       ],
       "reason": "장중 +1.3% 상승, 거래량 3개월 평균 대비 3.9배, 거래대금 상위 종목",
-      "score": 5.0
+      "score": 5.02
     },
     {
       "symbol": "DLTR",
       "name": "Dollar Tree, Inc.",
       "price": 153.58,
       "change_percent": 4.26,
-      "volume": 2533068,
+      "volume": 2533697,
       "avg_volume_3m": 2231603,
       "relative_volume": 1.14,
       "market_cap": 28553521152,
@@ -128,7 +128,7 @@
       "name": "Rigetti Computing, Inc.",
       "price": 10.23,
       "change_percent": -5.1,
-      "volume": 17386071,
+      "volume": 17425995,
       "avg_volume_3m": 18560266,
       "relative_volume": 0.94,
       "market_cap": 3506670080,
@@ -137,30 +137,30 @@
         "most_actives"
       ],
       "reason": "장중 -5.1% 하락, 거래량 3개월 평균 대비 0.9배, 거래대금 상위 종목",
-      "score": 4.78
+      "score": 4.79
     },
     {
       "symbol": "ASO",
       "name": "Academy Sports and Outdoors, In",
       "price": 58.99,
       "change_percent": 3.65,
-      "volume": 2096990,
+      "volume": 2103425,
       "avg_volume_3m": 1607141,
-      "relative_volume": 1.3,
+      "relative_volume": 1.31,
       "market_cap": 3580584448,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +3.7% 상승, 거래량 3개월 평균 대비 1.3배",
-      "score": 4.77
+      "score": 4.78
     },
     {
       "symbol": "CIFR",
       "name": "Cipher Digital Inc.",
       "price": 7.28,
       "change_percent": 5.66,
-      "volume": 36941086,
+      "volume": 37236706,
       "avg_volume_3m": 49510935,
       "relative_volume": 0.75,
       "market_cap": 3322338048,
@@ -169,15 +169,15 @@
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +5.7% 상승, 거래량 3개월 평균 대비 0.7배, 거래대금 상위 종목",
-      "score": 4.22
+      "reason": "장중 +5.7% 상승, 거래량 3개월 평균 대비 0.8배, 거래대금 상위 종목",
+      "score": 4.26
     },
     {
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
       "price": 29.57,
       "change_percent": -4.67,
-      "volume": 21130984,
+      "volume": 21257357,
       "avg_volume_3m": 25801319,
       "relative_volume": 0.82,
       "market_cap": 13687416832,
@@ -186,14 +186,14 @@
         "most_actives"
       ],
       "reason": "장중 -4.7% 하락, 거래량 3개월 평균 대비 0.8배, 거래대금 상위 종목",
-      "score": 3.83
+      "score": 3.85
     },
     {
       "symbol": "ASML",
       "name": "ASML Holding N.V. - New York Re",
       "price": 1402.11,
       "change_percent": 4.28,
-      "volume": 1502413,
+      "volume": 1504687,
       "avg_volume_3m": 1693096,
       "relative_volume": 0.89,
       "market_cap": 540398059520,
@@ -202,30 +202,30 @@
         "day_gainers"
       ],
       "reason": "장중 +4.3% 상승, 거래량 3개월 평균 대비 0.9배",
-      "score": 3.8
+      "score": 3.81
     },
     {
       "symbol": "MSTR",
       "name": "Strategy Inc",
       "price": 63.6,
       "change_percent": -3.49,
-      "volume": 25664496,
+      "volume": 25797352,
       "avg_volume_3m": 25892306,
-      "relative_volume": 0.99,
+      "relative_volume": 1.0,
       "market_cap": 27706241024,
       "exchange": "NasdaqGS",
       "sources": [
         "most_actives"
       ],
       "reason": "장중 -3.5% 하락, 거래량 3개월 평균 대비 1.0배, 거래대금 상위 종목",
-      "score": 3.46
+      "score": 3.48
     },
     {
       "symbol": "NCLH",
       "name": "Norwegian Cruise Line Holdings ",
       "price": 17.9,
       "change_percent": -2.98,
-      "volume": 20523097,
+      "volume": 20524559,
       "avg_volume_3m": 18820029,
       "relative_volume": 1.09,
       "market_cap": 8221030400,
@@ -241,16 +241,16 @@
       "name": "Dollar General Corporation",
       "price": 144.42,
       "change_percent": 3.52,
-      "volume": 2170455,
+      "volume": 2193755,
       "avg_volume_3m": 2399237,
-      "relative_volume": 0.9,
+      "relative_volume": 0.91,
       "market_cap": 31539709952,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +3.5% 상승, 거래량 3개월 평균 대비 0.9배",
-      "score": 3.18
+      "score": 3.22
     }
   ]
 }
