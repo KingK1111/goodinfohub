@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:32:02+09:00",
+  "updated_at": "2026-12-30T12:17:31+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -13,244 +13,246 @@
     {
       "symbol": "USAR",
       "name": "USA Rare Earth, Inc.",
-      "price": 7.175,
-      "change_percent": 4.06,
-      "volume": 111201980,
-      "avg_volume_3m": 23827027,
-      "relative_volume": 4.67,
-      "market_cap": 2692920576,
+      "price": 7.24,
+      "change_percent": 5.0,
+      "volume": 150280795,
+      "avg_volume_3m": 23840833,
+      "relative_volume": 6.3,
+      "market_cap": 2717316352,
       "exchange": "NasdaqGM",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +4.1% 상승, 거래량 3개월 평균 대비 4.7배, 거래대금 상위 종목",
-      "score": 18.97
+      "reason": "장중 +5.0% 상승, 거래량 3개월 평균 대비 6.3배, 거래대금 상위 종목",
+      "score": 31.54
     },
     {
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
-      "price": 31.83,
-      "change_percent": 7.64,
-      "volume": 50184416,
-      "avg_volume_3m": 25851562,
-      "relative_volume": 1.94,
-      "market_cap": 14733530112,
+      "price": 32.05,
+      "change_percent": 8.39,
+      "volume": 66937780,
+      "avg_volume_3m": 25876030,
+      "relative_volume": 2.59,
+      "market_cap": 14835363840,
       "exchange": "NYSE",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +7.6% 상승, 거래량 3개월 평균 대비 1.9배, 거래대금 상위 종목",
-      "score": 14.84
-    },
-    {
-      "symbol": "NLST",
-      "name": "Netlist, Inc.",
-      "price": 6.47,
-      "change_percent": 3.52,
-      "volume": 5207118,
-      "avg_volume_3m": 1998922,
-      "relative_volume": 2.6,
-      "market_cap": 2510629120,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +3.5% 상승, 거래량 3개월 평균 대비 2.6배",
-      "score": 9.17
+      "reason": "장중 +8.4% 상승, 거래량 3개월 평균 대비 2.6배, 거래대금 상위 종목",
+      "score": 21.7
     },
     {
       "symbol": "BEP",
       "name": "Brookfield Renewable Partners I",
-      "price": 36.55,
-      "change_percent": 5.42,
-      "volume": 1418183,
-      "avg_volume_3m": 1480927,
-      "relative_volume": 0.96,
-      "market_cap": 24986642432,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +5.4% 상승, 거래량 3개월 평균 대비 1.0배",
-      "score": 5.19
-    },
-    {
-      "symbol": "MP",
-      "name": "MP Materials Corp.",
-      "price": 42.865,
-      "change_percent": 1.84,
-      "volume": 14739858,
-      "avg_volume_3m": 8221885,
-      "relative_volume": 1.79,
-      "market_cap": 7641456640,
-      "exchange": "NYSE",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 +1.8% 상승, 거래량 3개월 평균 대비 1.8배, 거래대금 상위 종목",
-      "score": 3.3
-    },
-    {
-      "symbol": "CMBT",
-      "name": "CMB.TECH NV",
-      "price": 21.68,
-      "change_percent": 4.08,
-      "volume": 842272,
-      "avg_volume_3m": 1095340,
-      "relative_volume": 0.77,
-      "market_cap": 6290880512,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +4.1% 상승, 거래량 3개월 평균 대비 0.8배",
-      "score": 3.14
-    },
-    {
-      "symbol": "MRNA",
-      "name": "Moderna, Inc.",
-      "price": 251.08,
+      "price": 37.07,
       "change_percent": 6.92,
-      "volume": 5685683,
-      "avg_volume_3m": 13380096,
-      "relative_volume": 0.42,
-      "market_cap": 101592227840,
+      "volume": 4065167,
+      "avg_volume_3m": 1480927,
+      "relative_volume": 2.75,
+      "market_cap": 25342128128,
+      "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +6.9% 상승, 거래량 3개월 평균 대비 2.7배",
+      "score": 19.0
+    },
+    {
+      "symbol": "NLST",
+      "name": "Netlist, Inc.",
+      "price": 6.52,
+      "change_percent": 4.32,
+      "volume": 7568507,
+      "avg_volume_3m": 1999116,
+      "relative_volume": 3.79,
+      "market_cap": 2530031104,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +6.9% 상승, 거래량 3개월 평균 대비 0.4배",
-      "score": 2.94
+      "reason": "장중 +4.3% 상승, 거래량 3개월 평균 대비 3.8배",
+      "score": 16.36
     },
     {
-      "symbol": "RBRK",
-      "name": "Rubrik, Inc.",
-      "price": 150.03,
-      "change_percent": 4.38,
-      "volume": 2110110,
-      "avg_volume_3m": 3564782,
-      "relative_volume": 0.59,
-      "market_cap": 31382339584,
+      "symbol": "BWLP",
+      "name": "BW LPG Limited",
+      "price": 24.41,
+      "change_percent": 4.32,
+      "volume": 1647052,
+      "avg_volume_3m": 534972,
+      "relative_volume": 3.08,
+      "market_cap": 3706834176,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +4.4% 상승, 거래량 3개월 평균 대비 0.6배",
-      "score": 2.59
-    },
-    {
-      "symbol": "CIFR",
-      "name": "Cipher Digital Inc.",
-      "price": 6.8895,
-      "change_percent": -5.36,
-      "volume": 22826345,
-      "avg_volume_3m": 49652366,
-      "relative_volume": 0.46,
-      "market_cap": 3144127488,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -5.4% 하락, 거래량 3개월 평균 대비 0.5배, 거래대금 상위 종목",
-      "score": 2.47
-    },
-    {
-      "symbol": "ECO",
-      "name": "Okeanis Eco Tankers Corp.",
-      "price": 95.71,
-      "change_percent": 4.23,
-      "volume": 442036,
-      "avg_volume_3m": 781624,
-      "relative_volume": 0.57,
-      "market_cap": 3736964096,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +4.2% 상승, 거래량 3개월 평균 대비 0.6배",
-      "score": 2.39
-    },
-    {
-      "symbol": "LPG",
-      "name": "Dorian LPG Ltd.",
-      "price": 51.0899,
-      "change_percent": 3.17,
-      "volume": 412081,
-      "avg_volume_3m": 563970,
-      "relative_volume": 0.73,
-      "market_cap": 2194989568,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +3.2% 상승, 거래량 3개월 평균 대비 0.7배",
-      "score": 2.32
+      "reason": "장중 +4.3% 상승, 거래량 3개월 평균 대비 3.1배",
+      "score": 13.29
     },
     {
       "symbol": "INSW",
       "name": "International Seaways, Inc.",
-      "price": 116.79,
-      "change_percent": 4.88,
-      "volume": 340114,
+      "price": 118.14,
+      "change_percent": 6.09,
+      "volume": 841205,
       "avg_volume_3m": 746417,
-      "relative_volume": 0.46,
-      "market_cap": 5974433280,
+      "relative_volume": 1.13,
+      "market_cap": 6043492864,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +4.9% 상승, 거래량 3개월 평균 대비 0.5배",
-      "score": 2.22
+      "reason": "장중 +6.1% 상승, 거래량 3개월 평균 대비 1.1배",
+      "score": 6.86
+    },
+    {
+      "symbol": "CMBT",
+      "name": "CMB.TECH NV",
+      "price": 21.71,
+      "change_percent": 4.22,
+      "volume": 1777593,
+      "avg_volume_3m": 1095340,
+      "relative_volume": 1.62,
+      "market_cap": 6299585024,
+      "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +4.2% 상승, 거래량 3개월 평균 대비 1.6배",
+      "score": 6.86
+    },
+    {
+      "symbol": "JMKE",
+      "name": "Jersey Mike's Subs Inc.",
+      "price": 18.72,
+      "change_percent": 3.77,
+      "volume": 4155215,
+      "avg_volume_3m": 2833854,
+      "relative_volume": 1.47,
+      "market_cap": 5946200064,
+      "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +3.8% 상승, 거래량 3개월 평균 대비 1.5배",
+      "score": 5.53
     },
     {
       "symbol": "RGTI",
       "name": "Rigetti Computing, Inc.",
-      "price": 10.415,
-      "change_percent": 1.81,
-      "volume": 20804366,
-      "avg_volume_3m": 18630798,
-      "relative_volume": 1.12,
-      "market_cap": 3570085120,
+      "price": 10.56,
+      "change_percent": 3.23,
+      "volume": 30364403,
+      "avg_volume_3m": 18635012,
+      "relative_volume": 1.63,
+      "market_cap": 3619788800,
       "exchange": "NasdaqCM",
       "sources": [
+        "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +1.8% 상승, 거래량 3개월 평균 대비 1.1배, 거래대금 상위 종목",
-      "score": 2.02
+      "reason": "장중 +3.2% 상승, 거래량 3개월 평균 대비 1.6배, 거래대금 상위 종목",
+      "score": 5.26
     },
     {
-      "symbol": "MU",
-      "name": "Micron Technology, Inc.",
-      "price": 715.61,
-      "change_percent": -4.11,
-      "volume": 16532629,
-      "avg_volume_3m": 33774048,
-      "relative_volume": 0.49,
-      "market_cap": 809108111360,
+      "symbol": "CIFR",
+      "name": "Cipher Digital Inc.",
+      "price": 6.85,
+      "change_percent": -5.91,
+      "volume": 37707660,
+      "avg_volume_3m": 49653808,
+      "relative_volume": 0.76,
+      "market_cap": 3126100992,
       "exchange": "NasdaqGS",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -4.1% 하락, 거래량 3개월 평균 대비 0.5배, 거래대금 상위 종목",
-      "score": 2.01
+      "reason": "장중 -5.9% 하락, 거래량 3개월 평균 대비 0.8배, 거래대금 상위 종목",
+      "score": 4.49
     },
     {
-      "symbol": "BMNR",
-      "name": "BitMine Immersion Technologies,",
-      "price": 12.785,
-      "change_percent": -3.8,
-      "volume": 17300082,
-      "avg_volume_3m": 34728272,
-      "relative_volume": 0.5,
-      "market_cap": 8009176064,
+      "symbol": "LPG",
+      "name": "Dorian LPG Ltd.",
+      "price": 51.26,
+      "change_percent": 3.51,
+      "volume": 716819,
+      "avg_volume_3m": 563970,
+      "relative_volume": 1.27,
+      "market_cap": 2202297344,
       "exchange": "NYSE",
       "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +3.5% 상승, 거래량 3개월 평균 대비 1.3배",
+      "score": 4.47
+    },
+    {
+      "symbol": "MRNA",
+      "name": "Moderna, Inc.",
+      "price": 251.0,
+      "change_percent": 6.89,
+      "volume": 8377269,
+      "avg_volume_3m": 13380385,
+      "relative_volume": 0.63,
+      "market_cap": 101559861248,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +6.9% 상승, 거래량 3개월 평균 대비 0.6배",
+      "score": 4.31
+    },
+    {
+      "symbol": "S",
+      "name": "SentinelOne, Inc.",
+      "price": 36.58,
+      "change_percent": 5.02,
+      "volume": 10174865,
+      "avg_volume_3m": 12044587,
+      "relative_volume": 0.84,
+      "market_cap": 12690209792,
+      "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +5.0% 상승, 거래량 3개월 평균 대비 0.8배",
+      "score": 4.24
+    },
+    {
+      "symbol": "EXTR",
+      "name": "Extreme Networks, Inc.",
+      "price": 34.62,
+      "change_percent": 4.09,
+      "volume": 1724162,
+      "avg_volume_3m": 1675162,
+      "relative_volume": 1.03,
+      "market_cap": 4541828608,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +4.1% 상승, 거래량 3개월 평균 대비 1.0배",
+      "score": 4.21
+    },
+    {
+      "symbol": "QBTS",
+      "name": "D-Wave Quantum Inc.",
+      "price": 8.99,
+      "change_percent": 3.1,
+      "volume": 24137440,
+      "avg_volume_3m": 17774887,
+      "relative_volume": 1.36,
+      "market_cap": 3416766464,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 -3.8% 하락, 거래량 3개월 평균 대비 0.5배, 거래대금 상위 종목",
-      "score": 1.89
+      "reason": "장중 +3.1% 상승, 거래량 3개월 평균 대비 1.4배, 거래대금 상위 종목",
+      "score": 4.2
     }
   ]
 }
