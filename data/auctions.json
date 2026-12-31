@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T21:28:14+09:00",
-  "last_attempt_at": "2026-12-31T03:34:50+09:00",
+  "updated_at": "2026-12-31T12:27:17+09:00",
+  "last_attempt_at": "2026-12-31T12:27:17+09:00",
   "districts": [
     "성동구",
     "중구",
@@ -311,18 +311,6 @@
     },
     {
       "district": "송파구",
-      "case_no": "서울동부지방법원 2025타경485",
-      "item_no": "1",
-      "address": "서울특별시 송파구 방이동 89 올림픽선수기자촌아파트 325동 13층1301호 [집합건물 철근콘크리트조 83.06㎡]",
-      "remarks": "",
-      "appraisal_amount": "3,040,000,000",
-      "court_and_date": "경매1계 2027.01.11",
-      "usage": "아파트",
-      "min_sale_price": "2,432,000,000 (80%)",
-      "status": "유찰 1회"
-    },
-    {
-      "district": "송파구",
       "case_no": "서울동부지방법원 2025타경51619",
       "item_no": "1",
       "address": "서울특별시 송파구 풍납동 260 현대리버빌아파트 302동 603호 [집합건물 철근콘크리트 벽식구조 167.08㎡ 공유자지분 중 2분의 1 전용하 지분]",
@@ -392,25 +380,7 @@
       "usage": "아파트",
       "min_sale_price": "2,592,000,000 (80%)",
       "status": "유찰 1회"
-    },
-    {
-      "district": "송파구",
-      "case_no": "서울동부지방법원 2026타경50317",
-      "item_no": "1",
-      "address": "서울특별시 송파구 신천동 17 파크리오 101동 7층708호 [집합건물 철근콘크리트구조 35.24㎡]",
-      "remarks": "본 건은 건축물대장상 도면과 현황 호수가 불일치가 있는 바, 현황을 기준으로 도시하고 평가하였으며, 도면상 호수 위치와 현황 위치의 가격차이는 없는 것으로 판단되는 바, 진행시 참고 바람. 등기사항증명서상 708호로 기재돠어 있으나, 현황(출입문표시)는 705호로 표시되어 있음.",
-      "appraisal_amount": "1,400,000,000",
-      "court_and_date": "경매7계 2027.01.04",
-      "usage": "아파트",
-      "min_sale_price": "1,400,000,000 (100%)",
-      "status": "신건"
     }
   ],
-  "errors": [
-    "성동구: HTTPConnectionPool(host='localhost', port=43515): Read timed out. (read timeout=120)",
-    "중구: HTTPConnectionPool(host='localhost', port=43515): Read timed out. (read timeout=120)",
-    "동대문구: HTTPConnectionPool(host='localhost', port=43515): Read timed out. (read timeout=120)",
-    "광진구: HTTPConnectionPool(host='localhost', port=43515): Read timed out. (read timeout=120)",
-    "송파구: HTTPConnectionPool(host='localhost', port=43515): Read timed out. (read timeout=120)"
-  ]
+  "errors": []
 }
