@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:26:45+09:00",
+  "updated_at": "2027-01-01T12:49:18+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -13,244 +13,244 @@
     {
       "symbol": "TGB",
       "name": "Trekor Metals Limited",
-      "price": 7.1999,
-      "change_percent": 24.35,
-      "volume": 17508609,
+      "price": 7.19,
+      "change_percent": 24.18,
+      "volume": 22710212,
       "avg_volume_3m": 3896452,
-      "relative_volume": 4.49,
-      "market_cap": 2640748288,
+      "relative_volume": 5.83,
+      "market_cap": 2637117184,
       "exchange": "NYSE American",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +24.4% 상승, 거래량 3개월 평균 대비 4.5배, 거래대금 상위 종목",
-      "score": 109.42
+      "reason": "장중 +24.2% 상승, 거래량 3개월 평균 대비 5.8배, 거래대금 상위 종목",
+      "score": 140.93
     },
     {
       "symbol": "FCX",
       "name": "Freeport-McMoRan, Inc.",
-      "price": 56.53,
-      "change_percent": 12.99,
-      "volume": 27343096,
+      "price": 56.3,
+      "change_percent": 12.53,
+      "volume": 42490246,
       "avg_volume_3m": 13302996,
-      "relative_volume": 2.06,
-      "market_cap": 81116930048,
+      "relative_volume": 3.19,
+      "market_cap": 80786898944,
       "exchange": "NYSE",
       "sources": [
         "day_gainers",
         "most_actives"
       ],
-      "reason": "장중 +13.0% 상승, 거래량 3개월 평균 대비 2.1배, 거래대금 상위 종목",
-      "score": 26.7
+      "reason": "장중 +12.5% 상승, 거래량 3개월 평균 대비 3.2배, 거래대금 상위 종목",
+      "score": 40.03
     },
     {
       "symbol": "HBM",
       "name": "Hudbay Minerals Inc.",
-      "price": 20.405,
-      "change_percent": 12.86,
-      "volume": 6816950,
+      "price": 20.44,
+      "change_percent": 13.05,
+      "volume": 10784841,
       "avg_volume_3m": 4715858,
-      "relative_volume": 1.45,
-      "market_cap": 9062897664,
+      "relative_volume": 2.29,
+      "market_cap": 9078443008,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +12.9% 상승, 거래량 3개월 평균 대비 1.4배",
-      "score": 18.59
-    },
-    {
-      "symbol": "SCCO",
-      "name": "Southern Copper Corporation",
-      "price": 147.11,
-      "change_percent": 5.38,
-      "volume": 1379532,
-      "avg_volume_3m": 1383486,
-      "relative_volume": 1.0,
-      "market_cap": 125527982080,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +5.4% 상승, 거래량 3개월 평균 대비 1.0배",
-      "score": 5.36
-    },
-    {
-      "symbol": "PSLV",
-      "name": "\"Sprott Physical Silver Trust\"",
-      "price": 13.645,
-      "change_percent": 5.61,
-      "volume": 6504684,
-      "avg_volume_3m": 6911650,
-      "relative_volume": 0.94,
-      "market_cap": 8296880640,
-      "exchange": "NYSE American",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +5.6% 상승, 거래량 3개월 평균 대비 0.9배",
-      "score": 5.28
-    },
-    {
-      "symbol": "ERO",
-      "name": "Ero Copper Corp.",
-      "price": 20.235,
-      "change_percent": 5.23,
-      "volume": 1465172,
-      "avg_volume_3m": 1550209,
-      "relative_volume": 0.95,
-      "market_cap": 2112922752,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +5.2% 상승, 거래량 3개월 평균 대비 0.9배",
-      "score": 4.94
-    },
-    {
-      "symbol": "USAR",
-      "name": "USA Rare Earth, Inc.",
-      "price": 6.425,
-      "change_percent": -3.09,
-      "volume": 34971083,
-      "avg_volume_3m": 26775566,
-      "relative_volume": 1.31,
-      "market_cap": 2411430656,
-      "exchange": "NasdaqGM",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -3.1% 하락, 거래량 3개월 평균 대비 1.3배, 거래대금 상위 종목",
-      "score": 4.04
+      "reason": "장중 +13.1% 상승, 거래량 3개월 평균 대비 2.3배",
+      "score": 29.85
     },
     {
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
-      "price": 32.705,
-      "change_percent": -3.58,
-      "volume": 30338778,
-      "avg_volume_3m": 27153912,
-      "relative_volume": 1.12,
-      "market_cap": 15138552832,
+      "price": 32.49,
+      "change_percent": -4.22,
+      "volume": 101440819,
+      "avg_volume_3m": 27157788,
+      "relative_volume": 3.74,
+      "market_cap": 15039033344,
       "exchange": "NYSE",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -3.6% 하락, 거래량 3개월 평균 대비 1.1배, 거래대금 상위 종목",
-      "score": 4.0
+      "reason": "장중 -4.2% 하락, 거래량 3개월 평균 대비 3.7배, 거래대금 상위 종목",
+      "score": 15.75
     },
     {
       "symbol": "KC",
       "name": "Kingsoft Cloud Holdings Limited",
-      "price": 6.605,
-      "change_percent": 4.34,
-      "volume": 1214328,
+      "price": 6.68,
+      "change_percent": 5.53,
+      "volume": 2211732,
       "avg_volume_3m": 1442539,
-      "relative_volume": 0.84,
-      "market_cap": 2030753408,
+      "relative_volume": 1.53,
+      "market_cap": 2053812608,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +4.3% 상승, 거래량 3개월 평균 대비 0.8배",
-      "score": 3.66
+      "reason": "장중 +5.5% 상승, 거래량 3개월 평균 대비 1.5배",
+      "score": 8.48
     },
     {
-      "symbol": "CEF",
-      "name": "Sprott Physical Gold and Silver",
-      "price": 33.67,
-      "change_percent": 3.25,
-      "volume": 785955,
-      "avg_volume_3m": 707917,
-      "relative_volume": 1.11,
-      "market_cap": 5742092288,
+      "symbol": "SCCO",
+      "name": "Southern Copper Corporation",
+      "price": 145.92,
+      "change_percent": 4.53,
+      "volume": 2475373,
+      "avg_volume_3m": 1383486,
+      "relative_volume": 1.79,
+      "market_cap": 124512559104,
+      "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +4.5% 상승, 거래량 3개월 평균 대비 1.8배",
+      "score": 8.1
+    },
+    {
+      "symbol": "ERO",
+      "name": "Ero Copper Corp.",
+      "price": 20.19,
+      "change_percent": 4.99,
+      "volume": 2454804,
+      "avg_volume_3m": 1550209,
+      "relative_volume": 1.58,
+      "market_cap": 2108223872,
+      "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +5.0% 상승, 거래량 3개월 평균 대비 1.6배",
+      "score": 7.91
+    },
+    {
+      "symbol": "SLS",
+      "name": "SELLAS Life Sciences Group, Inc",
+      "price": 10.24,
+      "change_percent": 7.45,
+      "volume": 9993335,
+      "avg_volume_3m": 10737960,
+      "relative_volume": 0.93,
+      "market_cap": 2223394560,
+      "exchange": "NasdaqCM",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +7.5% 상승, 거래량 3개월 평균 대비 0.9배",
+      "score": 6.93
+    },
+    {
+      "symbol": "AGLT",
+      "name": "Agility Robotics, Inc.",
+      "price": 13.97,
+      "change_percent": 5.04,
+      "volume": 6123496,
+      "avg_volume_3m": 4568611,
+      "relative_volume": 1.34,
+      "market_cap": 3381995776,
+      "exchange": "NasdaqGM",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +5.0% 상승, 거래량 3개월 평균 대비 1.3배",
+      "score": 6.75
+    },
+    {
+      "symbol": "PSLV",
+      "name": "\"Sprott Physical Silver Trust\"",
+      "price": 13.52,
+      "change_percent": 4.64,
+      "volume": 8901505,
+      "avg_volume_3m": 6912125,
+      "relative_volume": 1.29,
+      "market_cap": 8220874240,
+      "exchange": "NYSE American",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +4.6% 상승, 거래량 3개월 평균 대비 1.3배",
+      "score": 5.98
+    },
+    {
+      "symbol": "CRK",
+      "name": "Comstock Resources, Inc.",
+      "price": 10.5,
+      "change_percent": 3.55,
+      "volume": 4358067,
+      "avg_volume_3m": 2645661,
+      "relative_volume": 1.65,
+      "market_cap": 3082943488,
+      "exchange": "NYSE",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +3.6% 상승, 거래량 3개월 평균 대비 1.6배",
+      "score": 5.85
+    },
+    {
+      "symbol": "USAR",
+      "name": "USA Rare Earth, Inc.",
+      "price": 6.45,
+      "change_percent": -2.71,
+      "volume": 52290716,
+      "avg_volume_3m": 26780726,
+      "relative_volume": 1.95,
+      "market_cap": 2420813568,
+      "exchange": "NasdaqGM",
+      "sources": [
+        "most_actives"
+      ],
+      "reason": "장중 -2.7% 하락, 거래량 3개월 평균 대비 2.0배, 거래대금 상위 종목",
+      "score": 5.3
+    },
+    {
+      "symbol": "MSTR",
+      "name": "Strategy Inc",
+      "price": 64.1,
+      "change_percent": 2.69,
+      "volume": 41498995,
+      "avg_volume_3m": 26179179,
+      "relative_volume": 1.59,
+      "market_cap": 28236273664,
+      "exchange": "NasdaqGS",
+      "sources": [
+        "most_actives"
+      ],
+      "reason": "장중 +2.7% 상승, 거래량 3개월 평균 대비 1.6배, 거래대금 상위 종목",
+      "score": 4.27
+    },
+    {
+      "symbol": "PURR",
+      "name": "Hyperliquid Strategies Inc",
+      "price": 7.96,
+      "change_percent": 4.05,
+      "volume": 13204641,
+      "avg_volume_3m": 13933865,
+      "relative_volume": 0.95,
+      "market_cap": 2204989184,
+      "exchange": "NasdaqCM",
+      "sources": [
+        "day_gainers"
+      ],
+      "reason": "장중 +4.1% 상승, 거래량 3개월 평균 대비 0.9배",
+      "score": 3.84
+    },
+    {
+      "symbol": "BLSH",
+      "name": "Bullish",
+      "price": 23.86,
+      "change_percent": 3.33,
+      "volume": 1797822,
+      "avg_volume_3m": 1594079,
+      "relative_volume": 1.13,
+      "market_cap": 3618329856,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +3.3% 상승, 거래량 3개월 평균 대비 1.1배",
-      "score": 3.61
-    },
-    {
-      "symbol": "QBTS",
-      "name": "D-Wave Quantum Inc.",
-      "price": 8.405,
-      "change_percent": -4.6,
-      "volume": 9763174,
-      "avg_volume_3m": 17965163,
-      "relative_volume": 0.54,
-      "market_cap": 3194429440,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -4.6% 하락, 거래량 3개월 평균 대비 0.5배, 거래대금 상위 종목",
-      "score": 2.5
-    },
-    {
-      "symbol": "BB",
-      "name": "BlackBerry Limited",
-      "price": 14.2838,
-      "change_percent": -1.22,
-      "volume": 28768551,
-      "avg_volume_3m": 15140653,
-      "relative_volume": 1.9,
-      "market_cap": 8342054912,
-      "exchange": "NYSE",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -1.2% 하락, 거래량 3개월 평균 대비 1.9배, 거래대금 상위 종목",
-      "score": 2.32
-    },
-    {
-      "symbol": "ANT",
-      "name": "Anthropic, PBC",
-      "price": 142.7631,
-      "change_percent": -6.92,
-      "volume": 71260784,
-      "avg_volume_3m": 213593560,
-      "relative_volume": 0.33,
-      "market_cap": 1908263485440,
-      "exchange": "NasdaqGS",
-      "sources": [
-        "most_actives"
-      ],
-      "reason": "장중 -6.9% 하락, 거래량 3개월 평균 대비 0.3배, 거래대금 상위 종목",
-      "score": 2.31
-    },
-    {
-      "symbol": "SBSW",
-      "name": "D/B/A Sibanye-Stillwater Limite",
-      "price": 7.895,
-      "change_percent": 4.16,
-      "volume": 3092265,
-      "avg_volume_3m": 5607938,
-      "relative_volume": 0.55,
-      "market_cap": 6193461248,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +4.2% 상승, 거래량 3개월 평균 대비 0.6배",
-      "score": 2.29
-    },
-    {
-      "symbol": "EXK",
-      "name": "Endeavour Silver Corporation",
-      "price": 8.145,
-      "change_percent": 2.97,
-      "volume": 6114476,
-      "avg_volume_3m": 7983503,
-      "relative_volume": 0.77,
-      "market_cap": 2412771328,
-      "exchange": "NYSE",
-      "sources": [
-        "day_gainers"
-      ],
-      "reason": "장중 +3.0% 상승, 거래량 3개월 평균 대비 0.8배",
-      "score": 2.28
+      "score": 3.76
     }
   ]
 }
