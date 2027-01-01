@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T03:26:41+09:00",
-  "last_attempt_at": "2027-01-01T12:49:15+09:00",
+  "updated_at": "2027-01-01T22:20:30+09:00",
+  "last_attempt_at": "2027-01-01T22:20:30+09:00",
   "districts": [
     "성동구",
     "중구",
@@ -32,18 +32,6 @@
       "usage": "아파트",
       "min_sale_price": "205,440,000 (64%)",
       "status": "유찰 2회"
-    },
-    {
-      "district": "성동구",
-      "case_no": "서울동부지방법원 2025타경52516 2026타경50312 2026타경36 (중복)",
-      "item_no": "1",
-      "address": "서울특별시 성동구 성수동1가 718 트리마제 101동 31층3102호 [집합건물 철근콘크리트구조 136.5606㎡]",
-      "remarks": "감정평가서상 본건은 집합건축물대장 '건축물현황도'상 101동 31층 평면도는 현황과 일치하나, 집합건축물대장 '건축물현황도'상 101동 3102호 평면도는 현황과 불일치(좌우방향이 바뀌었음)함.",
-      "appraisal_amount": "7,710,000,000",
-      "court_and_date": "경매5계 2027.01.04",
-      "usage": "아파트",
-      "min_sale_price": "6,168,000,000 (80%)",
-      "status": "유찰 1회"
     },
     {
       "district": "성동구",
@@ -204,18 +192,6 @@
     {
       "district": "동대문구",
       "case_no": "서울북부지방법원 2024타경5530 2024타경119330 (중복)",
-      "item_no": "12",
-      "address": "서울특별시 동대문구 이문로 89 10층1002호 (이문동,세진빌딩) [집합건물 철근콘크리트구조 11.49㎡]",
-      "remarks": "",
-      "appraisal_amount": "209,000,000",
-      "court_and_date": "경매1계 2027.01.05",
-      "usage": "아파트",
-      "min_sale_price": "167,200,000 (80%)",
-      "status": "유찰 1회"
-    },
-    {
-      "district": "동대문구",
-      "case_no": "서울북부지방법원 2024타경5530 2024타경119330 (중복)",
       "item_no": "13",
       "address": "서울특별시 동대문구 이문로 89 10층1005호 (이문동,세진빌딩) [집합건물 철근콘크리트구조 11.48㎡]",
       "remarks": "",
@@ -235,6 +211,18 @@
       "court_and_date": "경매1계 2027.01.05",
       "usage": "아파트",
       "min_sale_price": "165,600,000 (80%)",
+      "status": "유찰 1회"
+    },
+    {
+      "district": "동대문구",
+      "case_no": "서울북부지방법원 2024타경5530 2024타경119330 (중복)",
+      "item_no": "15",
+      "address": "서울특별시 동대문구 이문로 89 10층1012호 (이문동,세진빌딩) [집합건물 철근콘크리트구조 21.73㎡]",
+      "remarks": "",
+      "appraisal_amount": "353,000,000",
+      "court_and_date": "경매1계 2027.01.05",
+      "usage": "아파트",
+      "min_sale_price": "282,400,000 (80%)",
       "status": "유찰 1회"
     },
     {
@@ -335,18 +323,6 @@
     },
     {
       "district": "송파구",
-      "case_no": "서울동부지방법원 2026타경38",
-      "item_no": "1",
-      "address": "서울특별시 송파구 석촌동 54-31 효신아파트 5층501호 [집합건물 철근콘크리트구조 56.56㎡]",
-      "remarks": "* 제시외 건물 포함(구조, 용도상 단독적 사용이 곤란하고 주 건물에 부합되어 사용중인 바, 효용가치를 고려 평가하였으며 면적은 개략적인 실측 면적으로 사정평가하였고, 감가수정은 관찰감가법을 병용하였음) * 위 제시외 건물로 인하여 건축물대장상 2019.05.21.자에 위반건축물로 표기[위반내용:(501호)판넬/판넬 주거 9㎡ 주거] 되어 있으니 경매 진행시 참고 바람.",
-      "appraisal_amount": "607,350,000",
-      "court_and_date": "경매7계 2027.01.04",
-      "usage": "아파트",
-      "min_sale_price": "607,350,000 (100%)",
-      "status": "신건"
-    },
-    {
-      "district": "송파구",
       "case_no": "서울동부지방법원 2026타경50070 2026타경50279 (중복)",
       "item_no": "1",
       "address": "서울특별시 송파구 잠실동 19 잠실엘스 157동 24층2404호 [집합건물 철근콘크리트구조 84.97㎡]",
@@ -382,11 +358,5 @@
       "status": "유찰 1회"
     }
   ],
-  "errors": [
-    "성동구: HTTPConnectionPool(host='localhost', port=48757): Read timed out. (read timeout=120)",
-    "중구: HTTPConnectionPool(host='localhost', port=48757): Read timed out. (read timeout=120)",
-    "동대문구: HTTPConnectionPool(host='localhost', port=48757): Read timed out. (read timeout=120)",
-    "광진구: HTTPConnectionPool(host='localhost', port=48757): Read timed out. (read timeout=120)",
-    "송파구: HTTPConnectionPool(host='localhost', port=48757): Read timed out. (read timeout=120)"
-  ]
+  "errors": []
 }
