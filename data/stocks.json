@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:06:52+09:00",
+  "updated_at": "2027-01-02T20:53:28+09:00",
   "disclaimer": "이 목록은 공개 시세 데이터(거래량, 변동률)를 기준으로 자동 정렬한 결과이며 특정 종목의 매수/매도를 추천하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.",
   "criteria": {
     "min_price": 5.0,
@@ -16,8 +16,8 @@
       "price": 7.19,
       "change_percent": 24.18,
       "volume": 22710212,
-      "avg_volume_3m": 4147809,
-      "relative_volume": 5.48,
+      "avg_volume_3m": 4135238,
+      "relative_volume": 5.49,
       "market_cap": 2637117184,
       "exchange": "NYSE American",
       "sources": [
@@ -25,7 +25,7 @@
         "most_actives"
       ],
       "reason": "장중 +24.2% 상승, 거래량 3개월 평균 대비 5.5배, 거래대금 상위 종목",
-      "score": 132.39
+      "score": 132.79
     },
     {
       "symbol": "FCX",
@@ -33,7 +33,7 @@
       "price": 56.3,
       "change_percent": 12.53,
       "volume": 42490246,
-      "avg_volume_3m": 13786598,
+      "avg_volume_3m": 13816280,
       "relative_volume": 3.08,
       "market_cap": 80786898944,
       "exchange": "NYSE",
@@ -42,7 +42,7 @@
         "most_actives"
       ],
       "reason": "장중 +12.5% 상승, 거래량 3개월 평균 대비 3.1배, 거래대금 상위 종목",
-      "score": 38.63
+      "score": 38.54
     },
     {
       "symbol": "HBM",
@@ -50,15 +50,15 @@
       "price": 20.44,
       "change_percent": 13.05,
       "volume": 10784841,
-      "avg_volume_3m": 4830953,
-      "relative_volume": 2.23,
+      "avg_volume_3m": 4852317,
+      "relative_volume": 2.22,
       "market_cap": 9078443008,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +13.1% 상승, 거래량 3개월 평균 대비 2.2배",
-      "score": 29.14
+      "score": 29.01
     },
     {
       "symbol": "IONQ",
@@ -66,15 +66,15 @@
       "price": 32.49,
       "change_percent": -4.22,
       "volume": 101440819,
-      "avg_volume_3m": 28554980,
-      "relative_volume": 3.55,
+      "avg_volume_3m": 28707580,
+      "relative_volume": 3.53,
       "market_cap": 15039033344,
       "exchange": "NYSE",
       "sources": [
         "most_actives"
       ],
-      "reason": "장중 -4.2% 하락, 거래량 3개월 평균 대비 3.6배, 거래대금 상위 종목",
-      "score": 14.98
+      "reason": "장중 -4.2% 하락, 거래량 3개월 평균 대비 3.5배, 거래대금 상위 종목",
+      "score": 14.9
     },
     {
       "symbol": "KC",
@@ -82,15 +82,15 @@
       "price": 6.68,
       "change_percent": 5.53,
       "volume": 2211732,
-      "avg_volume_3m": 1461990,
-      "relative_volume": 1.51,
+      "avg_volume_3m": 1471150,
+      "relative_volume": 1.5,
       "market_cap": 2053812608,
       "exchange": "NasdaqGS",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +5.5% 상승, 거래량 3개월 평균 대비 1.5배",
-      "score": 8.36
+      "score": 8.31
     },
     {
       "symbol": "SCCO",
@@ -98,15 +98,15 @@
       "price": 145.92,
       "change_percent": 4.53,
       "volume": 2475373,
-      "avg_volume_3m": 1407213,
-      "relative_volume": 1.76,
+      "avg_volume_3m": 1415532,
+      "relative_volume": 1.75,
       "market_cap": 124512559104,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
-      "reason": "장중 +4.5% 상승, 거래량 3개월 평균 대비 1.8배",
-      "score": 7.96
+      "reason": "장중 +4.5% 상승, 거래량 3개월 평균 대비 1.7배",
+      "score": 7.92
     },
     {
       "symbol": "ERO",
@@ -114,7 +114,7 @@
       "price": 20.19,
       "change_percent": 4.99,
       "volume": 2454804,
-      "avg_volume_3m": 1568807,
+      "avg_volume_3m": 1576914,
       "relative_volume": 1.56,
       "market_cap": 2108223872,
       "exchange": "NYSE",
@@ -122,7 +122,7 @@
         "day_gainers"
       ],
       "reason": "장중 +5.0% 상승, 거래량 3개월 평균 대비 1.6배",
-      "score": 7.81
+      "score": 7.77
     },
     {
       "symbol": "SLS",
@@ -130,15 +130,15 @@
       "price": 10.24,
       "change_percent": 7.45,
       "volume": 9993335,
-      "avg_volume_3m": 10798128,
-      "relative_volume": 0.93,
+      "avg_volume_3m": 10910375,
+      "relative_volume": 0.92,
       "market_cap": 2223394560,
       "exchange": "NasdaqCM",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +7.5% 상승, 거래량 3개월 평균 대비 0.9배",
-      "score": 6.89
+      "score": 6.82
     },
     {
       "symbol": "AGLT",
@@ -146,15 +146,15 @@
       "price": 13.97,
       "change_percent": 5.04,
       "volume": 6123496,
-      "avg_volume_3m": 4637901,
-      "relative_volume": 1.32,
+      "avg_volume_3m": 4678327,
+      "relative_volume": 1.31,
       "market_cap": 3381995776,
       "exchange": "NasdaqGM",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +5.0% 상승, 거래량 3개월 평균 대비 1.3배",
-      "score": 6.65
+      "score": 6.59
     },
     {
       "symbol": "PSLV",
@@ -162,7 +162,7 @@
       "price": 13.52,
       "change_percent": 4.64,
       "volume": 8901505,
-      "avg_volume_3m": 6946606,
+      "avg_volume_3m": 6932772,
       "relative_volume": 1.28,
       "market_cap": 8220874240,
       "exchange": "NYSE American",
@@ -170,7 +170,7 @@
         "day_gainers"
       ],
       "reason": "장중 +4.6% 상승, 거래량 3개월 평균 대비 1.3배",
-      "score": 5.95
+      "score": 5.96
     },
     {
       "symbol": "CRK",
@@ -178,15 +178,15 @@
       "price": 10.5,
       "change_percent": 3.55,
       "volume": 4358067,
-      "avg_volume_3m": 2676744,
-      "relative_volume": 1.63,
+      "avg_volume_3m": 2686040,
+      "relative_volume": 1.62,
       "market_cap": 3082943488,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +3.6% 상승, 거래량 3개월 평균 대비 1.6배",
-      "score": 5.78
+      "score": 5.76
     },
     {
       "symbol": "USAR",
@@ -194,15 +194,15 @@
       "price": 6.45,
       "change_percent": -2.71,
       "volume": 52290716,
-      "avg_volume_3m": 27401474,
-      "relative_volume": 1.91,
+      "avg_volume_3m": 27667582,
+      "relative_volume": 1.89,
       "market_cap": 2420813568,
       "exchange": "NasdaqGM",
       "sources": [
         "most_actives"
       ],
       "reason": "장중 -2.7% 하락, 거래량 3개월 평균 대비 1.9배, 거래대금 상위 종목",
-      "score": 5.18
+      "score": 5.13
     },
     {
       "symbol": "MSTR",
@@ -210,7 +210,7 @@
       "price": 64.1,
       "change_percent": 2.69,
       "volume": 41498995,
-      "avg_volume_3m": 26534803,
+      "avg_volume_3m": 26519922,
       "relative_volume": 1.56,
       "market_cap": 28236273664,
       "exchange": "NasdaqGS",
@@ -226,7 +226,7 @@
       "price": 7.96,
       "change_percent": 4.05,
       "volume": 13204641,
-      "avg_volume_3m": 13960806,
+      "avg_volume_3m": 13911362,
       "relative_volume": 0.95,
       "market_cap": 2204989184,
       "exchange": "NasdaqCM",
@@ -234,7 +234,7 @@
         "day_gainers"
       ],
       "reason": "장중 +4.1% 상승, 거래량 3개월 평균 대비 0.9배",
-      "score": 3.83
+      "score": 3.85
     },
     {
       "symbol": "BLSH",
@@ -242,15 +242,15 @@
       "price": 23.86,
       "change_percent": 3.33,
       "volume": 1797822,
-      "avg_volume_3m": 1610533,
-      "relative_volume": 1.12,
+      "avg_volume_3m": 1623853,
+      "relative_volume": 1.11,
       "market_cap": 3618329856,
       "exchange": "NYSE",
       "sources": [
         "day_gainers"
       ],
       "reason": "장중 +3.3% 상승, 거래량 3개월 평균 대비 1.1배",
-      "score": 3.72
+      "score": 3.69
     }
   ]
 }
