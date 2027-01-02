@@ -1,6 +1,6 @@
 {
   "updated_at": "2027-01-02T20:53:26+09:00",
-  "last_attempt_at": "2027-01-02T20:53:26+09:00",
+  "last_attempt_at": "2027-01-03T02:33:29+09:00",
   "districts": [
     "성동구",
     "중구",
@@ -238,5 +238,11 @@
       "status": "유찰 1회"
     }
   ],
-  "errors": []
+  "errors": [
+    "성동구: HTTPConnectionPool(host='localhost', port=57115): Read timed out. (read timeout=120)",
+    "중구: HTTPConnectionPool(host='localhost', port=57115): Read timed out. (read timeout=120)",
+    "동대문구: HTTPConnectionPool(host='localhost', port=57115): Read timed out. (read timeout=120)",
+    "광진구: HTTPConnectionPool(host='localhost', port=57115): Read timed out. (read timeout=120)",
+    "송파구: HTTPConnectionPool(host='localhost', port=57115): Read timed out. (read timeout=120)"
+  ]
 }
